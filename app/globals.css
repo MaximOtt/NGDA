@@ -267,3 +267,28 @@ p { margin: 0 0 1em; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .footer__copy { margin-left: auto; opacity: 0.55; font-size: 0.85rem; }
 @media (max-width: 600px) { .footer__copy { margin-left: 0; width: 100%; } }
+
+/* ===== Variante A: Ruhig & luftig ===== */
+:root { --beige: #f2ede5; --creme: #f8f4ee; --radius: 18px; --schatten: none; }
+body { font-size: 1.09rem; }
+h1 { font-size: clamp(2.6rem, 6.2vw, 4.6rem); letter-spacing: -0.025em; line-height: 1.05; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.02em; }
+.section { padding: clamp(5rem, 11vw, 9rem) 0; }
+.section--creme { background: var(--creme); border-block: 1px solid rgba(69,86,88,.08); }
+.lead { font-size: 1.25rem; line-height: 1.75; }
+.strich { width: 48px; height: 4px; }
+.hero { padding-bottom: clamp(5rem, 10vw, 8rem); }
+.hero .welle { display: none; }
+.hero__bild img { border-radius: var(--radius); aspect-ratio: 4/5; }
+.hero__badge { box-shadow: 0 10px 30px -18px rgba(37,53,57,.4); border: 1px solid rgba(69,86,88,.1); }
+.karte, .preis-karte { box-shadow: none; border: 1px solid rgba(69,86,88,.14); background: #fffdf9; }
+.section--creme .karte { background: #fff; }
+.preis-karte--hervor { border: 0; }
+.bild-rund img, .thema__bild img { box-shadow: none; }
+.leiste { background: var(--beige); color: var(--text); border-top: 1px solid rgba(69,86,88,.1); }
+.leiste h2 { color: var(--text); }
+.mini-karte { background: #fffdf9; border: 1px solid rgba(69,86,88,.14); }
+.mini-karte--hervor { box-shadow: 0 0 0 2px var(--orange); }
+.thema { padding: 3.5rem 0; }
+.btn { padding: 0.85em 1.6em; }
+.header { background: rgba(242,237,229,.92); }
