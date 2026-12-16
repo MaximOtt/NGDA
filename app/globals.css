@@ -301,3 +301,4 @@ html { scroll-snap-type: y proximity; }
 @media (max-width: 860px) { html { scroll-snap-type: none; } .hero { min-height: 0; } }
 .hero__badge { color: var(--text); }
 .hero .welle { color: var(--schiefer) !important; }
+@media (min-height: 1300px) { .hero { min-height: 0; } }
