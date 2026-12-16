@@ -267,3 +267,28 @@ p { margin: 0 0 1em; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .footer__copy { margin-left: auto; opacity: 0.55; font-size: 0.85rem; }
 @media (max-width: 600px) { .footer__copy { margin-left: 0; width: 100%; } }
+
+/* ===== Variante B: Warm & weich ===== */
+:root { --radius: 30px; --terra-hell: #f2dcd2; --schatten: 0 30px 60px -35px rgba(120,70,50,.35); }
+.hero { background: radial-gradient(1200px 600px at 85% 30%, #f6e3d8 0%, transparent 60%), var(--beige); }
+.hero__bild::before { content: ""; position: absolute; inset: 6% -8% -6% 12%; background: var(--terrakotta); opacity: .35; border-radius: 48% 52% 44% 56% / 55% 45% 55% 45%; z-index: -1; }
+.hero__bild { isolation: isolate; }
+.hero__bild img { border-radius: 999px 999px 40px 40px; }
+.hero__badge { border-radius: 24px; }
+.section--creme, .section--dunkel, .leiste { border-radius: 56px 56px 0 0; margin-top: -56px; position: relative; }
+.section--creme { background: #f7ece4; }
+.leiste { background: var(--terrakotta); color: var(--text); margin-top: -40px; padding-top: 4.5rem; }
+.leiste h2 { color: var(--text); }
+.leiste .tag, .leiste__alle { color: var(--text); }
+.hero .welle { color: var(--terrakotta); }
+.mini-karte { background: #fff8f3; border-radius: 26px; }
+.mini-karte--hervor { box-shadow: 0 0 0 3px var(--text); }
+.mini-karte__band { background: var(--text); }
+.karte, .preis-karte { border-radius: var(--radius); }
+.section--creme .karte { background: #fffaf6; }
+.bild-rund img, .thema__bild img { border-radius: 40px; }
+.thema__bild img { border-radius: 40px 40px 40px 120px; }
+.thema--gedreht .thema__bild img { border-radius: 40px 40px 120px 40px; }
+.zitate li { border-left: 0; border-radius: 18px; background: #fff3ec; }
+.faq details { border-radius: 22px; }
+.btn--primaer { box-shadow: 0 10px 24px -12px rgba(215,133,101,.9); }
