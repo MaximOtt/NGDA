@@ -267,3 +267,35 @@ p { margin: 0 0 1em; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .footer__copy { margin-left: auto; opacity: 0.55; font-size: 0.85rem; }
 @media (max-width: 600px) { .footer__copy { margin-left: 0; width: 100%; } }
+
+/* ===== Variante C: Klar & strukturiert ===== */
+:root { --radius: 12px; --schatten: 0 1px 0 rgba(37,53,57,.08); }
+html { scroll-snap-type: y proximity; }
+.hero, main > section { scroll-snap-align: start; scroll-margin-top: 84px; }
+.header { background: var(--text); border-bottom: 0; }
+.header .nav a:not(.btn) { color: var(--creme); }
+.header .menu-btn { color: var(--creme); }
+.header .logo__svg circle { fill: #f3ede3; }
+.header .logo__svg path[fill="#455658"] { fill: #f3ede3; }
+.header .logo__svg path[fill="#F3EDE3"] { fill: #253539; }
+@media (max-width: 860px) { .nav { background: var(--text); } .nav a:not(.btn) { border-color: rgba(243,237,227,.15); } }
+.hero { background: var(--text); color: var(--creme); min-height: calc(100svh - 84px); display: grid; align-items: center; }
+.hero h1 { color: var(--creme); }
+.hero .lead { color: rgba(243,237,227,.8); }
+.hero .btn--sekundaer { border-color: var(--creme); color: var(--creme); }
+.hero .btn--sekundaer:hover { background: var(--creme); color: var(--text); }
+.hero .strich { background: var(--orange); }
+.hero__bild img { border-radius: var(--radius); box-shadow: 0 0 0 10px rgba(243,237,227,.06); }
+.hero .welle { color: var(--schiefer); }
+.leiste { background: var(--schiefer); }
+.section { border-top: 1px solid rgba(69,86,88,.12); }
+.section h2 { font-size: clamp(2rem, 3.8vw, 2.8rem); }
+.karte, .preis-karte { border-radius: var(--radius); box-shadow: none; border: 1px solid rgba(69,86,88,.16); }
+.mini-karte { border-radius: var(--radius); }
+.bild-rund img, .thema__bild img { border-radius: var(--radius); box-shadow: none; }
+.thema { grid-template-columns: 5fr 7fr; }
+.thema--gedreht { grid-template-columns: 7fr 5fr; }
+@media (max-width: 860px) { .thema, .thema--gedreht { grid-template-columns: 1fr; } }
+.btn { border-radius: 10px; }
+.faq details { border-radius: var(--radius); border: 1px solid rgba(69,86,88,.14); }
+@media (max-width: 860px) { html { scroll-snap-type: none; } .hero { min-height: 0; } }
