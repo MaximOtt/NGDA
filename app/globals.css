@@ -333,3 +333,4 @@ html, body { overflow-x: clip; }
 .dp-alt .preis-karte .hinweis { color: var(--text); }
 .dp-alt .option__preis { font-size: 2rem; }
 .mini-karte__preis { white-space: nowrap; }
+.footer__insta { display: inline-flex; align-items: center; gap: .4rem; }
