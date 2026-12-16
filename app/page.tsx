@@ -214,7 +214,10 @@ export default function Home() {
           <h2>Was sich für dich ändert</h2>
           <hr className="strich" />
           {themen.map((t, i) => (
-            <div key={t.titel} className={`thema ${i % 2 === 1 ? "thema--gedreht" : ""}`}>
+            <div
+              key={t.titel}
+              className={`thema ${themen.slice(0, i).filter((x) => x.bild).length % 2 === 1 ? "thema--gedreht" : ""}`}
+            >
               {t.bild ? (
                 <div className="thema__bild">
                   <Image src={t.bild.src} alt={t.bild.alt} width={900} height={675} />

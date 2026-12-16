@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <Logo />
+            <Logo hell />
             <p style={{ marginTop: "1rem", opacity: 0.8, maxWidth: "34ch" }}>
               Dating-Coaching für ehrliche, reflektierte Typen. Online oder in Ulm und München.
             </p>
