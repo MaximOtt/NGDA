@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // Pfad zum Magic-Foto, sobald es da ist (z. B. "/bilder/maxim-magic.jpg").
-const MAGIC_FOTO: string | null = null;
+const MAGIC_FOTO: string | null = "/bilder/maxim-magic.jpg";
 
 export default function About() {
   return (
@@ -40,7 +40,7 @@ export default function About() {
         <article className="container prosa">
           <figure className="prosa__bild">
             {MAGIC_FOTO ? (
-              <Image src={MAGIC_FOTO} alt="Maxim beim Magic-Spielen." width={800} height={1000} />
+              <Image src={MAGIC_FOTO} alt="Maxim in Kapuzenpullover hält beim Magic-Spielen rote Karten in die Kamera." width={800} height={1000} />
             ) : (
               <div className="prosa__platzhalter">Foto: Maxim beim Magic-Spielen</div>
             )}
