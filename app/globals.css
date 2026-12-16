@@ -299,3 +299,5 @@ html { scroll-snap-type: y proximity; }
 .btn { border-radius: 10px; }
 .faq details { border-radius: var(--radius); border: 1px solid rgba(69,86,88,.14); }
 @media (max-width: 860px) { html { scroll-snap-type: none; } .hero { min-height: 0; } }
+.hero__badge { color: var(--text); }
+.hero .welle { color: var(--schiefer) !important; }
