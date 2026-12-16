@@ -29,9 +29,9 @@ export default function Datenschutz() {
           besteht ein Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
         </p>
 
-        <h2>3. Keine Cookies, kein Tracking</h2>
+        <h2>3. Keine Cookies, keine Werbung, anonyme Besucherstatistik</h2>
         <p>
-          Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbe-Tools. Die verwendete Schrift
+          Diese Website setzt keine Cookies und verwendet keine Werbe- oder Tracking-Tools. Die verwendete Schrift
           wird direkt von unserem Server geladen, es werden dafür keine Daten an Google oder andere Anbieter
           übertragen.
         </p>
@@ -39,6 +39,16 @@ export default function Datenschutz() {
           Im Footer gibt es einen Link zu meinem Instagram-Profil. Es handelt sich um einen einfachen Link, kein
           eingebettetes Plugin. Erst wenn du darauf klickst, wirst du zu Instagram weitergeleitet. Dort gilt die
           Datenschutzerklärung von Meta.
+        </p>
+
+        <p>
+          Um zu verstehen, welche Seiten besucht werden, nutze ich Vercel Web Analytics. Dabei werden keine Cookies
+          gesetzt und keine Daten in deinem Browser gespeichert. Erfasst werden nur allgemeine Angaben wie die
+          aufgerufene Seite, die verweisende Website, Land, Browser, Betriebssystem und Gerätetyp. Um Besuche zu
+          zählen, bildet Vercel aus den Daten deines Seitenaufrufs einen anonymen Hashwert, der nach 24 Stunden
+          verworfen wird. Ein Rückschluss auf deine Person ist mir nicht möglich, und es entstehen keine
+          seitenübergreifenden Profile. Rechtsgrundlage ist mein berechtigtes Interesse an einer Statistik über die
+          Nutzung meiner Website (Art. 6 Abs. 1 lit. f DSGVO).
         </p>
 
         <h2>4. Kontaktformular und E-Mail</h2>
