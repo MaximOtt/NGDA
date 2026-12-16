@@ -155,12 +155,12 @@ export default function Services() {
       <section className="section">
         <div className="container grid-2" style={{ alignItems: "center" }}>
           <div id="alle-fuer-einen" className="angebot preis-karte preis-karte--hervor">
-            <span className="tag">Für Gruppen bis 10 Personen</span>
+            <span className="tag">Für Gruppen von 3 bis 10 Personen</span>
             <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Alle für einen</h2>
             <div className="preis">
-              200 € <small>für 3 Personen</small>
+              ab 200 € <small>ab 3 Personen</small>
             </div>
-            <p style={{ opacity: 0.85 }}>+ 10 € für jede weitere Person</p>
+            <p style={{ opacity: 0.85 }}>200 € für 3 Personen, + 10 € für jede weitere</p>
             <p>
               Ihr seid ein paar Freunde, eine WG oder ein Team, und das Thema Dating beschäftigt euch alle? Dann
               machen wir das zusammen.

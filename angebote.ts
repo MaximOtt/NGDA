@@ -27,8 +27,8 @@ export const ANGEBOTE: Angebot[] = [
   {
     id: "alle-fuer-einen",
     name: "Alle für einen",
-    preis: "200 €",
-    preisZusatz: "für 3 Personen",
+    preis: "ab 200 €",
+    preisZusatz: "ab 3 Personen",
     kurz: "Coaching für eure Gruppe, bis 10 Leute. Mit Wunschthema oder frei.",
   },
   {

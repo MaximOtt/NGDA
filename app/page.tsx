@@ -149,7 +149,8 @@ export default function Home() {
               priority
             />
             <div className="hero__badge">
-              <strong>Zufriedenheitsgarantie</strong>
+              <strong>Geld-zurück-Garantie</strong>
+              auf das Starter Paket
             </div>
           </div>
         </div>
@@ -308,9 +309,10 @@ export default function Home() {
       {/* PREIS */}
       <section className="section" style={{ padding: "3.5rem 0" }}>
         <div className="container cta">
-          <h2 style={{ fontSize: "clamp(1.4rem, 2.6vw, 1.9rem)" }}>Keine Überraschungen, keine versteckten Preise.</h2>
+          <span className="tag">Preise</span>
+          <h2>Was kostet das Ganze?</h2>
           <p className="lead">
-            Alle Angebote und Preise findest du auf einen Blick <Link href="/services">auf der Preisseite</Link>.
+            Keine Überraschungen, keine versteckten Preise. Alle Angebote und Preise findest du auf einen Blick <Link href="/services">auf der Preisseite</Link>.
           </p>
         </div>
       </section>
