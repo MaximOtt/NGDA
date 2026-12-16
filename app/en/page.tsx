@@ -64,30 +64,12 @@ const themen = [
 ];
 
 const kultur = [
-  {
-    titel: "Direct doesn't mean rude",
-    text: "Many Germans say what they mean. A “no” is usually a no, and a compliment is usually meant. That can feel blunt at first. The upside: you rarely have to guess. And you're allowed to be direct too.",
-  },
-  {
-    titel: "Fewer people approach",
-    text: "Chatting up strangers is less common here than in many other countries. Small talk at the bar or in the supermarket queue is rare. That's exactly why a friendly, respectful “hi” stands out. In a good way.",
-  },
-  {
-    titel: "Slow start, real interest",
-    text: "Things often take a bit longer at the beginning. People can seem reserved until they know you. But once someone opens up, it's usually genuine. So don't give up after the first cool reaction.",
-  },
-  {
-    titel: "Splitting the bill",
-    text: "“Zusammen oder getrennt?” (together or separate?) is a question you'll hear a lot. Splitting is completely normal on dates. Offering to pay is nice, insisting can come across as old-fashioned. Read the situation and don't make a big deal of it.",
-  },
-  {
-    titel: "Plans and punctuality",
-    text: "Being on time matters. Ten minutes late without a message is not charming here. And “we should meet up sometime” often means nothing. If you're interested, suggest a concrete day and place.",
-  },
-  {
-    titel: "Language",
-    text: "You don't need perfect German. In Munich and Ulm a lot of people speak good English. But a few German words, even with mistakes, are often a great icebreaker. Laughing at your own accent works wonders.",
-  },
+  "You don't know whether that blunt answer was rude or just German.",
+  "You wonder why nobody ever starts a conversation at the bar.",
+  "You can't tell whether she's not interested or just reserved.",
+  "You're not sure whether to pay for her or split the bill.",
+  "You don't know whether “we should meet up sometime” actually means anything.",
+  "You wonder whether you need perfect German to date here.",
 ];
 
 const faqs = [
@@ -200,16 +182,17 @@ export default function HomeEn() {
           <hr className="strich" />
           <p className="lead">
             You moved here for a job, for your studies or for the bread. And at some point you noticed: dating works a
-            little differently here. Not better, not worse. Just different. Here's what I see again and again.
+            little differently here. Not better, not worse. Just different. Maybe you know some of these:
           </p>
-          <div className="kultur">
+          <ul className="kultur-fragen">
             {kultur.map((k) => (
-              <div key={k.titel} className="karte">
-                <h3>{k.titel}</h3>
-                <p>{k.text}</p>
-              </div>
+              <li key={k}>{k}</li>
             ))}
-          </div>
+          </ul>
+          <p className="lead">
+            Sound familiar? I&apos;m happy to answer these questions, explain what&apos;s going on behind them and, if
+            you like, practise with you how to handle them.
+          </p>
           <p className="hinweis-en" style={{ marginTop: "1.5rem" }}>
             Of course these are generalisations. Germans aren't all the same, and neither are you. In coaching we look
             at your situation, not at clichés.
