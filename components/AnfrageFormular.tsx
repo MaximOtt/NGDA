@@ -8,6 +8,7 @@ type Status = "bereit" | "sendet" | "ok" | "fehler";
 
 export default function AnfrageFormular() {
   const [status, setStatus] = useState<Status>("bereit");
+  const [grund, setGrund] = useState("");
 
   async function absenden(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -19,6 +20,7 @@ export default function AnfrageFormular() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(daten),
       });
+      if (!res.ok) setGrund((await res.json().catch(() => ({})))?.grund ?? `http-${res.status}`);
       setStatus(res.ok ? "ok" : "fehler");
     } catch {
       setStatus("fehler");
@@ -79,6 +81,7 @@ export default function AnfrageFormular() {
         <div className="meldung meldung--fehler">
           Das hat leider nicht geklappt. Schreib mir gerne direkt an{" "}
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+          {grund ? <small style={{ display: "block", opacity: 0.6, marginTop: "0.4rem" }}>Code: {grund}</small> : null}
         </div>
       ) : null}
       <button className="btn btn--primaer" type="submit" disabled={status === "sendet"} style={{ justifySelf: "start" }}>

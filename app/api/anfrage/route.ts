@@ -34,7 +34,7 @@ export async function POST(req: Request) {
   const key = process.env.RESEND_API_KEY;
   if (!key) {
     console.error("RESEND_API_KEY fehlt – Anfrage konnte nicht versendet werden");
-    return NextResponse.json({ ok: false }, { status: 503 });
+    return NextResponse.json({ ok: false, grund: "kein-schluessel" }, { status: 503 });
   }
 
   const zeilen: [string, string][] = [
@@ -62,8 +62,14 @@ export async function POST(req: Request) {
   });
 
   if (!res.ok) {
-    console.error("Resend-Fehler", res.status, await res.text());
-    return NextResponse.json({ ok: false }, { status: 502 });
+    const text = await res.text();
+    console.error("Resend-Fehler", res.status, text);
+    let grund = `resend-${res.status}`;
+    try {
+      const j = JSON.parse(text);
+      if (j?.name) grund += `-${j.name}`;
+    } catch {}
+    return NextResponse.json({ ok: false, grund }, { status: 502 });
   }
   return NextResponse.json({ ok: true });
 }
