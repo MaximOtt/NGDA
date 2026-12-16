@@ -15,6 +15,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     absaetze: [
       "Ich biete individuelles Dating-Coaching und Beratung zur persönlichen Weiterentwicklung und Verbesserung sozialer Kompetenzen an.",
       "Die konkreten Inhalte, der Umfang und die Termine der Zusammenarbeit werden individuell mit dem Kunden vereinbart.",
+      "Eine Session dauert 45 Minuten, sofern nichts anderes vereinbart wurde.",
       "Mein Angebot dient der Wissensvermittlung, persönlichen Weiterentwicklung und praktischen Übung. Es handelt sich nicht um eine psychotherapeutische oder medizinische Behandlung. Ich bin kein Therapeut.",
       "Ich schulde eine fachgerechte Beratung und Unterstützung, jedoch keinen bestimmten persönlichen oder zwischenmenschlichen Erfolg. Insbesondere kann ich nicht garantieren, dass der Kunde dadurch eine Beziehung eingeht, eine bestimmte Person kennenlernt oder andere konkrete Dating-Ergebnisse erzielt.",
     ],
@@ -34,24 +35,24 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
       "Das Starter Paket ist im Voraus und vor Beginn des Coachings zu bezahlen. Weitere Leistungen werden einzeln abgerechnet.",
       "Leistungen, deren Preis individuell vereinbart wird (zum Beispiel Infield Coaching oder Live-Support), werden vor der Buchung bzw. vor Beginn der Unterstützung mitgeteilt. Live-Support wird minutengenau abgerechnet.",
       "Die Zahlung erfolgt per Überweisung, PayPal oder – sofern ein entsprechendes SEPA-Lastschriftmandat erteilt wurde – per Lastschrift.",
-      "Rechnungen für weitere Coachingstunden und zusätzliche Leistungen sind spätestens innerhalb von 14 Tagen nach Rechnungsdatum zu bezahlen. Wird vor Ablauf dieser Frist eine weitere Sitzung vereinbart, muss die offene Rechnung spätestens vor dieser Sitzung beglichen sein.",
+      "Rechnungen für weitere Coaching-Sessions und zusätzliche Leistungen sind spätestens innerhalb von 14 Tagen nach Rechnungsdatum zu bezahlen. Wird vor Ablauf dieser Frist eine weitere Session vereinbart, muss die offene Rechnung spätestens vor dieser Session beglichen sein.",
     ],
   },
   {
     titel: "5. Zufriedenheitsgarantie für das Starter Paket",
     absaetze: [
-      "Für das Starter Paket (die ersten drei Coachingstunden) gilt eine freiwillige Zufriedenheitsgarantie.",
-      "Wenn der Kunde mit dem Coaching nicht zufrieden ist, kann er die Rückerstattung des vollständigen für das Starter Paket gezahlten Preises verlangen. Dies gilt auch dann, wenn bereits alle drei Coachingstunden stattgefunden haben.",
+      "Für das Starter Paket (die ersten drei Coaching-Sessions) gilt eine freiwillige Zufriedenheitsgarantie.",
+      "Wenn der Kunde mit dem Coaching nicht zufrieden ist, kann er die Rückerstattung des vollständigen für das Starter Paket gezahlten Preises verlangen. Dies gilt auch dann, wenn bereits alle drei Coaching-Sessions stattgefunden haben.",
       "Eine Begründung ist hierfür nicht erforderlich.",
-      "Die Zufriedenheitsgarantie gilt ausschließlich für das Starter Paket. Sie gilt nicht automatisch für Einzelstunden oder weitere Leistungen.",
+      "Die Zufriedenheitsgarantie gilt ausschließlich für das Starter Paket. Sie gilt nicht automatisch für Einzelsessions oder weitere Leistungen.",
       "Gesetzliche Widerrufs- und sonstige Verbraucherrechte bleiben hiervon unberührt.",
     ],
   },
   {
     titel: "6. Gültigkeit des Starter Pakets",
     absaetze: [
-      "Die drei im Starter Paket enthaltenen Stunden sind ab dem Kaufdatum zwölf Monate gültig.",
-      "Nicht innerhalb dieses Zeitraums in Anspruch genommene Stunden verfallen nach Ablauf der Gültigkeitsdauer, soweit dies gesetzlich zulässig ist.",
+      "Die drei im Starter Paket enthaltenen Sessions sind ab dem Kaufdatum zwölf Monate gültig.",
+      "Nicht innerhalb dieses Zeitraums in Anspruch genommene Sessions verfallen nach Ablauf der Gültigkeitsdauer, soweit dies gesetzlich zulässig ist.",
       "Die Zufriedenheitsgarantie gemäß Abschnitt 5 bleibt hiervon unberührt.",
     ],
   },

@@ -96,9 +96,9 @@ export const faqs = [
     ],
   },
   {
-    frage: "Was, wenn ich zu beschäftigt für regelmäßige Sitzungen bin?",
+    frage: "Was, wenn ich zu beschäftigt für regelmäßige Sessions bin?",
     antwort: [
-      "Ob du regelmäßige Sitzungen oder sporadische Einzelstunden möchtest, liegt ganz bei dir. Wir können uns also so häufig oder selten sehen, wie du möchtest. Allerdings empfehle ich, dass wir uns mindestens ein Mal im Monat sehen.",
+      "Ob du regelmäßige Sessions oder sporadische Einzelsessions möchtest, liegt ganz bei dir. Wir können uns also so häufig oder selten sehen, wie du möchtest. Allerdings empfehle ich, dass wir uns mindestens ein Mal im Monat sehen.",
     ],
   },
 ];
@@ -150,7 +150,7 @@ export default function Home() {
       {/* ANGEBOTE (Miniansicht) */}
       <AngebotsLeiste />
 
-      <Trenner von="schiefer" nach="beige" form="ecke" />
+      <Trenner von="schiefer" nach="beige" form="ecke" gespiegelt />
       {/* MISSION */}
       <section className="section">
         <div className="container grid-2">
@@ -256,7 +256,7 @@ export default function Home() {
               <span className="karte__nr">02</span>
               <h3>Dein Tempo</h3>
               <p>
-                Du bestimmst, wann und wie wir uns sehen, Stunde für Stunde. Keine Vertragsbindung, keine
+                Du bestimmst, wann und wie wir uns sehen, Session für Session. Keine Vertragsbindung, keine
                 verpflichtenden Seminare, keine versteckten Gebühren.
               </p>
             </div>
@@ -264,8 +264,8 @@ export default function Home() {
               <span className="karte__nr">03</span>
               <h3>Zufriedenheitsgarantie</h3>
               <p>
-                Ich glaube an mein Angebot. Deshalb bekommst du bei den ersten drei Coachingstunden dein Geld
-                zurück, wenn du nicht zufrieden bist, auch wenn wir bereits alle drei Stunden miteinander
+                Ich glaube an mein Angebot. Deshalb bekommst du bei den ersten drei Coaching-Sessions dein Geld
+                zurück, wenn du nicht zufrieden bist, auch wenn wir bereits alle drei Sessions miteinander
                 gearbeitet haben. Danach entscheidest du selbst, ob du weitermachen möchtest.
               </p>
             </div>
@@ -277,8 +277,8 @@ export default function Home() {
       <section className="section section--dunkel">
         <div className="container grid-2">
           <div>
-            <span className="tag">Eine Sitzung</span>
-            <h2>So könnte eine typische Sitzung aussehen</h2>
+            <span className="tag">Eine Session</span>
+            <h2>So könnte eine typische Session aussehen</h2>
             <ol className="ablauf">
               <li>Wir schauen uns an, was seit unserem letzten Treffen passiert ist.</li>
               <li>Wir analysieren eine konkrete Situation, die nicht so gelaufen ist, wie du es dir gewünscht hast.</li>

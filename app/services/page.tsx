@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Preise und Angebote",
   description:
-    "Starter Paket mit drei Coachingstunden für 200 € inklusive Geld-zurück-Garantie, Dating Paket mit Übungsdate, Gruppencoaching und Einzelstunden für 100 €. Ohne Abo, ohne Vertragsbindung.",
+    "Starter Paket mit drei Coaching-Sessions für 200 € inklusive Geld-zurück-Garantie, Dating Paket mit Übungsdate, Gruppencoaching und Einzelsessions für 100 €. Ohne Abo, ohne Vertragsbindung.",
 };
 
 function Cta({ text = "Kennenlerngespräch vereinbaren", hell = false }: { text?: string; hell?: boolean }) {
@@ -41,41 +41,41 @@ export default function Services() {
             <span className="badge">Für den Einstieg</span>
             <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Starter Paket</h2>
             <div className="preis">
-              200 € <small>für 3 Stunden</small>
+              200 € <small>für 3 Sessions</small>
             </div>
             <p style={{ opacity: 0.85 }}>mit Geld-zurück-Garantie</p>
             <p>
-              Drei Stunden, in denen wir uns anschauen, wo du stehst und wo du hinwillst. Nicht nur Theorie: Wir
+              Drei Sessions, in denen wir uns anschauen, wo du stehst und wo du hinwillst. Nicht nur Theorie: Wir
               nehmen echte Situationen aus deinem Leben auseinander und probieren erste Übungen gemeinsam aus.
             </p>
             <ul className="haken">
               <li>Wir klären deine Ziele und deine aktuelle Situation.</li>
               <li>Wir finden heraus, was dich beim Dating bisher zurückhält.</li>
               <li>Wir arbeiten an einer konkreten Situation, zum Beispiel Ansprechen, Chatten oder das Date selbst.</li>
-              <li>Du bekommst zwischen den Stunden eine kleine Aufgabe zum Ausprobieren.</li>
+              <li>Du bekommst zwischen den Sessions eine kleine Aufgabe zum Ausprobieren.</li>
             </ul>
             <p>
-              <strong>Meine Garantie:</strong> Wenn du nach den drei Stunden nicht zufrieden bist, bekommst du dein
-              Geld zurück. Ohne Diskussion. Auch wenn wir alle drei Stunden zusammen gearbeitet haben.
+              <strong>Meine Garantie:</strong> Wenn du nach den drei Sessions nicht zufrieden bist, bekommst du dein
+              Geld zurück. Ohne Diskussion. Auch wenn wir alle drei Sessions zusammen gearbeitet haben.
             </p>
             <Cta hell text="Mit dem Starter Paket loslegen" />
           </div>
 
           <div id="einzelstunde" className="angebot preis-karte">
             <span className="tag">Danach</span>
-            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Einzelstunde</h2>
+            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Einzelsession</h2>
             <div className="preis">
-              100 € <small>pro Stunde</small>
+              100 € <small>pro Session</small>
             </div>
             <p className="hinweis">Für alle, die dranbleiben wollen.</p>
             <p>
-              Dating lernt man nicht an einem Wochenende. Genauso wenig wie Tanzen. Mit Einzelstunden machen wir da
-              weiter, wo du gerade stehst. Stunde für Stunde, in deinem Tempo.
+              Dating lernt man nicht an einem Wochenende. Genauso wenig wie Tanzen. Mit Einzelsessions machen wir da
+              weiter, wo du gerade stehst. Session für Session, in deinem Tempo.
             </p>
             <ul className="haken">
               <li>Keine Vertragsbindung</li>
               <li>Keine Mindestanzahl an Terminen</li>
-              <li>Jede Stunde wird einzeln abgerechnet</li>
+              <li>Jede Session wird einzeln abgerechnet</li>
               <li>Pause machen? Jederzeit okay.</li>
             </ul>
             <Cta />
@@ -89,7 +89,7 @@ export default function Services() {
           <p id="buddy" className="angebot buddy-zeile">
             <span aria-hidden="true">🤝</span>
             <span>
-              <strong>Buddy-System, +20 %:</strong> Beim Starter Paket und bei Einzelstunden kannst du einen Freund
+              <strong>Buddy-System, +20 %:</strong> Beim Starter Paket und bei Einzelsessions kannst du einen Freund
               mitbringen. Sein Blick von außen ist oft Gold wert.
             </span>
           </p>
