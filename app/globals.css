@@ -353,7 +353,7 @@ html, body { overflow-x: clip; }
 .ueber__links .ueber__karte { flex: 1; }
 .ueber__bild { margin: 0; position: relative; min-height: 420px; }
 .ueber__bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; border-radius: var(--radius); }
-.ueber__karte h2 { font-size: clamp(1.4rem, 2.6vw, 1.8rem); margin: .3rem 0 .8rem; }
+.ueber__karte h2 { font-size: clamp(1.4rem, 2.6vw, 1.8rem); margin: 0 0 .8rem; }
 .ueber__karte p { max-width: 75ch; }
 .ueber__karte > :last-child { margin-bottom: 0; }
 @media (max-width: 860px) {

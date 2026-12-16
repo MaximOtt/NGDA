@@ -22,7 +22,6 @@ export default function About() {
                 Der wahrscheinlich <span className="akzent">nerdigste</span> Dating-Coach Deutschlands.
               </p>
               <div className="karte ueber__karte">
-                <span className="karte__nr">01</span>
                 <h2>Wo alles begann</h2>
 
               <p>
@@ -47,7 +46,6 @@ export default function About() {
             </figure>
           </div>
           <div className="karte ueber__karte">
-            <span className="karte__nr">02</span>
             <h2>Wie sich das geändert hat</h2>
 
             <p>
@@ -66,7 +64,6 @@ export default function About() {
             </p>
           </div>
           <div className="karte ueber__karte">
-            <span className="karte__nr">03</span>
             <h2>Warum ich das heute mache</h2>
 
             <p>
