@@ -179,7 +179,7 @@ export default function Home() {
       </section>
 
       {/* FÜR WEN */}
-      <section className="section section--creme">
+      <section className="section section--terra">
         <div className="container grid-2">
           <div className="bild-rund">
             <Image

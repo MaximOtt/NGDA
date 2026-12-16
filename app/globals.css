@@ -312,3 +312,9 @@ h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -0.025em; line-heigh
 /* Footer flach in Schiefer */
 .footer { background: var(--schiefer); }
 html, body { overflow-x: clip; }
+.section--terra { background: var(--terrakotta); color: var(--text); }
+.section--terra .tag, .section--terra .akzent { color: var(--text); }
+.section--terra .tag { opacity: 0.75; }
+.section--terra .strich { background: var(--text); }
+.section--terra .lead { color: var(--text); }
+.section--terra .bild-rund img { box-shadow: 0 24px 50px -30px rgba(37,53,57,.5); }
