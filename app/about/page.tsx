@@ -15,36 +15,27 @@ export default function About() {
   return (
     <>
       <section className="section">
-        <div className="container grid-2">
-          <div>
-            <span className="tag">Über mich</span>
-            <h1>Wer ich bin?</h1>
-            <hr className="strich" />
-            <p className="lead">
-              Der wahrscheinlich <span className="akzent">nerdigste</span> Dating-Coach Deutschlands.
-            </p>
-          </div>
-          <div className="hero__bild" style={{ maxWidth: 440, justifySelf: "end" }}>
-            <Image
-              src="/bilder/maxim-portrait.jpg"
-              alt="Schwarz-weiß-Porträt von Maxim, lachend, mit verschränkten Armen vor hellem Hintergrund."
-              width={800}
-              height={1000}
-              priority
-            />
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--creme">
         <article className="container prosa">
           <figure className="prosa__bild">
             {MAGIC_FOTO ? (
-              <Image src={MAGIC_FOTO} alt="Maxim in Kapuzenpullover hält beim Magic-Spielen rote Karten in die Kamera." width={800} height={1000} />
+              <Image
+                src={MAGIC_FOTO}
+                alt="Maxim im Kapuzenpullover hält beim Magic-Spielen rote Karten in die Kamera, vor ihm der Tisch mit Karten."
+                width={1200}
+                height={1600}
+                priority
+              />
             ) : (
               <div className="prosa__platzhalter">Foto: Maxim beim Magic-Spielen</div>
             )}
           </figure>
+
+          <span className="tag">Über mich</span>
+          <h1>Wer ich bin?</h1>
+          <hr className="strich" />
+          <p className="lead">
+            Der wahrscheinlich <span className="akzent">nerdigste</span> Dating-Coach Deutschlands.
+          </p>
 
           <h2>Wo alles begann</h2>
           <p>

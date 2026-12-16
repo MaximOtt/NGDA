@@ -339,9 +339,8 @@ html, body { overflow-x: clip; }
 .prosa { max-width: 900px; }
 .prosa::after { content: ""; display: block; clear: both; }
 .prosa h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 2.2rem 0 .8rem; }
-.prosa h2:first-of-type { margin-top: 0; }
 .prosa p, .prosa .haken { max-width: 62ch; }
-.prosa__bild { float: right; width: min(340px, 40%); margin: 0 0 1.5rem 2.5rem; }
+.prosa__bild { float: right; width: min(420px, 42%); margin: 0 0 1.5rem 2.5rem; }
 .prosa__bild img { width: 100%; height: auto; border-radius: 20px; display: block; }
 .prosa__platzhalter { aspect-ratio: 4/5; border-radius: 20px; background: var(--terrakotta); color: var(--text);
   display: grid; place-items: center; text-align: center; padding: 1rem; font-weight: 700; }
