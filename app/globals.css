@@ -293,3 +293,4 @@ p { margin: 0 0 1em; }
 .faq details { border-radius: 22px; }
 .btn--primaer { box-shadow: 0 10px 24px -12px rgba(215,133,101,.9); }
 .hero .welle { color: var(--terrakotta) !important; }
+.leiste { border-radius: 0; margin-top: -1px; padding-top: 3.5rem; }
