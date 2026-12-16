@@ -1,15 +1,20 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { SITE } from "@/lib";
+import { istEnglisch } from "@/sprache";
 
 export default function Footer() {
+  const en = istEnglisch(usePathname());
   return (
     <footer className="footer">
       <div className="container footer__zeile">
-        <Link href="/" aria-label="Zur Startseite" className="footer__icon">
+        <Link href={en ? "/en" : "/"} aria-label={en ? "Home" : "Zur Startseite"} className="footer__icon">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo/icon-cremeweiss.svg" alt="" width={40} height={40} />
         </Link>
-        <nav className="footer__links" aria-label="Rechtliches">
+        <nav className="footer__links" aria-label={en ? "Legal" : "Rechtliches"}>
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
           <a
             href="https://www.instagram.com/niceguysdatingacademy/"
@@ -24,9 +29,19 @@ export default function Footer() {
             </svg>
             @niceguysdatingacademy
           </a>
-          <Link href="/impressum">Impressum</Link>
-          <Link href="/datenschutz">Datenschutz</Link>
-          <Link href="/agb">AGB</Link>
+          {en ? (
+            <>
+              <Link href="/impressum" hrefLang="de">Legal notice (German)</Link>
+              <Link href="/datenschutz" hrefLang="de">Privacy (German)</Link>
+              <Link href="/agb" hrefLang="de">Terms (German)</Link>
+            </>
+          ) : (
+            <>
+              <Link href="/impressum">Impressum</Link>
+              <Link href="/datenschutz">Datenschutz</Link>
+              <Link href="/agb">AGB</Link>
+            </>
+          )}
         </nav>
         <span className="footer__copy">© {new Date().getFullYear()} {SITE.name}</span>
       </div>

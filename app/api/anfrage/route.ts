@@ -5,7 +5,7 @@ import { NextResponse } from "next/server";
 //   ANFRAGE_EMPFAENGER  – wohin die Anfragen gehen (Standard: maxim.moloshenko@gmail.com)
 //   ANFRAGE_ABSENDER    – verifizierte Absenderadresse in Resend (Standard: anfrage@niceguysdatingacademy.de, Domain in Resend verifiziert)
 
-const felder = ["name", "email", "telefon", "zeit", "wer", "ziel"] as const;
+const felder = ["name", "email", "telefon", "zeit", "wer", "ziel", "sprache"] as const;
 
 function sauber(wert: unknown, max = 4000) {
   return String(wert ?? "").slice(0, max).trim();
@@ -44,6 +44,7 @@ export async function POST(req: Request) {
     ["Wann passt es?", d.zeit],
     ["Wer bist du?", d.wer],
     ["Was ist dein Ziel?", d.ziel],
+    ["Sprache der Seite", d.sprache === "en" ? "Englisch" : "Deutsch"],
   ];
 
   const res = await fetch("https://api.resend.com/emails", {
@@ -53,7 +54,7 @@ export async function POST(req: Request) {
       from: process.env.ANFRAGE_ABSENDER || "Nice Guys Dating Academy <anfrage@niceguysdatingacademy.de>",
       to: [process.env.ANFRAGE_EMPFAENGER || "maxim.moloshenko@gmail.com"],
       reply_to: d.email,
-      subject: `Neue Anfrage Kennenlerngespräch: ${d.name}`,
+      subject: `${d.sprache === "en" ? "[EN] " : ""}Neue Anfrage Kennenlerngespräch: ${d.name}`,
       text: zeilen.map(([k, v]) => `${k}: ${v || "-"}`).join("\n\n"),
       html: zeilen
         .map(([k, v]) => `<p><strong>${k}</strong><br>${html(v || "-").replace(/\n/g, "<br>")}</p>`)

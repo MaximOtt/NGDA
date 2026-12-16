@@ -361,3 +361,24 @@ html, body { overflow-x: clip; }
   .ueber__bild { min-height: 0; }
   .ueber__bild img { position: static; height: auto; }
 }
+
+/* Sprache */
+.sprach-hinweis { background: var(--schiefer); color: var(--creme); font-size: .9rem; padding: .55rem 0; text-align: center; }
+.sprach-hinweis a { color: var(--orange); font-weight: 700; margin-left: .3rem; white-space: nowrap; }
+.header__rechts { display: none; align-items: center; gap: .6rem; }
+.sprache { display: inline-block; font-weight: 700; font-size: .85rem; text-decoration: none; border: 2px solid var(--schiefer);
+  color: var(--text); border-radius: 999px; padding: .35em .9em; line-height: 1.2; }
+.sprache:hover { background: var(--schiefer); color: var(--creme); }
+.nav a.sprache { font-size: .85rem; }
+@media (max-width: 860px) {
+  .header__rechts { display: flex; }
+  .sprache--desktop { display: none; }
+}
+@media (min-width: 861px) { .sprache--mobil { display: none; } }
+.kultur { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+.kultur .karte h3 { margin-top: 0; }
+.kultur .karte p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) { .kultur { grid-template-columns: 1fr; } }
+.hinweis-en { font-size: .9rem; opacity: .8; }
+.section--dunkel .kultur .karte { color: var(--text); } .section--dunkel .kultur .karte h3 { color: var(--text); }
+.section--dunkel .hinweis-en { color: var(--creme); }

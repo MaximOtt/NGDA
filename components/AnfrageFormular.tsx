@@ -6,7 +6,39 @@ import { SITE } from "@/lib";
 
 type Status = "bereit" | "sendet" | "ok" | "fehler";
 
-export default function AnfrageFormular() {
+const T = {
+  de: {
+    danke: "Danke für deine Nachricht!",
+    dankeText: "Ich melde mich in den nächsten Tagen mit ein paar Terminvorschlägen bei dir.",
+    email: "E-Mail *",
+    telefon: "Telefon (optional)",
+    zeit: "Wann passt es dir in den nächsten Tagen?",
+    wer: "Wer bist du?",
+    ziel: "Was ist dein Ziel?",
+    zustimmung: "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Mehr dazu in der",
+    dse: "Datenschutzerklärung",
+    fehler: "Das hat leider nicht geklappt. Schreib mir gerne direkt an",
+    sendet: "Wird gesendet …",
+    senden: "Anfrage senden",
+  },
+  en: {
+    danke: "Thanks for your message!",
+    dankeText: "I'll get back to you within the next few days with a few possible times.",
+    email: "Email *",
+    telefon: "Phone (optional)",
+    zeit: "When would suit you in the next few days?",
+    wer: "Who are you?",
+    ziel: "What's your goal?",
+    zustimmung: "I agree that my details will be used to handle my request. More in the",
+    dse: "privacy policy (German)",
+    fehler: "Sorry, that didn't work. Feel free to email me directly at",
+    sendet: "Sending …",
+    senden: "Send request",
+  },
+};
+
+export default function AnfrageFormular({ en = false }: { en?: boolean }) {
+  const t = en ? T.en : T.de;
   const [status, setStatus] = useState<Status>("bereit");
   const [grund, setGrund] = useState("");
 
@@ -30,9 +62,9 @@ export default function AnfrageFormular() {
   if (status === "ok") {
     return (
       <div className="formular">
-        <h3>Danke für deine Nachricht!</h3>
+        <h3>{t.danke}</h3>
         <p style={{ margin: 0 }}>
-          Ich melde mich in den nächsten Tagen mit ein paar Terminvorschlägen bei dir.
+          {t.dankeText}
         </p>
       </div>
     );
@@ -46,26 +78,27 @@ export default function AnfrageFormular() {
           <input name="name" required autoComplete="name" />
         </label>
         <label>
-          E-Mail *
+          {t.email}
           <input name="email" type="email" required autoComplete="email" />
         </label>
       </div>
       <label>
-        Telefon (optional)
+        {t.telefon}
         <input name="telefon" type="tel" autoComplete="tel" />
       </label>
       <label>
-        Wann passt es dir in den nächsten Tagen?
+        {t.zeit}
         <textarea name="zeit" rows={2} />
       </label>
       <label>
-        Wer bist du?
+        {t.wer}
         <textarea name="wer" />
       </label>
       <label>
-        Was ist dein Ziel?
+        {t.ziel}
         <textarea name="ziel" />
       </label>
+      <input type="hidden" name="sprache" value={en ? "en" : "de"} />
       <label className="honig" aria-hidden="true">
         Nicht ausfüllen
         <input name="website" tabIndex={-1} autoComplete="off" />
@@ -73,19 +106,18 @@ export default function AnfrageFormular() {
       <label className="check">
         <input type="checkbox" name="datenschutz" required />
         <span>
-          Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Mehr dazu in
-          der <Link href="/datenschutz">Datenschutzerklärung</Link>. *
+          {t.zustimmung} <Link href="/datenschutz">{t.dse}</Link>. *
         </span>
       </label>
       {status === "fehler" ? (
         <div className="meldung meldung--fehler">
-          Das hat leider nicht geklappt. Schreib mir gerne direkt an{" "}
+          {t.fehler}{" "}
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           {grund ? <small style={{ display: "block", opacity: 0.6, marginTop: "0.4rem" }}>Code: {grund}</small> : null}
         </div>
       ) : null}
       <button className="btn btn--primaer" type="submit" disabled={status === "sendet"} style={{ justifySelf: "start" }}>
-        {status === "sendet" ? "Wird gesendet …" : "Anfrage senden"}
+        {status === "sendet" ? t.sendet : t.senden}
       </button>
     </form>
   );

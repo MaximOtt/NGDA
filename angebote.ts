@@ -50,3 +50,45 @@ export const ANGEBOTE: Angebot[] = [
     kurz: "Infield Coaching, Live-Support oder etwas ganz anderes. Sprich mich an.",
   },
 ];
+
+export const ANGEBOTE_EN: Angebot[] = [
+  {
+    id: "starter-paket",
+    name: "Starter Package",
+    preis: "€200",
+    preisZusatz: "for 3 sessions",
+    kurz: "The way in. Three coaching sessions with a money-back guarantee.",
+    buddy: true,
+    hervorgehoben: true,
+    band: "Start here",
+  },
+  {
+    id: "dating-paket",
+    name: "Dating Package",
+    preis: "from €260",
+    kurz: "Prep talk, practice date with my colleague, debrief. Practise before it counts.",
+    hervorgehoben: true,
+    band: "Most exciting",
+  },
+  {
+    id: "alle-fuer-einen",
+    name: "All for One",
+    preis: "from €200",
+    preisZusatz: "3+ people",
+    kurz: "Coaching for your group, up to 10 people. Pick a topic or keep it open.",
+  },
+  {
+    id: "einzelstunde",
+    name: "Single Session",
+    preis: "€100",
+    preisZusatz: "per session",
+    kurz: "Keep going, session by session. No contract, no subscription.",
+    buddy: true,
+  },
+  {
+    id: "individuell",
+    name: "Custom",
+    preis: "on request",
+    kurz: "Infield coaching, live support or something completely different. Just ask.",
+  },
+];

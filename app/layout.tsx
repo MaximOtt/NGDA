@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Nice Guys Dating Academy",
   },
   description: SITE.description,
+  alternates: { languages: { de: "/", en: "/en" } },
   openGraph: {
     type: "website",
     locale: "de_DE",
