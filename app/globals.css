@@ -267,3 +267,48 @@ p { margin: 0 0 1em; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .footer__copy { margin-left: auto; opacity: 0.55; font-size: 0.85rem; }
 @media (max-width: 600px) { .footer__copy { margin-left: 0; width: 100%; } }
+
+/* ===== Design E: Start wie A (ruhig, hell), Schiefer als einzige dunkle Farbe ===== */
+:root { --beige: #f2ede5; --creme: #f8f4ee; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -0.025em; line-height: 1.05; }
+.lead { font-size: 1.22rem; line-height: 1.75; }
+.strich { width: 56px; height: 5px; }
+.hero { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.hero .welle { display: none; }
+.hero__bild img { border-radius: 20px; aspect-ratio: 4/5; box-shadow: 0 24px 50px -30px rgba(37,53,57,.45); }
+.hero__badge { border: 1px solid rgba(69,86,88,.1); }
+.header { background: rgba(242,237,229,.94); }
+
+.trenner { line-height: 0; margin: -1px 0; }
+.trenner svg { display: block; width: 100%; height: clamp(44px, 7vw, 96px); }
+.leiste { padding-top: 2.5rem; }
+
+/* Mini-Karten: Bänder */
+.mini-karte--hervor { box-shadow: 0 0 0 3px var(--orange); }
+
+/* Karten ruhiger */
+.karte, .preis-karte { box-shadow: 0 1px 0 rgba(69,86,88,.06); border: 1px solid rgba(69,86,88,.12); }
+.section--creme .karte { background: #fffdf9; }
+.preis-karte--hervor { border: 0; }
+.preis-karte--spannend { box-shadow: 0 0 0 3px var(--orange); border: 0; }
+
+/* Was sich ändert: kompakte Liste mit leichtem Zebra und feinen Linien */
+.themen .thema {
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem);
+  align-items: start; padding: 1.6rem 1.4rem; border-radius: 18px;
+}
+.themen .thema + .thema { border-top: 1px solid rgba(69,86,88,.1); }
+.themen .thema:nth-of-type(even) { background: rgba(255,255,255,.45); }
+.themen .thema__bild img { border-radius: 14px; box-shadow: none; aspect-ratio: 4/3; }
+.themen .thema__text-only { grid-column: 2 / -1; }
+.themen .thema h3 { margin-top: 0.2rem; }
+.themen .thema p { margin-bottom: 0.6em; }
+@media (max-width: 700px) {
+  .themen .thema { grid-template-columns: 1fr; padding: 1.3rem 1rem; }
+  .themen .thema__bild { max-width: 280px; }
+  .themen .thema__text-only { grid-column: 1; }
+}
+
+/* Footer flach in Schiefer */
+.footer { background: var(--schiefer); }
+html, body { overflow-x: clip; }

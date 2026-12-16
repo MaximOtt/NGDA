@@ -130,7 +130,8 @@ export default function Services() {
               Es geht um Rollenspiel und gezieltes Üben. Nicht um Matchmaking und nicht um echte Dates.
             </p>
           </div>
-          <div id="dating-paket" className="angebot preis-karte">
+          <div id="dating-paket" className="angebot preis-karte preis-karte--spannend">
+            <span className="badge">Besonders spannend</span>
             <h3>Zwei Varianten</h3>
             <p className="hinweis">Wie beim Klettern: mit Sicherung oder ohne.</p>
             <div className="optionen">

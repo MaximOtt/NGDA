@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import Welle from "@/components/Welle";
+import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
 
 const themen = [
@@ -154,12 +154,13 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <Welle />
       </section>
 
+      <Trenner von="beige" nach="schiefer" />
       {/* ANGEBOTE (Miniansicht) */}
       <AngebotsLeiste />
 
+      <Trenner von="schiefer" nach="beige" form="ecke" />
       {/* MISSION */}
       <section className="section">
         <div className="container grid-2">
@@ -212,7 +213,7 @@ export default function Home() {
       </section>
 
       {/* WAS SICH ÄNDERT */}
-      <section className="section">
+      <section className="section themen">
         <div className="container">
           <span className="tag">Was du lernst</span>
           <h2>Was sich für dich ändert</h2>
@@ -220,7 +221,7 @@ export default function Home() {
           {themen.map((t, i) => (
             <div
               key={t.titel}
-              className={`thema ${themen.slice(0, i).filter((x) => x.bild).length % 2 === 1 ? "thema--gedreht" : ""}`}
+              className="thema"
             >
               {t.bild ? (
                 <div className="thema__bild">
