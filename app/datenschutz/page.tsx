@@ -69,7 +69,24 @@ export default function Datenschutz() {
           Aufbewahrungspflichten nötig ist.
         </p>
 
-        <h2>5. Deine Rechte</h2>
+        <h2>5. Online-Zahlung über Stripe</h2>
+        <p>
+          Wenn du ein Angebot online buchst, bezahlst du über den Zahlungsdienstleister Stripe Payments Europe, Ltd.,
+          1 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 H210, Irland. Die Zahlungsseite wird von Stripe
+          betrieben. Dort gibst du deinen Namen, deine E-Mail-Adresse, deine Rechnungsadresse und deine Zahlungsdaten
+          ein. Stripe verarbeitet diese Daten, um die Zahlung abzuwickeln und dir eine Rechnung zu schicken. Ich sehe
+          deinen Namen, deine E-Mail-Adresse, deine Adresse und den bezahlten Betrag, aber nicht deine vollständigen
+          Karten- oder Kontodaten.
+        </p>
+        <p>
+          Rechtsgrundlage ist die Erfüllung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Stripe kann Daten auch in die
+          USA übermitteln. Mehr dazu in der Datenschutzerklärung von Stripe:{" "}
+          <a href="https://stripe.com/de/privacy" target="_blank" rel="noopener noreferrer">stripe.com/de/privacy</a>.
+          Auf der Zahlungsseite von Stripe können Cookies von Stripe eingesetzt werden. Auf dieser Website selbst
+          werden dadurch keine Cookies gesetzt.
+        </p>
+
+        <h2>6. Deine Rechte</h2>
         <p>
           Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten,
           auf Datenübertragbarkeit sowie das Recht, der Verarbeitung zu widersprechen. Eine erteilte Einwilligung

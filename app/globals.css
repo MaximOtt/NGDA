@@ -385,3 +385,9 @@ html, body { overflow-x: clip; }
 .kultur-fragen { list-style: none; padding: 0; margin: 1.5rem 0 1.8rem; display: grid; gap: .6rem; max-width: 760px; }
 .kultur-fragen li { padding-left: 2rem; position: relative; }
 .kultur-fragen li::before { content: "?"; position: absolute; left: 0; top: -.05em; color: var(--orange); font-weight: 800; font-size: 1.2em; }
+.option .btn { margin-top: .9rem; padding: .55em 1.1em; font-size: .85rem; }
+.optionen .option { display: flex; flex-direction: column; } .optionen .option p { flex: 1; }
+.preis-karte--hervor .btn--sekundaer { border-color: var(--creme); color: var(--creme); }
+.preis-karte--hervor .btn--sekundaer:hover { background: var(--creme); color: var(--text); }
+.dp-alt .preis-karte .btn--sekundaer { border-color: var(--schiefer); color: var(--text); }
+.dp-alt .preis-karte .btn--sekundaer:hover { background: var(--schiefer); color: var(--creme); }

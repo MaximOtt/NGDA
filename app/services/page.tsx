@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ZAHLUNGSLINKS } from "@/zahlung";
 
 export const metadata: Metadata = {
   title: "Preise und Angebote",
@@ -12,6 +13,14 @@ function Cta({ text = "Kennenlerngespräch vereinbaren", hell = false }: { text?
     <Link href="/kennenlerngespraech" className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`}>
       {text}
     </Link>
+  );
+}
+
+function Buchen({ href, text = "Jetzt buchen", hell = false }: { href: string; text?: string; hell?: boolean }) {
+  return (
+    <a href={href} className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`} target="_blank" rel="noopener noreferrer">
+      {text}
+    </a>
   );
 }
 
@@ -30,7 +39,7 @@ export default function Services() {
             Ich will, dass du genau weißt, worauf du dich einlässt. Deshalb gibt es bei mir keine Abos, keine
             Verträge und keine versteckten Kosten. Du suchst dir aus, was gerade zu dir passt.
           </p>
-          <p className="lead">Und wenn du unsicher bist: Das Kennenlerngespräch ist kostenlos.</p>
+          <p className="lead">Und wenn du unsicher bist: Das Kennenlerngespräch ist kostenlos. Du kannst direkt hier buchen und sicher über Stripe bezahlen, oder wir sprechen erst und ich schicke dir danach den Link.</p>
         </div>
       </section>
 
@@ -58,7 +67,10 @@ export default function Services() {
               <strong>Meine Garantie:</strong> Wenn du nach den drei Sessions nicht zufrieden bist, bekommst du dein
               Geld zurück. Ohne Diskussion. Auch wenn wir alle drei Sessions zusammen gearbeitet haben.
             </p>
-            <Cta hell text="Mit dem Starter Paket loslegen" />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.starter} text="Starter Paket buchen" />
+              <Cta text="Erst kennenlernen" />
+            </div>
           </div>
 
           <div id="einzelstunde" className="angebot preis-karte">
@@ -78,7 +90,10 @@ export default function Services() {
               <li>Jede Session wird einzeln abgerechnet</li>
               <li>Pause machen? Jederzeit okay.</li>
             </ul>
-            <Cta />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.einzelsession} text="Sessions buchen" />
+              <Cta />
+            </div>
           </div>
         </div>
       </section>
@@ -90,7 +105,7 @@ export default function Services() {
             <span aria-hidden="true">🤝</span>
             <span>
               <strong>Buddy-System, +20 %:</strong> Beim Starter Paket und bei Einzelsessions kannst du einen Freund
-              mitbringen. Sein Blick von außen ist oft Gold wert.
+              mitbringen. Sein Blick von außen ist oft Gold wert. Beim Bezahlen setzt du dafür einfach ein Häkchen.
             </span>
           </p>
         </div>
@@ -134,11 +149,13 @@ export default function Services() {
                 <h4>Top Rope</h4>
                 <div className="option__preis">360 €</div>
                 <p style={{ margin: 0 }}>Ich bin beim Übungsdate dabei, gebe dir direkt Feedback und greife ein, wenn du hängst.</p>
+                <Buchen href={ZAHLUNGSLINKS.topRope} text="Top Rope buchen" />
               </div>
               <div className="option">
                 <h4>Free Solo</h4>
                 <div className="option__preis">260 €</div>
                 <p style={{ margin: 0 }}>Nur du und meine Kollegin. Näher an der echten Situation. Das Feedback kommt danach.</p>
+                <Buchen href={ZAHLUNGSLINKS.freeSolo} text="Free Solo buchen" />
               </div>
             </div>
             <p className="hinweis">Vorbesprechung und Debriefing mit mir sind in beiden Varianten enthalten.</p>
@@ -156,7 +173,7 @@ export default function Services() {
             <div className="preis">
               ab 200 € <small>ab 3 Personen</small>
             </div>
-            <p style={{ opacity: 0.85 }}>200 € für 3 Personen, + 10 € für jede weitere</p>
+            <p style={{ opacity: 0.85 }}>200 € für 3 Personen, + 10 € für jede weitere. Die Zahl weiterer Personen wählst du beim Bezahlen.</p>
             <p>
               Ihr seid ein paar Freunde, eine WG oder ein Team, und das Thema Dating beschäftigt euch alle? Dann
               machen wir das zusammen.
@@ -165,7 +182,10 @@ export default function Services() {
               Ihr könnt vorher ein Thema anfragen, zum Beispiel Ansprechen, Online-Dating oder das erste Date. Oder
               wir lassen es offen und schauen, was euch gerade beschäftigt.
             </p>
-            <Cta hell text="Gruppe anfragen" />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.gruppe} text="Für eure Gruppe buchen" />
+              <Cta text="Gruppe anfragen" />
+            </div>
           </div>
           <div>
             <h2>Gemeinsam lernt es sich leichter</h2>

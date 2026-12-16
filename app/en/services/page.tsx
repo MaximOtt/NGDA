@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ZAHLUNGSLINKS } from "@/zahlung";
 
 export const metadata: Metadata = {
   title: "Prices and packages",
@@ -12,6 +13,14 @@ function Cta({ text = "Book a free intro call", hell = false }: { text?: string;
     <Link href="/en/free-call" className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`}>
       {text}
     </Link>
+  );
+}
+
+function Buchen({ href, text = "Book now", hell = false }: { href: string; text?: string; hell?: boolean }) {
+  return (
+    <a href={href} className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`} target="_blank" rel="noopener noreferrer">
+      {text}
+    </a>
   );
 }
 
@@ -30,7 +39,7 @@ export default function ServicesEn() {
             I want you to know exactly what you're getting into. That's why there are no subscriptions, no contracts
             and no hidden costs. You pick whatever suits you right now. All sessions are available in English.
           </p>
-          <p className="lead">And if you're not sure yet: the intro call is free.</p>
+          <p className="lead">And if you're not sure yet: the intro call is free. You can book and pay securely via Stripe right here, or we talk first and I send you the link afterwards.</p>
         </div>
       </section>
 
@@ -58,7 +67,10 @@ export default function ServicesEn() {
               <strong>My guarantee:</strong> If you're not happy after the three sessions, you get your money back. No
               discussion. Even if we've done all three sessions together.
             </p>
-            <Cta hell text="Start with the Starter Package" />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.starter} text="Book the Starter Package" />
+              <Cta text="Free intro call first" />
+            </div>
           </div>
 
           <div id="einzelstunde" className="angebot preis-karte">
@@ -78,7 +90,10 @@ export default function ServicesEn() {
               <li>Each session is billed separately</li>
               <li>Need a break? Always fine.</li>
             </ul>
-            <Cta />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.einzelsession} text="Book sessions" />
+              <Cta />
+            </div>
           </div>
         </div>
       </section>
@@ -90,7 +105,7 @@ export default function ServicesEn() {
             <span aria-hidden="true">🤝</span>
             <span>
               <strong>Buddy system, +20%:</strong> For the Starter Package and single sessions you can bring a friend.
-              An outside view is often worth its weight in gold.
+              An outside view is often worth its weight in gold. Just tick the box when you pay.
             </span>
           </p>
         </div>
@@ -134,11 +149,13 @@ export default function ServicesEn() {
                 <h4>Top Rope</h4>
                 <div className="option__preis">€360</div>
                 <p style={{ margin: 0 }}>I'm there during the practice date, give you feedback on the spot and step in if you get stuck.</p>
+                <Buchen href={ZAHLUNGSLINKS.topRope} text="Book Top Rope" />
               </div>
               <div className="option">
                 <h4>Free Solo</h4>
                 <div className="option__preis">€260</div>
                 <p style={{ margin: 0 }}>Just you and my colleague. Closer to the real thing. The feedback comes afterwards.</p>
+                <Buchen href={ZAHLUNGSLINKS.freeSolo} text="Book Free Solo" />
               </div>
             </div>
             <p className="hinweis">The prep talk and debrief with me are included in both options.</p>
@@ -156,7 +173,7 @@ export default function ServicesEn() {
             <div className="preis">
               from €200 <small>3+ people</small>
             </div>
-            <p style={{ opacity: 0.85 }}>€200 for 3 people, + €10 for each additional person</p>
+            <p style={{ opacity: 0.85 }}>€200 for 3 people, + €10 for each additional person. You choose the number of extra people when you pay.</p>
             <p>
               You're a group of friends, flatmates or a team, and dating is on all your minds? Then let's do it
               together.
@@ -165,7 +182,10 @@ export default function ServicesEn() {
               You can ask for a topic in advance, for example approaching people, online dating or the first date. Or
               we keep it open and see what's on your mind.
             </p>
-            <Cta hell text="Ask about a group" />
+            <div className="btn-reihe">
+              <Buchen hell href={ZAHLUNGSLINKS.gruppe} text="Book for your group" />
+              <Cta text="Ask about a group" />
+            </div>
           </div>
           <div>
             <h2>Learning is easier together</h2>

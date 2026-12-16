@@ -25,6 +25,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     absaetze: [
       "Das erste Kennenlerngespräch ist unverbindlich und begründet keine Verpflichtung zur Buchung weiterer Leistungen.",
       "Ein Vertrag über Coaching oder andere Leistungen kommt zustande, sobald beide Seiten das jeweilige Angebot vereinbart haben.",
+      "Bucht der Kunde ein Angebot online über einen Zahlungslink, kommt der Vertrag mit Abschluss der Zahlung zustande. Die Termine vereinbaren wir anschließend gemeinsam.",
       "Die vereinbarten Leistungen, Preise und Zahlungsbedingungen werden vor Vertragsschluss festgehalten. Mit seiner Unterschrift bestätigt der Kunde, dass er die vereinbarten Bedingungen sowie diese AGB zur Kenntnis genommen hat und ihnen zustimmt.",
     ],
   },
@@ -34,7 +35,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
       "Es gelten die Preise, die zum Zeitpunkt der Buchung auf der Website unter niceguysdatingacademy.de/services angegeben sind, bzw. die vor der Buchung individuell vereinbarten Preise. Die vereinbarten Preise werden vor Vertragsschluss festgehalten.",
       "Das Starter Paket ist im Voraus und vor Beginn des Coachings zu bezahlen. Weitere Leistungen werden einzeln abgerechnet.",
       "Leistungen, deren Preis individuell vereinbart wird (zum Beispiel Infield Coaching oder Live-Support), werden vor der Buchung bzw. vor Beginn der Unterstützung mitgeteilt. Live-Support wird minutengenau abgerechnet.",
-      "Die Zahlung erfolgt per Überweisung, PayPal oder – sofern ein entsprechendes SEPA-Lastschriftmandat erteilt wurde – per Lastschrift.",
+      "Die Zahlung erfolgt per Überweisung, PayPal, online über den Zahlungsdienstleister Stripe oder – sofern ein entsprechendes SEPA-Lastschriftmandat erteilt wurde – per Lastschrift.",
       "Rechnungen für weitere Coaching-Sessions und zusätzliche Leistungen sind spätestens innerhalb von 14 Tagen nach Rechnungsdatum zu bezahlen. Wird vor Ablauf dieser Frist eine weitere Session vereinbart, muss die offene Rechnung spätestens vor dieser Session beglichen sein.",
     ],
   },
