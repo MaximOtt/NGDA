@@ -345,3 +345,19 @@ html, body { overflow-x: clip; }
 .prosa__platzhalter { aspect-ratio: 4/5; border-radius: 20px; background: var(--terrakotta); color: var(--text);
   display: grid; place-items: center; text-align: center; padding: 1rem; font-weight: 700; }
 @media (max-width: 700px) { .prosa__bild { float: none; width: 100%; max-width: 360px; margin: 0 0 1.5rem; } }
+
+/* Über mich: Kacheln */
+.ueber { display: grid; gap: 1.5rem; }
+.ueber__oben { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 1.5rem; align-items: stretch; }
+.ueber__links { display: flex; flex-direction: column; }
+.ueber__links .ueber__karte { flex: 1; }
+.ueber__bild { margin: 0; position: relative; min-height: 420px; }
+.ueber__bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; border-radius: var(--radius); }
+.ueber__karte h2 { font-size: clamp(1.4rem, 2.6vw, 1.8rem); margin: .3rem 0 .8rem; }
+.ueber__karte p { max-width: 75ch; }
+.ueber__karte > :last-child { margin-bottom: 0; }
+@media (max-width: 860px) {
+  .ueber__oben { grid-template-columns: 1fr; }
+  .ueber__bild { min-height: 0; }
+  .ueber__bild img { position: static; height: auto; }
+}
