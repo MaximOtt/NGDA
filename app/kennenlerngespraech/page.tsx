@@ -25,7 +25,7 @@ export default function Kennenlerngespraech() {
           <ol className="ablauf">
             <li>Ich melde mich mit einigen Terminvorschlägen bei dir.</li>
             <li>In einem kurzen Telefonat oder Videocall schauen wir uns an, ob wir gut zusammen passen.</li>
-            <li>Wenn wir beide das Gefühl haben, dass es gut passt, vereinbaren wir die ersten drei Sessions.</li>
+            <li>Wenn wir beide das Gefühl haben, dass es gut passt, buchst du deine gewünschten Produkte und wir vereinbaren die Termine.</li>
             <li>Wenn es nicht passen sollte, lösche ich alle deine persönlichen Daten wieder.</li>
           </ol>
         </div>

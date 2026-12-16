@@ -25,7 +25,7 @@ export default function FreeCall() {
           <ol className="ablauf">
             <li>I&apos;ll get back to you with a few possible times.</li>
             <li>In a short phone or video call, we see whether we&apos;re a good fit.</li>
-            <li>If we both feel it&apos;s a good match, we book the first three sessions.</li>
+            <li>If we both feel it&apos;s a good match, you book the packages you want and we schedule the sessions.</li>
             <li>If it&apos;s not a fit, I delete all your personal data.</li>
           </ol>
         </div>
