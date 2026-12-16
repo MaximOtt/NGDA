@@ -12,7 +12,7 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header__inner">
-        <Logo />
+        <Logo orte />
         <button
           className="menu-btn"
           aria-label={offen ? "Menü schließen" : "Menü öffnen"}

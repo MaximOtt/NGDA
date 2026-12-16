@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Welle from "@/components/Welle";
+import AngebotsLeiste from "@/components/AngebotsLeiste";
 
 const themen = [
   {
@@ -119,7 +120,7 @@ export default function Home() {
       <section className="hero">
         <div className="container hero__grid">
           <div>
-            <span className="tag">Dating-Coaching · Ulm · München · online</span>
+            <span className="tag">Dating-Coaching für nette Typen</span>
             <h1>
               Niemand schämt sich für einen <span className="akzent">Kochkurs</span>
             </h1>
@@ -149,15 +150,18 @@ export default function Home() {
             />
             <div className="hero__badge">
               <strong>Geld-zurück-Garantie</strong>
-              auf die ersten drei Coachingstunden
+              auf das Starter Paket
             </div>
           </div>
         </div>
         <Welle />
       </section>
 
+      {/* ANGEBOTE (Miniansicht) */}
+      <AngebotsLeiste />
+
       {/* MISSION */}
-      <section className="section section--dunkel" style={{ paddingTop: "3rem" }}>
+      <section className="section">
         <div className="container grid-2">
           <div>
             <span className="tag">Warum ich das mache</span>
@@ -174,7 +178,7 @@ export default function Home() {
       </section>
 
       {/* FÜR WEN */}
-      <section className="section">
+      <section className="section section--creme">
         <div className="container grid-2">
           <div className="bild-rund">
             <Image
@@ -208,7 +212,7 @@ export default function Home() {
       </section>
 
       {/* WAS SICH ÄNDERT */}
-      <section className="section section--creme">
+      <section className="section">
         <div className="container">
           <span className="tag">Was du lernst</span>
           <h2>Was sich für dich ändert</h2>
@@ -242,7 +246,7 @@ export default function Home() {
       </section>
 
       {/* ZUSAMMENARBEIT */}
-      <section className="section">
+      <section className="section section--creme">
         <div className="container">
           <span className="tag">Zusammenarbeit</span>
           <h2>So arbeiten wir zusammen</h2>
@@ -308,9 +312,9 @@ export default function Home() {
           <span className="tag">Preise</span>
           <h2>Was kostet das Ganze?</h2>
           <p className="lead">
-            Die ersten drei Stunden kosten zusammen <strong>199 €</strong>. Wenn du nicht zufrieden bist,
-            bekommst du dein Geld zurück. Danach entscheidest du selbst, ob du für <strong>99 € pro Stunde</strong>{" "}
-            weitermachen möchtest.
+            Das Starter Paket mit drei Stunden kostet <strong>200 €</strong>. Wenn du nicht zufrieden bist,
+            bekommst du dein Geld zurück. Danach entscheidest du selbst, wie es weitergeht: mit Einzelstunden für{" "}
+            <strong>100 €</strong>, einem Übungsdate oder ganz in deinem Tempo.
           </p>
           <div className="btn-reihe">
             <Link href="/kennenlerngespraech" className="btn btn--primaer">

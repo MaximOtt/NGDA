@@ -4,13 +4,22 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Preise und Angebote",
   description:
-    "Die ersten drei Coachingstunden für 199 € mit Zufriedenheitsgarantie, danach 99 € pro Stunde. Keine Abos, keine Vertragsbindung.",
+    "Starter Paket mit drei Coachingstunden für 200 € inklusive Geld-zurück-Garantie, Dating Paket mit Übungsdate, Gruppencoaching und Einzelstunden für 100 €. Ohne Abo, ohne Vertragsbindung.",
 };
+
+function Cta({ text = "Kennenlerngespräch vereinbaren", hell = false }: { text?: string; hell?: boolean }) {
+  return (
+    <Link href="/kennenlerngespraech" className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`}>
+      {text}
+    </Link>
+  );
+}
 
 export default function Services() {
   return (
     <>
-      <section className="section">
+      {/* EINSTIEG */}
+      <section className="section" style={{ paddingBottom: "2rem" }}>
         <div className="container">
           <span className="tag">Preise und Angebote</span>
           <h1>
@@ -18,173 +27,199 @@ export default function Services() {
           </h1>
           <hr className="strich" />
           <p className="lead">
-            Ich will, dass du genau weißt, worauf du dich einlässt. Deshalb gibt es bei mir keine teuren
-            Komplettpakete, keine Abos und keine langfristigen Verpflichtungen.
+            Ich will, dass du genau weißt, worauf du dich einlässt. Deshalb gibt es bei mir keine Abos, keine
+            Verträge und keine versteckten Kosten. Du suchst dir aus, was gerade zu dir passt.
           </p>
-          <p className="lead">
-            Du weißt von Anfang an, was es kostet. Für die ersten drei Stunden zahlst du einmalig 199 €. Wenn du
-            nicht zufrieden bist, bekommst du dein Geld zurück, auch wenn wir bereits alle drei Stunden
-            miteinander gearbeitet haben.
-          </p>
+          <p className="lead">Und wenn du unsicher bist: Das Kennenlerngespräch ist kostenlos.</p>
+        </div>
+      </section>
 
-          <div className="grid-2" style={{ alignItems: "stretch", marginTop: "3rem" }}>
-            <div className="preis-karte preis-karte--hervor">
-              <span className="tag">Der Einstieg</span>
-              <h3>Die ersten drei Stunden</h3>
-              <div className="preis">
-                199 € <small>einmalig</small>
-              </div>
-              <p style={{ opacity: 0.85 }}>inklusive Zufriedenheitsgarantie</p>
-              <p>
-                Die ersten drei Stunden bilden den Einstieg in unsere gemeinsame Arbeit. Wir schauen uns an, wo
-                du gerade stehst, was du bisher ausprobiert hast und an welchen konkreten Situationen du
-                arbeiten möchtest.
-              </p>
-              <p>
-                Dabei geht es nicht nur um Theorie. Wir analysieren echte Situationen, besprechen mögliche
-                nächste Schritte und probieren erste Übungen gemeinsam aus.
-              </p>
-              <Link href="/kennenlerngespraech" className="btn btn--primaer">
-                Kennenlerngespräch vereinbaren
-              </Link>
+      {/* STARTER + EINZELSTUNDE */}
+      <section className="section" style={{ paddingTop: "1.5rem" }}>
+        <div className="container grid-2" style={{ alignItems: "stretch" }}>
+          <div id="starter-paket" className="angebot preis-karte preis-karte--hervor">
+            <span className="badge">Für den Einstieg</span>
+            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Starter Paket</h2>
+            <div className="preis">
+              200 € <small>für 3 Stunden</small>
             </div>
-            <div className="preis-karte">
-              <span className="tag">Danach</span>
-              <h3>Einzelstunden</h3>
-              <div className="preis">
-                99 € <small>pro Stunde</small>
-              </div>
-              <p className="hinweis">Wenn du weitermachen möchtest, kostet jede weitere Stunde 99 €.</p>
-              <ul className="haken">
-                <li>Keine Vertragsbindung</li>
-                <li>Keine Mindestanzahl an Terminen</li>
-                <li>Keine verpflichtenden Folgetermine</li>
-                <li>Jede Stunde wird einzeln abgerechnet</li>
-              </ul>
+            <p style={{ opacity: 0.85 }}>mit Geld-zurück-Garantie</p>
+            <p>
+              Drei Stunden, in denen wir uns anschauen, wo du stehst und wo du hinwillst. Nicht nur Theorie: Wir
+              nehmen echte Situationen aus deinem Leben auseinander und probieren erste Übungen gemeinsam aus.
+            </p>
+            <ul className="haken">
+              <li>Wir klären deine Ziele und deine aktuelle Situation.</li>
+              <li>Wir finden heraus, was dich beim Dating bisher zurückhält.</li>
+              <li>Wir arbeiten an einer konkreten Situation, zum Beispiel Ansprechen, Chatten oder das Date selbst.</li>
+              <li>Du bekommst zwischen den Stunden eine kleine Aufgabe zum Ausprobieren.</li>
+            </ul>
+            <p>
+              <strong>Meine Garantie:</strong> Wenn du nach den drei Stunden nicht zufrieden bist, bekommst du dein
+              Geld zurück. Ohne Diskussion. Auch wenn wir alle drei Stunden zusammen gearbeitet haben.
+            </p>
+            <Cta hell text="Mit dem Starter Paket loslegen" />
+          </div>
+
+          <div id="einzelstunde" className="angebot preis-karte">
+            <span className="tag">Danach</span>
+            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Einzelstunde</h2>
+            <div className="preis">
+              100 € <small>pro Stunde</small>
+            </div>
+            <p className="hinweis">Für alle, die dranbleiben wollen.</p>
+            <p>
+              Dating lernt man nicht an einem Wochenende. Genauso wenig wie Tanzen. Mit Einzelstunden machen wir da
+              weiter, wo du gerade stehst. Stunde für Stunde, in deinem Tempo.
+            </p>
+            <ul className="haken">
+              <li>Keine Vertragsbindung</li>
+              <li>Keine Mindestanzahl an Terminen</li>
+              <li>Jede Stunde wird einzeln abgerechnet</li>
+              <li>Pause machen? Jederzeit okay.</li>
+            </ul>
+            <Cta />
+          </div>
+        </div>
+      </section>
+
+      {/* BUDDY */}
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <div id="buddy" className="angebot buddy-box">
+            <div className="buddy-box__icon" aria-hidden="true">🤝</div>
+            <div>
+              <span className="tag" style={{ marginBottom: "0.4rem" }}>Buddy-System · +20 %</span>
+              <h3>Bring einen Freund mit</h3>
               <p>
-                Du entscheidest selbst, wann und wie oft wir uns treffen. Wenn du eine Pause machen möchtest, ist
-                das genauso in Ordnung.
+                Beim Starter Paket und bei Einzelstunden kannst du für 20 % Aufpreis einen Freund mitbringen. Im
+                Mittelpunkt stehst trotzdem du. Aber dein Kumpel kennt dich, und sein Blick von außen ist oft Gold
+                wert. Er darf gerne mitreden.
               </p>
             </div>
           </div>
         </div>
       </section>
 
+      {/* DATING PAKET */}
       <section className="section section--creme">
         <div className="container grid-2" style={{ alignItems: "start" }}>
           <div>
-            <span className="tag">Typischer Ablauf</span>
-            <h2>So laufen die ersten drei Stunden ab</h2>
+            <span className="tag">Üben, bevor es zählt</span>
+            <h2>Dating Paket</h2>
+            <hr className="strich" />
+            <p className="lead">
+              Reden und Analysieren ist gut. Aber irgendwann muss man es auch ausprobieren. Am besten dort, wo nichts
+              auf dem Spiel steht.
+            </p>
             <ol className="ablauf">
-              <li>Wir klären deine Ziele und deine aktuelle Situation.</li>
-              <li>Wir analysieren, was dich beim Dating bisher zurückhält.</li>
               <li>
-                Wir arbeiten an einer konkreten Situation, zum Beispiel Ansprechen, Chatten oder wie man sich bei
-                einem Date verhält.
+                <span><strong>Vorbesprechung mit mir.</strong> Was willst du üben? Worauf achten wir? Wir legen fest, wie
+                das Date laufen soll.</span>
               </li>
-              <li>Du bekommst eine überschaubare Aufgabe, die du zwischen den Sitzungen ausprobieren kannst.</li>
               <li>
-                Beim nächsten Treffen schauen wir uns gemeinsam an, was funktioniert hat und was du daraus
-                gelernt hast.
+                <span><strong>Das Übungsdate.</strong> Du triffst eine meiner Kolleginnen und führst ein möglichst
+                natürliches Gespräch. Oder ihr spielt gezielt Situationen durch.</span>
+              </li>
+              <li>
+                <span><strong>Debriefing mit mir.</strong> Wir gehen alles durch: Was lief gut, was probierst du beim
+                nächsten Mal anders?</span>
               </li>
             </ol>
-            <p style={{ marginTop: "1.5rem" }}>
-              Am Ende der ersten drei Stunden hast du ein klares Verständnis dafür, woran du arbeiten kannst und
-              welche nächsten Schritte für dich sinnvoll sind.
+            <p className="hinweis" style={{ marginTop: "1.2rem" }}>
+              Es geht um Rollenspiel und gezieltes Üben. Nicht um Matchmaking und nicht um echte Dates.
             </p>
           </div>
-          <div className="karte">
-            <span className="tag">Versprochen</span>
-            <h3>Meine Zufriedenheitsgarantie</h3>
-            <p>
-              Wenn du nach den ersten drei Stunden nicht zufrieden bist, bekommst du dein Geld zurück. Ohne
-              Diskussionen, auch wenn wir bereits alle drei Stunden miteinander gearbeitet haben.
-            </p>
-            <p style={{ marginBottom: 0 }}>Danach entscheidest du selbst, ob und wie du weitermachen möchtest.</p>
+          <div id="dating-paket" className="angebot preis-karte">
+            <h3>Zwei Varianten</h3>
+            <p className="hinweis">Wie beim Klettern: mit Sicherung oder ohne.</p>
+            <div className="optionen">
+              <div className="option">
+                <h4>Top Rope</h4>
+                <div className="option__preis">360 €</div>
+                <p style={{ margin: 0 }}>Ich bin beim Übungsdate dabei, gebe dir direkt Feedback und greife ein, wenn du hängst.</p>
+              </div>
+              <div className="option">
+                <h4>Free Solo</h4>
+                <div className="option__preis">260 €</div>
+                <p style={{ margin: 0 }}>Nur du und meine Kollegin. Näher an der echten Situation. Das Feedback kommt danach.</p>
+              </div>
+            </div>
+            <p className="hinweis">Vorbesprechung und Debriefing mit mir sind in beiden Varianten enthalten.</p>
+            <Cta hell text="Dating Paket anfragen" />
           </div>
         </div>
       </section>
 
+      {/* GRUPPE */}
       <section className="section">
-        <div className="container">
-          <span className="tag">Noch mehr Praxis</span>
-          <h2>Ausprobieren statt nur reden</h2>
-          <hr className="strich" />
-          <p className="lead">
-            Reden und Analysieren ist gut. Aber irgendwann muss man die Dinge auch ausprobieren. Dafür gibt es
-            ein paar zusätzliche Möglichkeiten.
-          </p>
-          <p className="hinweis">
-            Diese Angebote stehen dir nach den ersten drei Coachingstunden zur Verfügung. Sie hängen von meiner
-            Verfügbarkeit und den jeweiligen Umständen ab.
-          </p>
-          <div className="grid-3" style={{ marginTop: "2.5rem", alignItems: "stretch" }}>
-            <div className="preis-karte">
-              <h3>Übungsdates</h3>
-              <div className="preis" style={{ fontSize: "2rem" }}>
-                59 € <small>pro Stunde</small>
-              </div>
-              <p>
-                Manchmal hilft es, Dinge nicht nur zu besprechen, sondern direkt auszuprobieren. Bei einem
-                persönlichen Treffen mit einer meiner Associates, auf Wunsch auch mit mir, kannst du
-                verschiedene Situationen und Gesprächsverläufe üben:
-              </p>
-              <ul className="haken">
-                <li>
-                  <strong>Das Date durchspielen:</strong> Du führst ein möglichst natürliches Gespräch und bekommst
-                  anschließend ausführliches Feedback.
-                </li>
-                <li>
-                  <strong>Aktiv üben:</strong> Du probierst verschiedene Situationen aus, bekommst direkt Feedback
-                  und kannst es gleich noch einmal versuchen.
-                </li>
-                <li>
-                  <strong>Mit oder ohne mich:</strong> Je nachdem, was du üben möchtest, kann ich dabei sein und
-                  dich unterstützen oder du übst direkt mit einer meiner Associates.
-                </li>
-              </ul>
-              <p className="hinweis">
-                Der Preis gilt für die Zeit meiner Associates. Dabei geht es um Rollenspiele und gezieltes Üben,
-                nicht um Matchmaking oder echte Dates.
-              </p>
+        <div className="container grid-2" style={{ alignItems: "center" }}>
+          <div id="alle-fuer-einen" className="angebot preis-karte preis-karte--hervor">
+            <span className="tag">Für Gruppen bis 10 Personen</span>
+            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Alle für einen</h2>
+            <div className="preis">
+              200 € <small>für 3 Personen</small>
             </div>
-            <div className="preis-karte">
-              <h3>Infield Coaching</h3>
-              <div className="preis" style={{ fontSize: "2rem" }}>
-                <small>Preis nach Absprache</small>
-              </div>
-              <p>Manchmal versteht man etwas am besten, wenn man es direkt in der Praxis erlebt.</p>
-              <p>
-                Wir gehen gemeinsam in eine reale soziale Umgebung, zum Beispiel in eine Bar, auf eine
-                Veranstaltung oder auch in dein Fitnessstudio. Ich zeige dir bei Bedarf, wie ich auf Menschen
-                zugehe und Gespräche beginne. Anschließend probierst du es selbst aus und bekommst direktes
-                Feedback.
-              </p>
-              <p>
-                So kannst du das Gelernte Schritt für Schritt in einer natürlichen Umgebung umsetzen. Gestaltung
-                und Dauer stimmen wir individuell ab.
-              </p>
-            </div>
-            <div className="preis-karte">
-              <h3>Live-Support</h3>
-              <div className="preis" style={{ fontSize: "2rem" }}>
-                <small>Konditionen nach Absprache</small>
-              </div>
-              <p>
-                Falls du gerade mal wirklich nicht weiter weißt, kannst du dich per WhatsApp melden und ich gebe
-                dir, so bald ich kann, eine Antwort.
-              </p>
-            </div>
+            <p style={{ opacity: 0.85 }}>+ 10 € für jede weitere Person</p>
+            <p>
+              Ihr seid ein paar Freunde, eine WG oder ein Team, und das Thema Dating beschäftigt euch alle? Dann
+              machen wir das zusammen.
+            </p>
+            <p>
+              Ihr könnt vorher ein Thema anfragen, zum Beispiel Ansprechen, Online-Dating oder das erste Date. Oder
+              wir lassen es offen und schauen, was euch gerade beschäftigt.
+            </p>
+            <Cta hell text="Gruppe anfragen" />
+          </div>
+          <div>
+            <h2>Gemeinsam lernt es sich leichter</h2>
+            <p className="lead">
+              Wenn die anderen dieselben Fragen haben, fällt das Fragen gleich leichter. Und man lacht mehr dabei.
+            </p>
+            <p>
+              Rechenbeispiel: Zu dritt zahlt ihr 200 €. Zu fünft sind es 220 €, zu zehnt 270 €. Wie ihr das unter euch
+              aufteilt, ist eure Sache.
+            </p>
           </div>
         </div>
       </section>
 
+      {/* INDIVIDUELL */}
+      <section className="section section--creme">
+        <div className="container">
+          <div id="individuell" className="angebot">
+            <span className="tag">Individuelle Angebote</span>
+            <h2>Du brauchst etwas anderes?</h2>
+            <hr className="strich" />
+            <p className="lead">Kein Problem. Sprich mich an, und wir finden etwas, das passt. Zum Beispiel:</p>
+            <div className="grid-2" style={{ marginTop: "1.5rem", alignItems: "stretch" }}>
+              <div className="karte">
+                <h3>Infield Coaching</h3>
+                <p style={{ marginBottom: 0 }}>
+                  Wir gehen zusammen raus, in eine Bar, auf eine Veranstaltung oder in dein Fitnessstudio. Ich zeige
+                  dir, wie ich Gespräche anfange. Dann probierst du es selbst, und ich gebe dir direkt Feedback.
+                </p>
+              </div>
+              <div className="karte">
+                <h3>Live-Support</h3>
+                <p style={{ marginBottom: 0 }}>
+                  Du sitzt vor einer Nachricht und weißt nicht weiter? Schreib mir per WhatsApp, und ich antworte, so
+                  schnell ich kann.
+                </p>
+              </div>
+            </div>
+            <p className="hinweis" style={{ marginTop: "1.2rem" }}>Preis und Umfang besprechen wir vorher.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
       <section className="section section--dunkel">
         <div className="container cta">
           <h2>Noch Fragen?</h2>
           <p className="lead">
-            Wir können gerne erst einmal unverbindlich darüber sprechen, was du dir vorstellst und ob mein
-            Coaching zu dir passt. Du musst dich zu nichts verpflichten.
+            Lass uns erst einmal unverbindlich reden. Was stellst du dir vor? Passt mein Coaching zu dir? Du musst
+            dich zu nichts verpflichten.
           </p>
           <div className="btn-reihe">
             <Link href="/kennenlerngespraech" className="btn btn--primaer">

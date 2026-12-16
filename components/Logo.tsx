@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function Logo({ hell = false }: { hell?: boolean }) {
+export default function Logo({ hell = false, orte = false }: { hell?: boolean; orte?: boolean }) {
   return (
     <Link href="/" className="logo" aria-label="Nice Guys Dating Academy, zur Startseite">
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -10,6 +10,7 @@ export default function Logo({ hell = false }: { hell?: boolean }) {
         width={220}
         height={60}
       />
+      {orte ? <span className="logo__orte">Ulm · München · Online</span> : null}
     </Link>
   );
 }

@@ -1,0 +1,48 @@
+export type Angebot = {
+  id: string;
+  name: string;
+  preis: string;
+  preisZusatz?: string;
+  kurz: string;
+  buddy?: boolean;
+  hervorgehoben?: boolean;
+};
+
+export const ANGEBOTE: Angebot[] = [
+  {
+    id: "starter-paket",
+    name: "Starter Paket",
+    preis: "200 €",
+    preisZusatz: "für 3 Stunden",
+    kurz: "Der Einstieg. Drei Coachingstunden mit Geld-zurück-Garantie.",
+    buddy: true,
+    hervorgehoben: true,
+  },
+  {
+    id: "dating-paket",
+    name: "Dating Paket",
+    preis: "ab 260 €",
+    kurz: "Vorbesprechung, Übungsdate mit meiner Kollegin, Debriefing. Üben, bevor es zählt.",
+  },
+  {
+    id: "alle-fuer-einen",
+    name: "Alle für einen",
+    preis: "200 €",
+    preisZusatz: "für 3 Personen",
+    kurz: "Coaching für eure Gruppe, bis 10 Leute. Mit Wunschthema oder frei.",
+  },
+  {
+    id: "einzelstunde",
+    name: "Einzelstunde",
+    preis: "100 €",
+    preisZusatz: "pro Stunde",
+    kurz: "Dranbleiben, Stunde für Stunde. Ohne Vertrag und ohne Abo.",
+    buddy: true,
+  },
+  {
+    id: "individuell",
+    name: "Individuell",
+    preis: "auf Anfrage",
+    kurz: "Infield Coaching, Live-Support oder etwas ganz anderes. Sprich mich an.",
+  },
+];
