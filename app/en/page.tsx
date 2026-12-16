@@ -69,7 +69,7 @@ const kultur = [
   "You can't tell whether she's not interested or just reserved.",
   "You're not sure whether to pay for her or split the bill.",
   "You don't know whether “we should meet up sometime” actually means anything.",
-  "You wonder whether you need perfect German to date here.",
+  "People keep telling you to not bring flowers to dates.",
 ];
 
 const faqs = [
@@ -181,10 +181,10 @@ export default function HomeEn() {
           <h2>Dating in Germany: what's different?</h2>
           <hr className="strich" />
           <p className="lead">
-            You moved here for a job, for your studies or for the bread. And at some point you noticed: dating works a
-            little differently here. Not better, not worse. Just different. Maybe you know some of these:
+            You moved here for your studies or your job. And at some point you noticed: dating doesn&apos;t work for
+            you here. Something seems off. Maybe you know some of these:
           </p>
-          <ul className="kultur-fragen">
+          <ul className="kultur-fragen lead">
             {kultur.map((k) => (
               <li key={k}>{k}</li>
             ))}

@@ -383,5 +383,5 @@ html, body { overflow-x: clip; }
 .section--dunkel .kultur .karte { color: var(--text); } .section--dunkel .kultur .karte h3 { color: var(--text); }
 .section--dunkel .hinweis-en { color: var(--creme); }
 .kultur-fragen { list-style: none; padding: 0; margin: 1.5rem 0 1.8rem; display: grid; gap: .6rem; max-width: 760px; }
-.kultur-fragen li { padding-left: 2rem; position: relative; font-size: 1.05rem; }
+.kultur-fragen li { padding-left: 2rem; position: relative; }
 .kultur-fragen li::before { content: "?"; position: absolute; left: 0; top: -.05em; color: var(--orange); font-weight: 800; font-size: 1.2em; }
