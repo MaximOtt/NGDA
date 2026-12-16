@@ -221,7 +221,13 @@ export default function Home() {
           {themen.map((t, i) => (
             <div
               key={t.titel}
-              className="thema"
+              className={
+                (t.bild
+                  ? themen.slice(0, i).filter((x) => x.bild).length % 2 === 1
+                  : i % 2 === 1)
+                  ? "thema thema--gedreht"
+                  : "thema"
+              }
             >
               {t.bild ? (
                 <div className="thema__bild">
