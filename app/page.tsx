@@ -146,7 +146,7 @@ export default function Home() {
         </div>
       </section>
 
-      <Trenner von="beige" nach="schiefer" />
+      <Trenner von="beige" nach="schiefer" form="ecke-unten" />
       {/* ANGEBOTE (Miniansicht) */}
       <AngebotsLeiste />
 

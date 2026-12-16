@@ -188,7 +188,7 @@ export default function Services() {
             <h2>Du brauchst etwas anderes?</h2>
             <hr className="strich" />
             <p className="lead">Kein Problem. Sprich mich an, und wir finden etwas, das passt. Zum Beispiel:</p>
-            <div className="grid-2" style={{ marginTop: "1.5rem", alignItems: "stretch" }}>
+            <div className="grid-3" style={{ marginTop: "1.5rem", alignItems: "stretch" }}>
               <div className="karte">
                 <h3>Infield Coaching</h3>
                 <p style={{ marginBottom: 0 }}>
@@ -200,6 +200,12 @@ export default function Services() {
                 <p style={{ marginBottom: 0 }}>
                   Du sitzt vor einer Nachricht und weißt nicht weiter? Schreib mir per WhatsApp, und ich antworte, so
                   schnell ich kann.
+                </p>
+              </div>
+              <div className="karte">
+                <h3>Etwas ganz anderes?</h3>
+                <p style={{ marginBottom: 0 }}>
+                  Egal, wo deine Schwierigkeiten liegen: Sprich mit mir, und wir finden eine Lösung.
                 </p>
               </div>
             </div>

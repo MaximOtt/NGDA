@@ -17,12 +17,15 @@ export default function Trenner({
 }: {
   von: Farbe;
   nach: Farbe;
-  form?: "welle" | "ecke";
+  form?: "welle" | "ecke" | "ecke-unten";
   gespiegelt?: boolean;
 }) {
   const pfad =
     form === "welle"
       ? "M0 120V70c180 40 360 50 560 20S1000-10 1200 20c100 15 180 35 240 50v50z"
+      : form === "ecke-unten"
+      ? // Visitenkarte umgedreht: obere Farbe zeigt mit der Spitze nach unten
+        "M0 0L0 10L375 100L1440 15L1440 120L0 120z"
       : // Visitenkarte: links tief, Spitze bei ca. 26 %, dann flach nach rechts abfallend
         "M0 120L0 110L375 20L1440 105L1440 120z";
   return (
