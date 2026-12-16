@@ -1,0 +1,72 @@
+import type { Metadata } from "next";
+import { SITE } from "@/lib";
+
+export const metadata: Metadata = { title: "Datenschutzerklärung", robots: { index: false } };
+
+// ENTWURF – bitte vor dem Livegang prüfen (z. B. mit einem Generator wie e-recht24 oder einem Anwalt).
+
+export default function Datenschutz() {
+  return (
+    <section className="section">
+      <div className="container recht">
+        <h1>Datenschutzerklärung</h1>
+        <hr className="strich" />
+
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          Maxim Ott, Söflinger Str. 131, 89077 Ulm, Deutschland
+          <br />
+          E-Mail: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+        </p>
+
+        <h2>2. Hosting</h2>
+        <p>
+          Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA gehostet. Beim
+          Aufruf der Website verarbeitet Vercel technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit,
+          aufgerufene Seite, Browser-Informationen), um die Seite auszuliefern und vor Missbrauch zu schützen.
+          Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb der Website
+          (Art. 6 Abs. 1 lit. f DSGVO). Vercel ist unter dem EU-US Data Privacy Framework zertifiziert; zusätzlich
+          besteht ein Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
+        </p>
+
+        <h2>3. Keine Cookies, kein Tracking</h2>
+        <p>
+          Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbe-Tools. Die verwendete Schrift
+          wird direkt von unserem Server geladen, es werden dafür keine Daten an Google oder andere Anbieter
+          übertragen.
+        </p>
+
+        <h2>4. Kontaktformular und E-Mail</h2>
+        <p>
+          Wenn du mir über das Formular oder per E-Mail schreibst, verarbeite ich deine Angaben (z. B. Name,
+          E-Mail-Adresse, Telefonnummer und deine Nachricht), um deine Anfrage zu beantworten und ein
+          Kennenlerngespräch zu vereinbaren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Anbahnung eines
+          Vertrags) sowie deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO.
+        </p>
+        <p>
+          Für den Versand der Formularnachrichten nutze ich den Dienst Resend (Resend, Inc., USA). Deine Angaben
+          werden dabei an Resend übertragen und von dort als E-Mail an mich zugestellt. Mit Resend besteht ein
+          Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
+        </p>
+        <p>
+          Wenn nach dem Kennenlerngespräch keine Zusammenarbeit zustande kommt, lösche ich deine Daten. Kommt
+          eine Zusammenarbeit zustande, speichere ich sie so lange, wie es für die Zusammenarbeit und gesetzliche
+          Aufbewahrungspflichten nötig ist.
+        </p>
+
+        <h2>5. Deine Rechte</h2>
+        <p>
+          Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten,
+          auf Datenübertragbarkeit sowie das Recht, der Verarbeitung zu widersprechen. Eine erteilte Einwilligung
+          kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Schreib mir dazu einfach eine E-Mail.
+        </p>
+        <p>
+          Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim
+          Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+        </p>
+
+        <p className="hinweis" style={{ marginTop: "2.5rem" }}>Stand: Dezember 2026</p>
+      </div>
+    </section>
+  );
+}
