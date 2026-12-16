@@ -35,6 +35,11 @@ export default function Datenschutz() {
           wird direkt von unserem Server geladen, es werden dafür keine Daten an Google oder andere Anbieter
           übertragen.
         </p>
+        <p>
+          Im Footer gibt es einen Link zu meinem Instagram-Profil. Es handelt sich um einen einfachen Link, kein
+          eingebettetes Plugin. Erst wenn du darauf klickst, wirst du zu Instagram weitergeleitet. Dort gilt die
+          Datenschutzerklärung von Meta.
+        </p>
 
         <h2>4. Kontaktformular und E-Mail</h2>
         <p>
