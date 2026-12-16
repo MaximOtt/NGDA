@@ -292,3 +292,4 @@ p { margin: 0 0 1em; }
 .zitate li { border-left: 0; border-radius: 18px; background: #fff3ec; }
 .faq details { border-radius: 22px; }
 .btn--primaer { box-shadow: 0 10px 24px -12px rgba(215,133,101,.9); }
+.hero .welle { color: var(--terrakotta) !important; }
