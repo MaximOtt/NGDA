@@ -267,3 +267,84 @@ p { margin: 0 0 1em; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .footer__copy { margin-left: auto; opacity: 0.55; font-size: 0.85rem; }
 @media (max-width: 600px) { .footer__copy { margin-left: 0; width: 100%; } }
+
+/* ===== Design D: Mischung aus B (warm) und C (klar), starker Farbwechsel ===== */
+.trenner { line-height: 0; margin: -1px 0; position: relative; z-index: 1; }
+.trenner svg { display: block; width: 100%; height: clamp(44px, 7vw, 100px); }
+
+.section--nacht { background: var(--text); color: var(--creme); }
+.section--terra { background: var(--terrakotta); color: var(--text); }
+.section--beige { background: var(--beige); }
+.section--nacht h2, .section--nacht h3, .section--nacht h1 { color: var(--creme); }
+.section--nacht .lead, .section--dunkel .lead { color: rgba(243, 237, 227, 0.82); }
+.section--terra .tag, .section--terra .akzent { color: var(--text); }
+.section--terra .tag { opacity: 0.75; }
+.section--terra .strich { background: var(--text); }
+.section--terra .lead { color: var(--text); }
+.section--terra .btn--primaer { background: var(--text); color: var(--creme); }
+.section--terra .btn--primaer:hover { background: #12201f; }
+.section--terra .ablauf li::before { background: rgba(37, 53, 57, 0.12); color: var(--text); }
+.section--nacht .ablauf li::before { background: rgba(243, 237, 227, 0.1); }
+.section--nacht .btn--sekundaer, .section--dunkel .btn--sekundaer { border-color: var(--creme); color: var(--creme); }
+.karte, .preis-karte:not(.preis-karte--hervor), .mini-karte, .faq details { color: var(--text); }
+.section--terra .karte { background: var(--creme); }
+.section--dunkel .karte, .section--nacht .karte { background: var(--creme); }
+
+/* Hero dunkel wie C, Foto-Bogen mit Terrakotta-Form wie B */
+.hero { background: var(--text); color: var(--creme); padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.hero h1 { color: var(--creme); }
+.hero .lead { color: rgba(243, 237, 227, 0.82); }
+.hero .btn--sekundaer { border-color: var(--creme); color: var(--creme); }
+.hero .btn--sekundaer:hover { background: var(--creme); color: var(--text); }
+.hero .welle { display: none; }
+.hero__bild { isolation: isolate; }
+.hero__bild::before {
+  content: ""; position: absolute; inset: 7% -9% -6% 14%; z-index: -1;
+  background: var(--terrakotta); opacity: 0.55;
+  border-radius: 48% 52% 44% 56% / 55% 45% 55% 45%;
+}
+.hero__bild img { border-radius: 999px 999px 32px 32px; box-shadow: none; }
+.hero__badge { color: var(--text); border-radius: 20px; }
+
+/* Header dunkel, passend zum Hero */
+.header { background: rgba(37, 53, 57, 0.96); border-bottom: 1px solid rgba(243, 237, 227, 0.08); }
+.header .nav a:not(.btn) { color: var(--creme); }
+.header .menu-btn { color: var(--creme); }
+.header .logo__svg circle { fill: #f3ede3; }
+.header .logo__svg path[fill="#455658"] { fill: #f3ede3; }
+.header .logo__svg path[fill="#F3EDE3"] { fill: #253539; }
+@media (max-width: 860px) {
+  .nav { background: var(--text); }
+  .nav a:not(.btn) { border-color: rgba(243, 237, 227, 0.12); }
+}
+
+/* Angebots-Leiste auf Terrakotta */
+.leiste { background: var(--terrakotta); color: var(--text); }
+.leiste h2, .leiste__alle { color: var(--text); }
+.leiste .tag { color: var(--text); opacity: 0.75; }
+.mini-karte { background: #fbf6f0; border-radius: 22px; }
+.mini-karte--hervor { box-shadow: 0 0 0 3px var(--text); }
+.mini-karte__band { background: var(--text); }
+
+/* Weichere Bilder und Karten wie B */
+.karte, .preis-karte { border-radius: 24px; }
+.bild-rund img { border-radius: 32px; }
+.thema__bild img { border-radius: 32px 32px 32px 110px; }
+.thema--gedreht .thema__bild img { border-radius: 32px 32px 110px 32px; }
+.zitate li { border-left: 0; border-radius: 16px; background: #fff7f1; }
+.faq details { border-radius: 18px; }
+.section--dunkel .faq details { background: var(--creme); }
+
+/* Footer schließt an den letzten Abschnitt an */
+.footer { background: var(--text); }
+.section--nacht .preis-karte:not(.preis-karte--hervor) { background: var(--creme); }
+.section--terra .preis-karte--hervor { background: var(--text); }
+.section--terra .preis-karte--hervor .btn--primaer { background: var(--orange); color: #fff; }
+.section--terra .hinweis { opacity: 0.85; }
+.section--dunkel .faq summary::after { color: var(--orange); }
+.buddy-box { background: #fbf6f0; }
+.section--nacht .hero__bild img { box-shadow: none; }
+.zitate li { color: var(--text); }
+.section--dunkel .thema + .thema, .section--nacht .thema + .thema { border-top-color: rgba(243,237,227,.15); }
+.karte h3, .karte h4, .preis-karte:not(.preis-karte--hervor) h3 { color: var(--text); }
+html, body { overflow-x: clip; }

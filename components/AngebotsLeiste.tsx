@@ -20,7 +20,7 @@ export default function AngebotsLeiste() {
             href={`/services#${a.id}`}
             className={`mini-karte ${a.hervorgehoben ? "mini-karte--hervor" : ""}`}
           >
-            {a.hervorgehoben ? <span className="mini-karte__band">Für den Einstieg</span> : null}
+            {a.band ? <span className="mini-karte__band">{a.band}</span> : null}
             <h3>{a.name}</h3>
             <div className="mini-karte__preis">
               {a.preis}

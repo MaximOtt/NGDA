@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import Welle from "@/components/Welle";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
+import Trenner from "@/components/Trenner";
 
 const themen = [
   {
@@ -154,14 +154,15 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <Welle />
       </section>
 
+      <Trenner von="nacht" nach="terra" />
       {/* ANGEBOTE (Miniansicht) */}
       <AngebotsLeiste />
 
+      <Trenner von="terra" nach="beige" form="ecke" />
       {/* MISSION */}
-      <section className="section">
+      <section className="section section--beige">
         <div className="container grid-2">
           <div>
             <span className="tag">Warum ich das mache</span>
@@ -177,8 +178,9 @@ export default function Home() {
         </div>
       </section>
 
+      <Trenner von="beige" nach="schiefer" />
       {/* FÜR WEN */}
-      <section className="section section--creme">
+      <section className="section section--dunkel">
         <div className="container grid-2">
           <div className="bild-rund">
             <Image
@@ -211,13 +213,14 @@ export default function Home() {
         </div>
       </section>
 
+      <Trenner von="schiefer" nach="creme" form="ecke" gespiegelt />
       {/* WAS SICH ÄNDERT */}
-      <section className="section">
+      <section className="section section--creme">
         <div className="container">
           <span className="tag">Was du lernst</span>
           <h2>Was sich für dich ändert</h2>
           <hr className="strich" />
-          {themen.map((t, i) => (
+          {themen.slice(0, 4).map((t, j) => { const i = j + 0; return (
             <div
               key={t.titel}
               className={`thema ${themen.slice(0, i).filter((x) => x.bild).length % 2 === 1 ? "thema--gedreht" : ""}`}
@@ -241,12 +244,45 @@ export default function Home() {
                 ))}
               </div>
             </div>
-          ))}
+          ); })}
         </div>
       </section>
 
+      <Trenner von="creme" nach="schiefer" form="ecke" />
+      {/* WAS SICH ÄNDERT, Teil 2 */}
+      <section className="section section--dunkel">
+        <div className="container">
+          {themen.slice(4).map((t, j) => { const i = j + 4; return (
+            <div
+              key={t.titel}
+              className={`thema ${themen.slice(0, i).filter((x) => x.bild).length % 2 === 1 ? "thema--gedreht" : ""}`}
+            >
+              {t.bild ? (
+                <div className="thema__bild">
+                  <Image src={t.bild.src} alt={t.bild.alt} width={900} height={675} />
+                </div>
+              ) : null}
+              <div className={t.bild ? "" : "thema__text-only"}>
+                <h3>{t.titel}</h3>
+                {t.zitate ? (
+                  <ul className="zitate">
+                    {t.zitate.map((z) => (
+                      <li key={z}>„{z}“</li>
+                    ))}
+                  </ul>
+                ) : null}
+                {t.text.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+            </div>
+          ); })}
+        </div>
+      </section>
+
+      <Trenner von="schiefer" nach="terra" />
       {/* ZUSAMMENARBEIT */}
-      <section className="section section--creme">
+      <section className="section section--terra">
         <div className="container">
           <span className="tag">Zusammenarbeit</span>
           <h2>So arbeiten wir zusammen</h2>
@@ -282,8 +318,9 @@ export default function Home() {
         </div>
       </section>
 
+      <Trenner von="terra" nach="nacht" form="ecke" />
       {/* SITZUNG */}
-      <section className="section section--dunkel">
+      <section className="section section--nacht">
         <div className="container grid-2">
           <div>
             <span className="tag">Eine Sitzung</span>
@@ -306,8 +343,9 @@ export default function Home() {
         </div>
       </section>
 
+      <Trenner von="nacht" nach="beige" />
       {/* PREIS */}
-      <section className="section" style={{ padding: "3.5rem 0" }}>
+      <section className="section section--beige" style={{ padding: "3.5rem 0" }}>
         <div className="container cta">
           <span className="tag">Preise</span>
           <h2>Was kostet das Ganze?</h2>
@@ -317,8 +355,9 @@ export default function Home() {
         </div>
       </section>
 
+      <Trenner von="beige" nach="schiefer" form="ecke" gespiegelt />
       {/* FAQ */}
-      <section className="section section--creme">
+      <section className="section section--dunkel">
         <div className="container">
           <span className="tag">FAQ</span>
           <h2>Häufige Fragen</h2>
@@ -335,6 +374,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Trenner von="schiefer" nach="nacht" />
     </>
   );
 }

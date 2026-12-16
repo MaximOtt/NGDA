@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import Trenner from "@/components/Trenner";
 
 export const metadata: Metadata = {
   title: "Preise und Angebote",
@@ -19,7 +20,7 @@ export default function Services() {
   return (
     <>
       {/* EINSTIEG */}
-      <section className="section" style={{ paddingBottom: "2rem" }}>
+      <section className="section section--nacht" style={{ paddingBottom: "3rem" }}>
         <div className="container">
           <span className="tag">Preise und Angebote</span>
           <h1>
@@ -34,8 +35,9 @@ export default function Services() {
         </div>
       </section>
 
+      <Trenner von="nacht" nach="beige" />
       {/* STARTER + EINZELSTUNDE */}
-      <section className="section" style={{ paddingTop: "1.5rem" }}>
+      <section className="section section--beige" style={{ paddingTop: "2.5rem" }}>
         <div className="container grid-2" style={{ alignItems: "stretch" }}>
           <div id="starter-paket" className="angebot preis-karte preis-karte--hervor">
             <span className="badge">Für den Einstieg</span>
@@ -84,7 +86,7 @@ export default function Services() {
       </section>
 
       {/* BUDDY */}
-      <section className="section" style={{ paddingTop: 0 }}>
+      <section className="section section--beige" style={{ paddingTop: 0 }}>
         <div className="container">
           <div id="buddy" className="angebot buddy-box">
             <div className="buddy-box__icon" aria-hidden="true">🤝</div>
@@ -101,8 +103,9 @@ export default function Services() {
         </div>
       </section>
 
+      <Trenner von="beige" nach="terra" form="ecke" />
       {/* DATING PAKET */}
-      <section className="section section--creme">
+      <section className="section section--terra">
         <div className="container grid-2" style={{ alignItems: "start" }}>
           <div>
             <span className="tag">Üben, bevor es zählt</span>
@@ -130,7 +133,8 @@ export default function Services() {
               Es geht um Rollenspiel und gezieltes Üben. Nicht um Matchmaking und nicht um echte Dates.
             </p>
           </div>
-          <div id="dating-paket" className="angebot preis-karte">
+          <div id="dating-paket" className="angebot preis-karte preis-karte--hervor">
+            <span className="badge">Top-Angebot</span>
             <h3>Zwei Varianten</h3>
             <p className="hinweis">Wie beim Klettern: mit Sicherung oder ohne.</p>
             <div className="optionen">
@@ -151,8 +155,9 @@ export default function Services() {
         </div>
       </section>
 
+      <Trenner von="terra" nach="beige" />
       {/* GRUPPE */}
-      <section className="section">
+      <section className="section section--beige">
         <div className="container grid-2" style={{ alignItems: "center" }}>
           <div id="alle-fuer-einen" className="angebot preis-karte preis-karte--hervor">
             <span className="tag">Für Gruppen von 3 bis 10 Personen</span>
@@ -184,8 +189,9 @@ export default function Services() {
         </div>
       </section>
 
+      <Trenner von="beige" nach="schiefer" form="ecke" gespiegelt />
       {/* INDIVIDUELL */}
-      <section className="section section--creme">
+      <section className="section section--dunkel">
         <div className="container">
           <div id="individuell" className="angebot">
             <span className="tag">Individuelle Angebote</span>
@@ -212,8 +218,9 @@ export default function Services() {
         </div>
       </section>
 
+      <Trenner von="schiefer" nach="nacht" />
       {/* CTA */}
-      <section className="section section--dunkel">
+      <section className="section section--nacht">
         <div className="container cta">
           <h2>Noch Fragen?</h2>
           <p className="lead">

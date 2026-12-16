@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import Trenner from "@/components/Trenner";
 
 export const metadata: Metadata = {
   title: "Über mich",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 export default function About() {
   return (
     <>
-      <section className="section">
+      <section className="section section--nacht">
         <div className="container grid-2">
           <div>
             <span className="tag">Über mich</span>
@@ -33,6 +34,7 @@ export default function About() {
         </div>
       </section>
 
+      <Trenner von="nacht" nach="creme" />
       <section className="section section--creme">
         <div className="container grid-3" style={{ alignItems: "stretch" }}>
           <div className="karte">
@@ -88,6 +90,7 @@ export default function About() {
         </div>
       </section>
 
+      <Trenner von="creme" nach="schiefer" form="ecke" />
       <section className="section section--dunkel">
         <div className="container cta">
           <h2>Wir werden uns verstehen, wenn du …</h2>

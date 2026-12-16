@@ -6,6 +6,7 @@ export type Angebot = {
   kurz: string;
   buddy?: boolean;
   hervorgehoben?: boolean;
+  band?: string;
 };
 
 export const ANGEBOTE: Angebot[] = [
@@ -17,12 +18,15 @@ export const ANGEBOTE: Angebot[] = [
     kurz: "Der Einstieg. Drei Coachingstunden mit Geld-zurück-Garantie.",
     buddy: true,
     hervorgehoben: true,
+    band: "Für den Einstieg",
   },
   {
     id: "dating-paket",
     name: "Dating Paket",
     preis: "ab 260 €",
     kurz: "Vorbesprechung, Übungsdate mit meiner Kollegin, Debriefing. Üben, bevor es zählt.",
+    hervorgehoben: true,
+    band: "Top-Angebot",
   },
   {
     id: "alle-fuer-einen",
