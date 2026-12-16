@@ -30,17 +30,9 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
   {
     titel: "4. Preise und Zahlungsbedingungen",
     absaetze: [
-      "Für das Starter Paket (die ersten drei Coachingstunden) gilt ein Gesamtpreis von 200 €. Dieser Betrag ist im Voraus und vor Beginn des Coachings zu bezahlen.",
-      "Jede weitere vereinbarte Einzelstunde kostet 100 €. Diese Stunden werden einzeln abgerechnet.",
-      "Für weitere Leistungen gelten folgende Konditionen:",
-      [
-        "Dating Paket (Vorbesprechung, Übungsdate mit einer Kollegin, Debriefing): 360 € in der Variante „Top Rope“ (mit meiner Teilnahme am Übungsdate), 260 € in der Variante „Free Solo“ (ohne meine Teilnahme am Übungsdate).",
-        "Gruppencoaching „Alle für einen“ (bis 10 Personen): 200 € für bis zu drei Personen, zuzüglich 10 € für jede weitere Person.",
-        "Buddy-System: Beim Starter Paket und bei Einzelstunden kann der Kunde gegen einen Aufpreis von 20 % eine Begleitperson mitbringen.",
-        "Infield Coaching: Preis und Umfang werden individuell vor der Buchung vereinbart.",
-        "Live-Support: Die Nutzung wird minutengenau zu einem erhöhten, individuell vereinbarten Tarif abgerechnet. Der Preis wird vor Beginn der Unterstützung mitgeteilt.",
-        "Sonstige individuelle Angebote: Preis und Umfang werden vor der Buchung vereinbart.",
-      ],
+      "Es gelten die Preise, die zum Zeitpunkt der Buchung auf der Website unter niceguysdatingacademy.de/services angegeben sind, bzw. die vor der Buchung individuell vereinbarten Preise. Die vereinbarten Preise werden vor Vertragsschluss festgehalten.",
+      "Das Starter Paket ist im Voraus und vor Beginn des Coachings zu bezahlen. Weitere Leistungen werden einzeln abgerechnet.",
+      "Leistungen, deren Preis individuell vereinbart wird (zum Beispiel Infield Coaching oder Live-Support), werden vor der Buchung bzw. vor Beginn der Unterstützung mitgeteilt. Live-Support wird minutengenau abgerechnet.",
       "Die Zahlung erfolgt per Überweisung, PayPal oder – sofern ein entsprechendes SEPA-Lastschriftmandat erteilt wurde – per Lastschrift.",
       "Rechnungen für weitere Coachingstunden und zusätzliche Leistungen sind spätestens innerhalb von 14 Tagen nach Rechnungsdatum zu bezahlen. Wird vor Ablauf dieser Frist eine weitere Sitzung vereinbart, muss die offene Rechnung spätestens vor dieser Sitzung beglichen sein.",
     ],
@@ -48,8 +40,8 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
   {
     titel: "5. Zufriedenheitsgarantie für das Starter Paket",
     absaetze: [
-      "Für das Starter Paket über drei Stunden gilt eine freiwillige Zufriedenheitsgarantie.",
-      "Wenn der Kunde mit dem Coaching nicht zufrieden ist, kann er die Rückerstattung des vollständigen Kaufpreises von 200 € (bzw. des Preises inklusive Buddy-Aufpreis) verlangen. Dies gilt auch dann, wenn bereits alle drei Coachingstunden stattgefunden haben.",
+      "Für das Starter Paket (die ersten drei Coachingstunden) gilt eine freiwillige Zufriedenheitsgarantie.",
+      "Wenn der Kunde mit dem Coaching nicht zufrieden ist, kann er die Rückerstattung des vollständigen für das Starter Paket gezahlten Preises verlangen. Dies gilt auch dann, wenn bereits alle drei Coachingstunden stattgefunden haben.",
       "Eine Begründung ist hierfür nicht erforderlich.",
       "Die Zufriedenheitsgarantie gilt ausschließlich für das Starter Paket. Sie gilt nicht automatisch für Einzelstunden oder weitere Leistungen.",
       "Gesetzliche Widerrufs- und sonstige Verbraucherrechte bleiben hiervon unberührt.",

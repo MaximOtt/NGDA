@@ -196,8 +196,7 @@ export default function Services() {
               <div className="karte">
                 <h3>Infield Coaching</h3>
                 <p style={{ marginBottom: 0 }}>
-                  Wir gehen zusammen raus, in eine Bar, auf eine Veranstaltung oder in dein Fitnessstudio. Ich zeige
-                  dir, wie ich Gespräche anfange. Dann probierst du es selbst, und ich gebe dir direkt Feedback.
+                  Wir gehen zusammen raus. Ich zeige dir, wie ich Gespräche anfange. Dann probierst du es selbst, und ich gebe dir direkt Feedback.
                 </p>
               </div>
               <div className="karte">

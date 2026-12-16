@@ -149,8 +149,7 @@ export default function Home() {
               priority
             />
             <div className="hero__badge">
-              <strong>Geld-zurück-Garantie</strong>
-              auf das Starter Paket
+              <strong>Zufriedenheitsgarantie</strong>
             </div>
           </div>
         </div>
@@ -307,23 +306,12 @@ export default function Home() {
       </section>
 
       {/* PREIS */}
-      <section className="section">
+      <section className="section" style={{ padding: "3.5rem 0" }}>
         <div className="container cta">
-          <span className="tag">Preise</span>
-          <h2>Was kostet das Ganze?</h2>
+          <h2 style={{ fontSize: "clamp(1.4rem, 2.6vw, 1.9rem)" }}>Keine Überraschungen, keine versteckten Preise.</h2>
           <p className="lead">
-            Das Starter Paket mit drei Stunden kostet <strong>200 €</strong>. Wenn du nicht zufrieden bist,
-            bekommst du dein Geld zurück. Danach entscheidest du selbst, wie es weitergeht: mit Einzelstunden für{" "}
-            <strong>100 €</strong>, einem Übungsdate oder ganz in deinem Tempo.
+            Alle Angebote und Preise findest du auf einen Blick <Link href="/services">auf der Preisseite</Link>.
           </p>
-          <div className="btn-reihe">
-            <Link href="/kennenlerngespraech" className="btn btn--primaer">
-              Kennenlerngespräch vereinbaren
-            </Link>
-            <Link href="/services" className="btn btn--sekundaer">
-              Preise und Angebote ansehen
-            </Link>
-          </div>
         </div>
       </section>
 
