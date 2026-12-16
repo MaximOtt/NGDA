@@ -6,13 +6,14 @@ import AngebotsLeiste from "@/components/AngebotsLeiste";
 const themen = [
   {
     titel: "Soziale Dynamiken verstehen",
+    bild: { src: "/bilder/weinprobe.jpg", alt: "Menschen bei einer Weinprobe im Kreis um einen Tisch mit Weinflaschen, Gläsern und einem Spiel, von oben betrachtet." },
     text: [
       "Es gibt keinen Osterhasen, es gibt keine Zahnfee und es gibt keine Methode, mit der man jede Frau rumkriegt. Wichtiger als jede Routine ist es zu verstehen, wie Menschen ticken. Ob du es glaubst oder nicht, beide Geschlechter fühlen sich gleich einsam, nur haben sie unterschiedliche Probleme. Ich will dein Mindset so ändern, dass dir Flirten so leicht fällt, wie deine Kollegen nach der Uhrzeit zu fragen.",
     ],
-    bild: { src: "/bilder/aufzug.jpg", alt: "Ein Mann und eine Frau unterhalten sich im Aufzug." },
-  },
+      },
   {
     titel: "Selbstbewusst auftreten",
+    bild: { src: "/bilder/strasse.jpg", alt: "Eine belebte Geschäftsstraße, in der Mitte ein Mann im Mantel mit Aktenkoffer, der selbstbewusst aussieht." },
     text: [
       "„Fake it ’till you make it“ wird unser Motto sein.",
       "Während wir zusammen arbeiten, wirst du merken, dass viele (oft negative) Dinge, die du über dich selbst vielleicht geglaubt hast, gar nicht stimmen. Auch wirst du erleben, dass die Welt ganz anders funktioniert als du dachtest, und dass das andere Geschlecht gar nicht so kompliziert und mysteriös ist. Durch diese Erlebnisse und viel Praxis wirst du fast automatisch selbstbewusster, und das nicht nur beim Flirten.",
@@ -20,16 +21,14 @@ const themen = [
   },
   {
     titel: "Attraktivität …",
+    bild: { src: "/bilder/spiegel.jpg", alt: "Ein Mann in einem Anzug steht vor einem Spiegel und richtet seine Krawatte." },
     text: [
       "… ist mehr als Muskeln und ein flacher Bauch. Es ist auch dein Auftreten, deine Garderobe, dein Geruch und noch viel mehr. Mit ein paar einfachen Kniffen lässt sich viel verändern.",
     ],
-    bild: {
-      src: "/bilder/spiegel.jpg",
-      alt: "Ein Mann in einem Anzug steht vor einem Spiegel und richtet seine Krawatte.",
-    },
-  },
+      },
   {
     titel: "Gelegenheiten erkennen und ergreifen",
+    bild: { src: "/bilder/aufzug.jpg", alt: "Ein Mann und eine Frau unterhalten sich im Aufzug." },
     text: [
       "Vielleicht siehst du jemanden auf der Straße. Vielleicht begegnet dir jemand beim Sport oder auf einer Veranstaltung. Oder vielleicht hält dir jemand die Tür auf, damit du die Bahn doch noch bekommst.",
       "Gelegenheiten, um jemand Neuen kennenzulernen, sind nicht nur magische Zufälle aus Märchenfilmen, sondern lassen sich täglich finden. Ich zeige dir, wie du lernst, sie zu erkennen und zu kreieren.",
@@ -37,16 +36,14 @@ const themen = [
   },
   {
     titel: "Der erste Kontakt",
+    bild: { src: "/bilder/bibliothek.jpg", alt: "Ein Mann und eine Frau begrüßen sich in einer Bibliothek mit einem Handschlag." },
     text: [
       "Du siehst eine Person, die du ansprechen möchtest, und weißt nicht wie? Oder du hast ein Match auf einer App und bist völlig ratlos, was du sagen sollst? Keine Sorge, mit etwas Übung ist es gar nicht so schwer. Ich zeige dir die Übungen, die ich selbst benutzt habe, um meine Angst abzubauen, wir besprechen verschiedene Arten der „Opener“ und üben gemeinsam.",
     ],
-    bild: {
-      src: "/bilder/bibliothek.jpg",
-      alt: "Ein Mann und eine Frau begrüßen sich in einer Bibliothek mit einem Handschlag.",
-    },
-  },
+      },
   {
     titel: "Kommunikation",
+    bild: { src: "/bilder/sonnenschirm.jpg", alt: "Ein Mann und eine Frau sitzen zusammen unter einem Sonnenschirm und unterhalten sich flirtend." },
     zitate: [
       "Hilfe, was soll ich denn da jetzt drauf antworten?!",
       "Das hätte ich wohl besser nicht sagen sollen …",
@@ -55,22 +52,15 @@ const themen = [
     text: [
       "Wenn du solche Gedanken manchmal beim Schreiben oder auf einem Date hast, oder nicht weißt, was du mit der peinlichen Stille wieder mal anfangen sollst, kann ich dir sicher helfen. Du wirst zu einem interessanteren Gesprächspartner, egal ob beim Ansprechen, beim Chatten oder bei einem Date. Du lernst, spielerisch und charmant zu sein, ohne aufdringlich zu wirken.",
     ],
-    bild: {
-      src: "/bilder/weinprobe.jpg",
-      alt: "Menschen bei einer Weinprobe im Kreis um einen Tisch mit Weinflaschen und Gläsern, von oben betrachtet.",
-    },
-  },
+      },
   {
     titel: "Wie es weitergeht",
+    bild: { src: "/bilder/paar-haus.jpg", alt: "Ein Paar verlässt ein Haus bei Sonnenuntergang, begleitet von Katzen, während eine Frau im Fenster zuschaut." },
     text: [
       "Du hattest das eine oder andere Date und hast ein gutes Gefühl. Aber wie geht es nun weiter? Keine Sorge, du musst nicht bis zur Hochzeit mit dem ersten Kuss warten. Ich helfe dir dabei, deinen eigenen Stil für die nächsten Schritte zu finden, ohne dabei aufdringlich zu werden.",
       "An dieser Stelle werden wir auch daran arbeiten, aus einem Flirt eine Beziehung zu entwickeln.",
     ],
-    bild: {
-      src: "/bilder/sonnenschirm.jpg",
-      alt: "Ein Mann und eine Frau sitzen zusammen unter einem Sonnenschirm, lächeln sich an und unterhalten sich.",
-    },
-  },
+      },
 ];
 
 export const faqs = [
@@ -221,13 +211,7 @@ export default function Home() {
           {themen.map((t, i) => (
             <div
               key={t.titel}
-              className={
-                (t.bild
-                  ? themen.slice(0, i).filter((x) => x.bild).length % 2 === 1
-                  : i % 2 === 1)
-                  ? "thema thema--gedreht"
-                  : "thema"
-              }
+              className={i % 2 === 1 ? "thema thema--gedreht" : "thema"}
             >
               {t.bild ? (
                 <div className="thema__bild">

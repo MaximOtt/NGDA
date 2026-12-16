@@ -97,56 +97,53 @@ export default function Services() {
       </section>
 
       {/* DATING PAKET */}
-      <section id="dating-paket" className="section section--terra angebot dp">
-        <div className="container">
-          <div className="dp__kopf">
-            <span className="badge dp__badge">Besonders spannend</span>
+      <section className="section section--dunkel dp-alt">
+        <div className="container grid-2" style={{ alignItems: "start" }}>
+          <div>
             <span className="tag">Üben, bevor es zählt</span>
             <h2>Dating Paket</h2>
-            <div className="dp__ab">ab <strong>260 €</strong></div>
+            <hr className="strich" />
             <p className="lead">
               Reden und Analysieren ist gut. Aber irgendwann muss man es auch ausprobieren. Am besten dort, wo nichts
               auf dem Spiel steht.
             </p>
+            <ol className="ablauf">
+              <li>
+                <span><strong>Vorbesprechung mit mir.</strong> Was willst du üben? Worauf achten wir? Wir legen fest, wie
+                das Date laufen soll.</span>
+              </li>
+              <li>
+                <span><strong>Das Übungsdate.</strong> Du triffst eine meiner Kolleginnen und führst ein möglichst
+                natürliches Gespräch. Oder ihr spielt gezielt Situationen durch.</span>
+              </li>
+              <li>
+                <span><strong>Debriefing mit mir.</strong> Wir gehen alles durch: Was lief gut, was probierst du beim
+                nächsten Mal anders?</span>
+              </li>
+            </ol>
+            <p className="hinweis" style={{ marginTop: "1.2rem" }}>
+              Es geht um Rollenspiel und gezieltes Üben. Nicht um Matchmaking und nicht um echte Dates.
+            </p>
           </div>
-
-          <ol className="dp__schritte">
-            <li>
-              <span className="dp__nr">1</span>
-              <h3>Vorbesprechung</h3>
-              <p>Mit mir. Was willst du üben? Worauf achten wir? Wir legen fest, wie das Date laufen soll.</p>
-            </li>
-            <li>
-              <span className="dp__nr">2</span>
-              <h3>Das Übungsdate</h3>
-              <p>Du triffst eine meiner Kolleginnen und führst ein möglichst natürliches Gespräch. Oder ihr spielt gezielt Situationen durch.</p>
-            </li>
-            <li>
-              <span className="dp__nr">3</span>
-              <h3>Debriefing</h3>
-              <p>Mit mir. Wir gehen alles durch: Was lief gut, was probierst du beim nächsten Mal anders?</p>
-            </li>
-          </ol>
-
-          <p className="dp__metapher">Zwei Varianten. Wie beim Klettern: mit Sicherung oder ohne.</p>
-          <div className="dp__varianten">
-            <div className="dp__variante">
-              <h3>Top Rope</h3>
-              <div className="dp__preis">360 €</div>
-              <p>Ich bin beim Übungsdate dabei, gebe dir direkt Feedback und greife ein, wenn du hängst.</p>
-              <Cta text="Top Rope anfragen" />
+          <div id="dating-paket" className="angebot preis-karte preis-karte--spannend">
+            <span className="badge">Besonders spannend</span>
+            <h3>Zwei Varianten</h3>
+            <p className="hinweis">Wie beim Klettern: mit Sicherung oder ohne.</p>
+            <div className="optionen">
+              <div className="option">
+                <h4>Top Rope</h4>
+                <div className="option__preis">360 €</div>
+                <p style={{ margin: 0 }}>Ich bin beim Übungsdate dabei, gebe dir direkt Feedback und greife ein, wenn du hängst.</p>
+              </div>
+              <div className="option">
+                <h4>Free Solo</h4>
+                <div className="option__preis">260 €</div>
+                <p style={{ margin: 0 }}>Nur du und meine Kollegin. Näher an der echten Situation. Das Feedback kommt danach.</p>
+              </div>
             </div>
-            <div className="dp__variante">
-              <h3>Free Solo</h3>
-              <div className="dp__preis">260 €</div>
-              <p>Nur du und meine Kollegin. Näher an der echten Situation. Das Feedback kommt danach.</p>
-              <Cta text="Free Solo anfragen" />
-            </div>
+            <p className="hinweis">Vorbesprechung und Debriefing mit mir sind in beiden Varianten enthalten.</p>
+            <Cta hell text="Dating Paket anfragen" />
           </div>
-          <p className="dp__hinweis">
-            Vorbesprechung und Debriefing sind in beiden Varianten enthalten. Es geht um Rollenspiel und gezieltes Üben.
-            Nicht um Matchmaking und nicht um echte Dates.
-          </p>
         </div>
       </section>
 

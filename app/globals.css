@@ -292,25 +292,21 @@ h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -0.025em; line-heigh
 .preis-karte--hervor { border: 0; }
 .preis-karte--spannend { box-shadow: 0 0 0 3px var(--orange); border: 0; }
 
-/* Was sich ändert: Zeilen wechseln links/rechts, Bilder am Rand, feine Linien */
+/* Was sich ändert: wie Original, Bild abwechselnd links/rechts am Rand, Text bündig dazu */
 .themen .thema {
-  grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.4rem);
-  align-items: center; padding: 1.8rem 0;
+  grid-template-columns: 152px minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2rem);
+  align-items: start; padding: 1.6rem 0;
 }
 .themen .thema + .thema { border-top: 1px solid rgba(69,86,88,.12); }
-.themen .thema--gedreht { grid-template-columns: minmax(0, 1fr) minmax(0, 220px); text-align: right; }
+.themen .thema--gedreht { grid-template-columns: minmax(0, 1fr) 152px; text-align: right; }
 .themen .thema--gedreht .thema__bild { order: 2; }
-.themen .thema__bild img { border-radius: 14px; box-shadow: none; aspect-ratio: 4/3; }
-.themen .thema__text-only, .themen .thema--gedreht .thema__text-only { grid-column: 1 / -1; }
-.themen .thema--gedreht .thema__text-only { margin-left: auto; }
+.themen .thema__bild img { border-radius: 12px; box-shadow: none; aspect-ratio: 1/1; }
 .themen .thema--gedreht .zitate li { border-left: 0; border-right: 4px solid var(--orange); border-radius: 12px 0 0 12px; }
-.themen .thema h3 { margin-top: 0.2rem; }
+.themen .thema h3 { margin-top: 0; }
 .themen .thema p { margin-bottom: 0.6em; }
 @media (max-width: 700px) {
-  .themen .thema, .themen .thema--gedreht { grid-template-columns: 1fr; padding: 1.4rem 0; text-align: left; }
+  .themen .thema, .themen .thema--gedreht { grid-template-columns: 96px minmax(0, 1fr); gap: 1rem; padding: 1.3rem 0; text-align: left; }
   .themen .thema--gedreht .thema__bild { order: 0; }
-  .themen .thema__bild { max-width: 280px; }
-  .themen .thema__text-only, .themen .thema--gedreht .thema__text-only { grid-column: 1; margin-left: 0; }
   .themen .thema--gedreht .zitate li { border-right: 0; border-left: 4px solid var(--orange); border-radius: 0 12px 12px 0; }
 }
 
@@ -328,30 +324,11 @@ html, body { overflow-x: clip; }
 .buddy-zeile { display: flex; gap: .7rem; align-items: baseline; margin: 0; padding: .8rem 1.1rem; font-size: .95rem;
   border-left: 3px solid var(--orange); background: rgba(255,255,255,.4); border-radius: 0 10px 10px 0; }
 
-/* Dating Paket: eigene Bühne */
-.dp { padding-block: clamp(3.5rem, 8vw, 6rem); }
-.dp__kopf { text-align: center; max-width: 640px; margin: 0 auto 2.5rem; }
-.dp__kopf .tag { display: block; }
-.dp__badge { display: inline-block; margin-bottom: 1rem; background: var(--schiefer); color: var(--creme); }
-.dp h2 { font-size: clamp(2.4rem, 6vw, 3.6rem); margin-bottom: .2rem; }
-.dp__ab { font-size: 1.3rem; margin-bottom: 1rem; }
-.dp__ab strong { font-size: 2rem; font-weight: 800; }
-.dp__schritte { list-style: none; padding: 0; margin: 0 0 2.8rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
-.dp__schritte li { background: rgba(255,255,255,.28); border-radius: 16px; padding: 1.3rem 1.3rem 1.1rem; }
-.dp__nr { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%;
-  background: var(--schiefer); color: var(--creme); font-weight: 800; margin-bottom: .7rem; }
-.dp__schritte h3 { font-size: 1.1rem; margin: 0 0 .3rem; color: var(--text); }
-.dp__schritte p { margin: 0; font-size: .95rem; }
-.dp__metapher { text-align: center; font-weight: 700; font-size: 1.15rem; margin: 0 0 1.2rem; }
-.dp__varianten { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; max-width: 860px; margin: 0 auto; }
-.dp__variante { background: var(--creme); border-radius: 20px; padding: 1.8rem; display: flex; flex-direction: column; gap: .4rem;
-  box-shadow: 0 24px 50px -34px rgba(37,53,57,.55); }
-.dp__variante h3 { margin: 0; color: var(--text); }
-.dp__preis { font-size: 2.6rem; font-weight: 800; color: var(--orange); line-height: 1.1; }
-.dp__variante p { flex: 1; margin: .3rem 0 1rem; }
-.dp__variante .btn { align-self: flex-start; }
-.dp__variante .btn--sekundaer { background: var(--schiefer); color: var(--creme); border-color: var(--schiefer); }
-.dp__hinweis { text-align: center; font-size: .9rem; max-width: 640px; margin: 1.6rem auto 0; opacity: .85; }
-@media (max-width: 760px) {
-  .dp__schritte, .dp__varianten { grid-template-columns: 1fr; }
-}
+/* Dating Paket: alte Struktur auf Schiefer */
+.dp-alt .tag { color: var(--orange); }
+.dp-alt .hinweis { color: var(--creme); }
+.dp-alt .ablauf li::before { background: rgba(243,237,227,.14); }
+.dp-alt .preis-karte { color: var(--text); border: 0; box-shadow: 0 0 0 3px var(--orange), 0 30px 60px -30px rgba(0,0,0,.5); }
+.dp-alt .preis-karte h3, .dp-alt .preis-karte h4 { color: var(--text); }
+.dp-alt .preis-karte .hinweis { color: var(--text); }
+.dp-alt .option__preis { font-size: 2rem; }
