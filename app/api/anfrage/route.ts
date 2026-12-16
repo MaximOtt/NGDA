@@ -2,8 +2,8 @@ import { NextResponse } from "next/server";
 
 // Versand per Resend (https://resend.com). Benötigte Umgebungsvariablen in Vercel:
 //   RESEND_API_KEY      – API-Schlüssel aus Resend
-//   ANFRAGE_EMPFAENGER  – wohin die Anfragen gehen (Standard: maxim.ott@gmx.de, solange in Resend keine Domain verifiziert ist)
-//   ANFRAGE_ABSENDER    – verifizierte Absenderadresse in Resend (Standard: onboarding@resend.dev)
+//   ANFRAGE_EMPFAENGER  – wohin die Anfragen gehen (Standard: maxim.moloshenko@gmail.com)
+//   ANFRAGE_ABSENDER    – verifizierte Absenderadresse in Resend (Standard: anfrage@niceguysdatingacademy.de, Domain in Resend verifiziert)
 
 const felder = ["name", "email", "telefon", "zeit", "wer", "ziel"] as const;
 
@@ -50,8 +50,8 @@ export async function POST(req: Request) {
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      from: process.env.ANFRAGE_ABSENDER || "NGDA Website <onboarding@resend.dev>",
-      to: [process.env.ANFRAGE_EMPFAENGER || "maxim.ott@gmx.de"],
+      from: process.env.ANFRAGE_ABSENDER || "Nice Guys Dating Academy <anfrage@niceguysdatingacademy.de>",
+      to: [process.env.ANFRAGE_EMPFAENGER || "maxim.moloshenko@gmail.com"],
       reply_to: d.email,
       subject: `Neue Anfrage Kennenlerngespräch: ${d.name}`,
       text: zeilen.map(([k, v]) => `${k}: ${v || "-"}`).join("\n\n"),
