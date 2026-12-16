@@ -8,6 +8,9 @@ export const metadata: Metadata = {
     "Der wahrscheinlich nerdigste Dating-Coach Deutschlands: Physiker, Verhaltensökonom und ehemaliger Nerd, der Flirten selbst lernen musste.",
 };
 
+// Pfad zum Magic-Foto, sobald es da ist (z. B. "/bilder/maxim-magic.jpg").
+const MAGIC_FOTO: string | null = null;
+
 export default function About() {
   return (
     <>
@@ -34,58 +37,58 @@ export default function About() {
       </section>
 
       <section className="section section--creme">
-        <div className="container grid-3" style={{ alignItems: "stretch" }}>
-          <div className="karte">
-            <span className="karte__nr">01</span>
-            <h3>Wo alles begann</h3>
-            <p>
-              Während andere in der Schule Sport gemacht oder Gitarre gelernt haben, habe ich Magic gespielt,
-              StarCraft gezockt und zum Spaß Physikaufgaben gelöst. Sagen wir mal so: Meine Dating-Erfolge
-              hielten sich damals in Grenzen.
-            </p>
-            <p>
-              Aber in der Schule war ich ansonsten gut und darum viel zu arrogant, mir einzugestehen, dass ich
-              etwas nicht verstehe. Also habe ich Ausreden gesucht, statt an mir zu arbeiten.
-            </p>
-          </div>
-          <div className="karte">
-            <span className="karte__nr">02</span>
-            <h3>Wie sich das geändert hat</h3>
-            <p>
-              Nach einigen Semestern meines Physikstudiums habe ich meinen Stolz endlich über Bord geworfen und
-              mir von einem Freund helfen lassen. Er hat mir den Arschtritt gegeben, den ich gebraucht habe, um
-              endlich an mir zu arbeiten.
-            </p>
-            <p>
-              Also habe ich angefangen, mich damit zu beschäftigen. Viel gelesen, viel ausprobiert, viel falsch
-              gemacht, und irgendwann verstanden, dass soziale Kompetenz kein Talent ist, das man entweder hat
-              oder nicht. <strong>Man kann es lernen.</strong>
-            </p>
-            <p>
-              Ich wurde nicht plötzlich ein komplett anderer Mensch, aber ich habe meinen Stil und damit auch
-              endlich den gewünschten Erfolg gefunden.
-            </p>
-          </div>
-          <div className="karte">
-            <span className="karte__nr">03</span>
-            <h3>Warum ich das heute mache</h3>
-            <p>
-              Während meines Studiums und der späteren Promotion in Verhaltensökonomie habe ich viel unterrichtet
-              und gelernt, komplexe Dinge verständlich zu erklären. Ich hole Leute dort ab, wo sie stehen, anstatt
-              einfach ein Programm abzuspulen.
-            </p>
-            <p>
-              Und genau so gehe ich auch das Thema Dating mit dir an. Es ist egal, wo du gerade stehst, denn mir
-              geht es nicht um irgendwelche Tricks oder auswendig gelernte Sprüche, sondern darum, dass du
-              verstehst:
-            </p>
-            <ul className="haken">
-              <li>was du tust</li>
-              <li>warum du es tust</li>
-              <li>und was bei deinem Gegenüber eigentlich passiert</li>
-            </ul>
-          </div>
-        </div>
+        <article className="container prosa">
+          <figure className="prosa__bild">
+            {MAGIC_FOTO ? (
+              <Image src={MAGIC_FOTO} alt="Maxim beim Magic-Spielen." width={800} height={1000} />
+            ) : (
+              <div className="prosa__platzhalter">Foto: Maxim beim Magic-Spielen</div>
+            )}
+          </figure>
+
+          <h2>Wo alles begann</h2>
+          <p>
+            Während andere in der Schule Sport gemacht oder Gitarre gelernt haben, habe ich Magic gespielt,
+            StarCraft gezockt und zum Spaß Physikaufgaben gelöst. Sagen wir mal so: Meine Dating-Erfolge hielten
+            sich damals in Grenzen.
+          </p>
+          <p>
+            Aber in der Schule war ich ansonsten gut und darum viel zu arrogant, mir einzugestehen, dass ich etwas
+            nicht verstehe. Also habe ich Ausreden gesucht, statt an mir zu arbeiten.
+          </p>
+
+          <h2>Wie sich das geändert hat</h2>
+          <p>
+            Nach einigen Semestern meines Physikstudiums habe ich meinen Stolz endlich über Bord geworfen und mir
+            von einem Freund helfen lassen. Er hat mir den Arschtritt gegeben, den ich gebraucht habe, um endlich an
+            mir zu arbeiten.
+          </p>
+          <p>
+            Also habe ich angefangen, mich damit zu beschäftigen. Viel gelesen, viel ausprobiert, viel falsch
+            gemacht, und irgendwann verstanden, dass soziale Kompetenz kein Talent ist, das man entweder hat oder
+            nicht. <strong>Man kann es lernen.</strong>
+          </p>
+          <p>
+            Ich wurde nicht plötzlich ein komplett anderer Mensch, aber ich habe meinen Stil und damit auch endlich
+            den gewünschten Erfolg gefunden.
+          </p>
+
+          <h2>Warum ich das heute mache</h2>
+          <p>
+            Während meines Studiums und der späteren Promotion in Verhaltensökonomie habe ich viel unterrichtet und
+            gelernt, komplexe Dinge verständlich zu erklären. Ich hole Leute dort ab, wo sie stehen, anstatt einfach
+            ein Programm abzuspulen.
+          </p>
+          <p>
+            Und genau so gehe ich auch das Thema Dating mit dir an. Es ist egal, wo du gerade stehst, denn mir geht
+            es nicht um irgendwelche Tricks oder auswendig gelernte Sprüche, sondern darum, dass du verstehst:
+          </p>
+          <ul className="haken">
+            <li>was du tust</li>
+            <li>warum du es tust</li>
+            <li>und was bei deinem Gegenüber eigentlich passiert</li>
+          </ul>
+        </article>
       </section>
 
       <section className="section section--dunkel">
