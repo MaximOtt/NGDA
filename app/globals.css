@@ -460,3 +460,28 @@ html, body { overflow-x: clip; }
   html body .karten-titel { font-size: 1.3125rem; }
   html body .option__preis, html body .dp-alt .option__preis { font-size: 1.75rem; }
 }
+
+/* EN: Hinweis „Trouble dating in Germany?“ */
+.dating-hinweis {
+  position: fixed; left: 50%; bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 60;
+  transform: translate(-50%, 0); width: min(440px, calc(100vw - 2rem));
+  display: flex; align-items: stretch; background: var(--schiefer); color: var(--creme);
+  border-radius: 18px; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45);
+  animation: hinweis-rein .5s cubic-bezier(.2,.8,.2,1) both; transition: transform .35s ease, opacity .35s ease;
+}
+.dating-hinweis--weg { transform: translate(-50%, 140%); opacity: 0; }
+@keyframes hinweis-rein { from { transform: translate(-50%, 140%); } to { transform: translate(-50%, 0); } }
+.dating-hinweis__haupt {
+  flex: 1; background: none; border: 0; color: inherit; text-align: left; cursor: pointer;
+  padding: 1rem 0.5rem 1rem 1.2rem; font: inherit; display: grid; gap: .15rem;
+}
+.dating-hinweis__frage { font-weight: 800; font-size: 1.1rem; }
+.dating-hinweis__mehr { color: var(--orange); font-weight: 700; font-size: 0.95rem; }
+.dating-hinweis__x {
+  background: none; border: 0; color: var(--creme); opacity: .7; font-size: 1.6rem; line-height: 1;
+  padding: 0 1rem; cursor: pointer;
+}
+.dating-hinweis__x:hover { opacity: 1; }
+.dating-hinweis__haupt:hover .dating-hinweis__frage { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .dating-hinweis { animation: none; } }
+#dating-in-germany { scroll-margin-top: 90px; }

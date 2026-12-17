@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
+import DatingHinweis from "@/components/DatingHinweis";
 
 const themen = [
   {
@@ -115,6 +116,7 @@ const faqs = [
 export default function HomeEn() {
   return (
     <>
+      <DatingHinweis />
       {/* HERO */}
       <section className="hero">
         <div className="container hero__grid">
@@ -132,9 +134,6 @@ export default function HomeEn() {
             <div className="btn-reihe">
               <Link href="/en/free-call" className="btn btn--primaer">
                 Book a free intro call
-              </Link>
-              <Link href="#dating-in-germany" className="btn btn--sekundaer">
-                Dating in Germany
               </Link>
             </div>
           </div>
