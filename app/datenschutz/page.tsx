@@ -93,7 +93,17 @@ export default function Datenschutz() {
           <a href="https://www.paypal.com/de/legalhub/privacy-full" target="_blank" rel="noopener noreferrer">paypal.com/de/legalhub/privacy-full</a>.
         </p>
 
-        <h2>6. Deine Rechte</h2>
+        <h2>6. Online-Widerruf</h2>
+        <p>
+          Wenn du einen Vertrag über die Online-Widerrufsfunktion widerrufst, verarbeite ich deinen Namen, deine
+          E-Mail-Adresse, deine Angaben zum Vertrag sowie Datum und Uhrzeit des Eingangs. Ich nutze sie, um den
+          Widerruf zu bearbeiten, dir eine Eingangsbestätigung zu schicken und die Erstattung durchzuführen. Der
+          Versand läuft wie beim Kontaktformular über Resend. Rechtsgrundlage ist Art. 6 Abs. 1 lit. c DSGVO
+          (gesetzliche Pflicht zur Eingangsbestätigung) und Art. 6 Abs. 1 lit. b DSGVO. Ich speichere die Daten,
+          solange gesetzliche Aufbewahrungspflichten bestehen.
+        </p>
+
+        <h2>7. Deine Rechte</h2>
         <p>
           Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten,
           auf Datenübertragbarkeit sowie das Recht, der Verarbeitung zu widersprechen. Eine erteilte Einwilligung

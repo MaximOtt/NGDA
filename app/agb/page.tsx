@@ -26,11 +26,19 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
       "Das erste Kennenlerngespräch ist unverbindlich und begründet keine Verpflichtung zur Buchung weiterer Leistungen.",
       "Ein Vertrag über Coaching oder andere Leistungen kommt zustande, sobald beide Seiten das jeweilige Angebot vereinbart haben.",
       "Bucht der Kunde ein Angebot online über einen Zahlungslink, kommt der Vertrag mit Abschluss der Zahlung zustande. Die Termine vereinbaren wir anschließend gemeinsam.",
-      "Die vereinbarten Leistungen, Preise und Zahlungsbedingungen werden vor Vertragsschluss festgehalten. Mit seiner Unterschrift bestätigt der Kunde, dass er die vereinbarten Bedingungen sowie diese AGB zur Kenntnis genommen hat und ihnen zustimmt.",
+      "Die vereinbarten Leistungen, Preise und Zahlungsbedingungen werden vor Vertragsschluss in Textform festgehalten, zum Beispiel auf der Website, auf der Zahlungsseite oder per E-Mail. Vor einer Online-Buchung kann der Kunde diese AGB und die Widerrufsbelehrung jederzeit unter niceguysdatingacademy.de/agb und niceguysdatingacademy.de/widerruf abrufen, speichern und ausdrucken. Mit Abschluss der Buchung erkennt der Kunde diese AGB an.",
+      "Nach Vertragsschluss erhält der Kunde eine Bestätigung des Vertrags mit dessen Inhalt per E-Mail.",
     ],
   },
   {
-    titel: "4. Preise und Zahlungsbedingungen",
+    titel: "4. Widerrufsrecht für Verbraucher",
+    absaetze: [
+      "Verbrauchern steht bei Verträgen, die online, per E-Mail oder auf anderem Weg ohne gleichzeitige Anwesenheit geschlossen werden, ein gesetzliches Widerrufsrecht von 14 Tagen zu. Die Einzelheiten stehen in der Widerrufsbelehrung unter niceguysdatingacademy.de/widerruf. Der Widerruf kann auch online unter niceguysdatingacademy.de/vertrag-widerrufen erklärt werden.",
+      "Wünscht der Kunde, dass Sessions bereits vor Ablauf der Widerrufsfrist stattfinden, bestätige ich ihm diesen Wunsch vorab per E-Mail. Widerruft er danach, zahlt er einen anteiligen Betrag für die bis dahin erbrachten Leistungen.",
+    ],
+  },
+  {
+    titel: "5. Preise und Zahlungsbedingungen",
     absaetze: [
       "Es gelten die Preise, die zum Zeitpunkt der Buchung auf der Website unter niceguysdatingacademy.de/services angegeben sind, bzw. die vor der Buchung individuell vereinbarten Preise. Die vereinbarten Preise werden vor Vertragsschluss festgehalten.",
       "Das Starter Paket ist im Voraus und vor Beginn des Coachings zu bezahlen. Weitere Leistungen werden einzeln abgerechnet.",
@@ -40,7 +48,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     ],
   },
   {
-    titel: "5. Zufriedenheitsgarantie für das Starter Paket",
+    titel: "6. Zufriedenheitsgarantie für das Starter Paket",
     absaetze: [
       "Für das Starter Paket (die ersten drei Coaching-Sessions) gilt eine freiwillige Zufriedenheitsgarantie.",
       "Wenn der Kunde mit dem Coaching nicht zufrieden ist, kann er die Rückerstattung des vollständigen für das Starter Paket gezahlten Preises verlangen. Dies gilt auch dann, wenn bereits alle drei Coaching-Sessions stattgefunden haben.",
@@ -50,22 +58,22 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     ],
   },
   {
-    titel: "6. Gültigkeit des Starter Pakets",
+    titel: "7. Gültigkeit des Starter Pakets",
     absaetze: [
       "Die drei im Starter Paket enthaltenen Sessions sind ab dem Kaufdatum zwölf Monate gültig.",
       "Nicht innerhalb dieses Zeitraums in Anspruch genommene Sessions verfallen nach Ablauf der Gültigkeitsdauer, soweit dies gesetzlich zulässig ist.",
-      "Die Zufriedenheitsgarantie gemäß Abschnitt 5 bleibt hiervon unberührt.",
+      "Die Zufriedenheitsgarantie gemäß Abschnitt 6 bleibt hiervon unberührt.",
     ],
   },
   {
-    titel: "7. Eigenverantwortung",
+    titel: "8. Eigenverantwortung",
     absaetze: [
       "Coaching kann persönliche Entwicklung und Veränderung unterstützen. Die Umsetzung der besprochenen Inhalte und Empfehlungen liegt jedoch in der Verantwortung des Kunden.",
       "Der Kunde entscheidet selbst, welche Vorschläge er umsetzt und welche Erfahrungen er machen möchte.",
     ],
   },
   {
-    titel: "8. Haftung",
+    titel: "9. Haftung",
     absaetze: [
       "Ich hafte unbeschränkt für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit sowie für Schäden, die auf vorsätzlichem oder grob fahrlässigem Verhalten beruhen.",
       "Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt.",
@@ -74,7 +82,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     ],
   },
   {
-    titel: "9. Schlussbestimmungen",
+    titel: "10. Schlussbestimmungen",
     absaetze: [
       "Es gilt deutsches Recht. Gegenüber Verbrauchern gilt diese Rechtswahl nur insoweit, als dadurch nicht der Schutz zwingender Bestimmungen des Staates eingeschränkt wird, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat.",
       "Sollten einzelne Bestimmungen dieser AGB unwirksam sein oder werden, bleiben die übrigen Bestimmungen davon unberührt. An die Stelle der unwirksamen Bestimmung treten die gesetzlichen Vorschriften.",

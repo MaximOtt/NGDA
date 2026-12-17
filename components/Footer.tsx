@@ -34,12 +34,16 @@ export default function Footer() {
               <Link href="/impressum" hrefLang="de">Legal notice (German)</Link>
               <Link href="/datenschutz" hrefLang="de">Privacy (German)</Link>
               <Link href="/agb" hrefLang="de">Terms (German)</Link>
+              <Link href="/widerruf" hrefLang="de">Right of withdrawal (German)</Link>
+              <Link href="/en/cancel-contract" className="footer__widerruf">Cancel contract</Link>
             </>
           ) : (
             <>
               <Link href="/impressum">Impressum</Link>
               <Link href="/datenschutz">Datenschutz</Link>
               <Link href="/agb">AGB</Link>
+              <Link href="/widerruf">Widerrufsbelehrung</Link>
+              <Link href="/vertrag-widerrufen" className="footer__widerruf">Vertrag widerrufen</Link>
             </>
           )}
         </nav>

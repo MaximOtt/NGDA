@@ -391,3 +391,8 @@ html, body { overflow-x: clip; }
 .preis-karte--hervor .btn--sekundaer:hover { background: var(--creme); color: var(--text); }
 .dp-alt .preis-karte .btn--sekundaer { border-color: var(--schiefer); color: var(--text); }
 .dp-alt .preis-karte .btn--sekundaer:hover { background: var(--schiefer); color: var(--creme); }
+
+/* Widerruf */
+.muster-formular { border: 2px dashed var(--schiefer); border-radius: var(--radius); padding: 1.2rem 1.4rem; background: var(--creme); }
+.muster-formular p { margin: 0 0 0.8rem; }
+.footer__widerruf { font-weight: 700; text-decoration: underline; }

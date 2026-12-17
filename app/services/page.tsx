@@ -40,7 +40,7 @@ export default function Services() {
             Verträge und keine versteckten Kosten. Du suchst dir aus, was gerade zu dir passt.
           </p>
           <p className="lead">Und wenn du unsicher bist: Das Kennenlerngespräch ist kostenlos. Du kannst direkt hier buchen und sicher über Stripe bezahlen, oder wir sprechen erst und ich schicke dir danach den Link.</p>
-          <p className="hinweis">Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer.</p>
+          <p className="hinweis">Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Infos zu deinem <Link href="/widerruf">Widerrufsrecht</Link>.</p>
         </div>
       </section>
 

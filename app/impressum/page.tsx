@@ -23,6 +23,8 @@ export default function Impressum() {
         <p>
           E-Mail: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
         </p>
+        <h2>Bildnachweis</h2>
+        <p>Die Illustrationen auf dieser Website wurden mit Hilfe von KI (ChatGPT) erstellt.</p>
       </div>
     </section>
   );
