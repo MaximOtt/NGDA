@@ -34,7 +34,7 @@ const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
     titel: "4. Widerrufsrecht für Verbraucher",
     absaetze: [
       "Verbrauchern steht bei Verträgen, die online, per E-Mail oder auf anderem Weg ohne gleichzeitige Anwesenheit geschlossen werden, ein gesetzliches Widerrufsrecht von 14 Tagen zu. Die Einzelheiten stehen in der Widerrufsbelehrung unter niceguysdatingacademy.de/widerruf. Der Widerruf kann auch online unter niceguysdatingacademy.de/vertrag-widerrufen erklärt werden.",
-      "Wünscht der Kunde, dass Sessions bereits vor Ablauf der Widerrufsfrist stattfinden, bestätige ich ihm diesen Wunsch vorab per E-Mail. Widerruft er danach, zahlt er einen anteiligen Betrag für die bis dahin erbrachten Leistungen.",
+      "Bei einer Online-Buchung verlangt der Kunde mit dem Setzen des entsprechenden Häkchens ausdrücklich, dass die Sessions schon vor Ablauf der Widerrufsfrist beginnen können, und bestätigt, dass ihm bekannt ist, dass er bei einem Widerruf die bis dahin erbrachten Sessions anteilig bezahlt und sein Widerrufsrecht erlischt, sobald alle gebuchten Sessions stattgefunden haben. Diese Erklärung wird ihm auf der Rechnung bestätigt.",
     ],
   },
   {
