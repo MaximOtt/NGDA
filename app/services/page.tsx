@@ -49,7 +49,7 @@ export default function Services() {
         <div className="container grid-2" style={{ alignItems: "stretch" }}>
           <div id="starter-paket" className="angebot preis-karte preis-karte--hervor">
             <span className="badge">Für den Einstieg</span>
-            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Starter Paket</h2>
+            <h2 className="karten-titel">Starter Paket</h2>
             <div className="preis">
               200 € <small>für 3 Sessions</small>
             </div>
@@ -76,7 +76,7 @@ export default function Services() {
 
           <div id="einzelstunde" className="angebot preis-karte">
             <span className="tag">Danach</span>
-            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Einzelsession</h2>
+            <h2 className="karten-titel">Einzelsession</h2>
             <div className="preis">
               100 € <small>pro Session</small>
             </div>
@@ -170,7 +170,7 @@ export default function Services() {
         <div className="container grid-2" style={{ alignItems: "center" }}>
           <div id="alle-fuer-einen" className="angebot preis-karte preis-karte--hervor">
             <span className="tag">Für Gruppen von 3 bis 10 Personen</span>
-            <h2 style={{ fontSize: "1.8rem", margin: 0 }}>Alle für einen</h2>
+            <h2 className="karten-titel">Alle für einen</h2>
             <div className="preis">
               ab 200 € <small>ab 3 Personen</small>
             </div>
