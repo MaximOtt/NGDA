@@ -236,8 +236,32 @@ export default function HomeEn() {
           <span className="tag">What you'll learn</span>
           <h2>What changes for you</h2>
           <hr className="strich" />
+          <div className="themen nur-gross">
+          {themen.map((t, i) => (
+            <div key={t.titel} className={i % 2 === 1 ? "thema thema--gedreht" : "thema"}>
+              {t.bild ? (
+                <div className="thema__bild">
+                  <Image src={t.bild.src} alt={t.bild.alt} width={900} height={675} />
+                </div>
+              ) : null}
+              <div className={t.bild ? "" : "thema__text-only"}>
+                <h3>{t.titel}</h3>
+                {t.zitate ? (
+                  <ul className="zitate">
+                    {t.zitate.map((z) => (
+                      <li key={z}>“{z}”</li>
+                    ))}
+                  </ul>
+                ) : null}
+                {t.text.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+            </div>
+          ))}
+          </div>
         </div>
-        <div className="themen-leiste__spur" tabIndex={0} aria-label="Topics, scroll sideways">
+        <div className="themen-leiste__spur nur-klein" tabIndex={0} aria-label="Topics, scroll sideways">
           {themen.map((t) => (
             <article key={t.titel} className="themen-karte">
               <div className="themen-karte__bild">

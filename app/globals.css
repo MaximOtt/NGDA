@@ -429,3 +429,10 @@ html, body { overflow-x: clip; }
 .themen-karte h3 { margin: 0 0 0.6rem; }
 .themen-karte p { font-size: 0.97rem; margin: 0 0 0.6em; }
 .themen-karte .zitate { margin: 0 0 0.8rem; }
+
+/* Was du lernst: PC Liste, Handy Kartenleiste */
+.nur-klein { display: none !important; }
+@media (max-width: 860px) {
+  .nur-gross { display: none !important; }
+  .nur-klein { display: flex !important; }
+}
