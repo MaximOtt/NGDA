@@ -146,7 +146,10 @@ export default function HomeEn() {
               height={1000}
               priority
             />
-            <div className="hero__badge">
+            <Link href="/en/about" className="btn btn--primaer hero__ueber nur-mobil">
+              About me
+            </Link>
+            <div className="hero__badge nur-desktop">
               <strong>Money-back guarantee</strong>
               on the Starter Package
             </div>
@@ -202,20 +205,13 @@ export default function HomeEn() {
 
       {/* WHO IT'S FOR */}
       <section className="section section--terra">
-        <div className="container grid-2">
-          <div className="bild-rund">
-            <Image
-              src="/bilder/strasse.jpg"
-              alt="Watercolour of a busy business street, in the middle a confident man in a suit with a briefcase."
-              width={900}
-              height={675}
-            />
-          </div>
-          <div>
+        <div className="container grid-2 fuer-wen">
+          <div className="fuer-wen__kopf">
             <span className="tag">Who it's for</span>
             <h2>Who the coaching is for</h2>
-            <hr className="strich" />
-            <p>
+          </div>
+          <div>
+            <p style={{ marginTop: 0 }}>
               My coaching is for you if you're an honest, thoughtful and maybe rather quiet guy, but somehow love just
               isn't working out.
             </p>
@@ -224,7 +220,7 @@ export default function HomeEn() {
               don't know how to start a conversation or show that you're interested, or what to do on a date. And
               maybe a new country with new rules makes it all a bit harder.
             </p>
-            <p>
+            <p style={{ marginBottom: 0 }}>
               <strong>
                 If you're ready to admit things to yourself, try new things and work on yourself, we'll get on just
                 fine.
@@ -235,30 +231,30 @@ export default function HomeEn() {
       </section>
 
       {/* WHAT CHANGES */}
-      <section className="section themen">
+      <section className="section themen-leiste">
         <div className="container">
           <span className="tag">What you'll learn</span>
           <h2>What changes for you</h2>
           <hr className="strich" />
-          {themen.map((t, i) => (
-            <div key={t.titel} className={i % 2 === 1 ? "thema thema--gedreht" : "thema"}>
-              <div className="thema__bild">
-                <Image src={t.bild.src} alt={t.bild.alt} width={900} height={675} />
+        </div>
+        <div className="themen-leiste__spur" tabIndex={0} aria-label="Topics, scroll sideways">
+          {themen.map((t) => (
+            <article key={t.titel} className="themen-karte">
+              <div className="themen-karte__bild">
+                <Image src={t.bild.src} alt={t.bild.alt} width={600} height={600} />
               </div>
-              <div>
-                <h3>{t.titel}</h3>
-                {t.zitate ? (
-                  <ul className="zitate">
-                    {t.zitate.map((z) => (
-                      <li key={z}>“{z}”</li>
-                    ))}
-                  </ul>
-                ) : null}
-                {t.text.map((p) => (
-                  <p key={p}>{p}</p>
-                ))}
-              </div>
-            </div>
+              <h3>{t.titel}</h3>
+              {t.zitate ? (
+                <ul className="zitate">
+                  {t.zitate.map((z) => (
+                    <li key={z}>“{z}”</li>
+                  ))}
+                </ul>
+              ) : null}
+              {t.text.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </article>
           ))}
         </div>
       </section>

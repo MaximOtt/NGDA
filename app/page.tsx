@@ -110,7 +110,7 @@ export default function Home() {
       <section className="hero">
         <div className="container hero__grid">
           <div>
-            <span className="tag">Dating-Coaching für nette Typen</span>
+            <span className="tag">Dating-Coaching für nette Jungs</span>
             <h1>
               Niemand schämt sich für einen <span className="akzent">Kochkurs</span>
             </h1>
@@ -125,7 +125,7 @@ export default function Home() {
               <Link href="/kennenlerngespraech" className="btn btn--primaer">
                 Kennenlerngespräch vereinbaren
               </Link>
-              <Link href="/about" className="btn btn--sekundaer">
+              <Link href="/about" className="btn btn--sekundaer nur-desktop">
                 Über mich
               </Link>
             </div>
@@ -138,7 +138,10 @@ export default function Home() {
               height={1000}
               priority
             />
-            <div className="hero__badge">
+            <Link href="/about" className="btn btn--primaer hero__ueber nur-mobil">
+              Über mich
+            </Link>
+            <div className="hero__badge nur-desktop">
               <strong>Geld-zurück-Garantie</strong>
               auf das Starter Paket
             </div>
@@ -170,20 +173,13 @@ export default function Home() {
 
       {/* FÜR WEN */}
       <section className="section section--terra">
-        <div className="container grid-2">
-          <div className="bild-rund">
-            <Image
-              src="/bilder/strasse.jpg"
-              alt="Aquarell einer belebten Geschäftsstraße, in der Mitte ein selbstbewusster Mann im Anzug mit Aktenkoffer."
-              width={900}
-              height={675}
-            />
-          </div>
-          <div>
+        <div className="container grid-2 fuer-wen">
+          <div className="fuer-wen__kopf">
             <span className="tag">Für wen</span>
             <h2>Für wen das Coaching geeignet ist</h2>
-            <hr className="strich" />
-            <p>
+          </div>
+          <div>
+            <p style={{ marginTop: 0 }}>
               Mein Coaching ist für dich geeignet, wenn du ein ehrlicher, reflektierter und vielleicht eher
               ruhiger Typ bist, es in der Liebe aber einfach irgendwie nicht läuft.
             </p>
@@ -192,7 +188,7 @@ export default function Home() {
               dich unsicher. Vielleicht weißt du nicht, wie du ein Gespräch anfangen oder dein Interesse
               signalisieren kannst, oder was du bei einem Date machen sollst.
             </p>
-            <p>
+            <p style={{ marginBottom: 0 }}>
               <strong>
                 Wenn du bereit bist, dir Dinge einzugestehen, Neues auszuprobieren und an dir zu arbeiten,
                 werden wir uns bestens verstehen.
@@ -203,35 +199,32 @@ export default function Home() {
       </section>
 
       {/* WAS SICH ÄNDERT */}
-      <section className="section themen">
+      <section className="section themen-leiste">
         <div className="container">
           <span className="tag">Was du lernst</span>
           <h2>Was sich für dich ändert</h2>
           <hr className="strich" />
-          {themen.map((t, i) => (
-            <div
-              key={t.titel}
-              className={i % 2 === 1 ? "thema thema--gedreht" : "thema"}
-            >
+        </div>
+        <div className="themen-leiste__spur" tabIndex={0} aria-label="Themen, seitlich scrollbar">
+          {themen.map((t) => (
+            <article key={t.titel} className="themen-karte">
               {t.bild ? (
-                <div className="thema__bild">
-                  <Image src={t.bild.src} alt={t.bild.alt} width={900} height={675} />
+                <div className="themen-karte__bild">
+                  <Image src={t.bild.src} alt={t.bild.alt} width={600} height={600} />
                 </div>
               ) : null}
-              <div className={t.bild ? "" : "thema__text-only"}>
-                <h3>{t.titel}</h3>
-                {t.zitate ? (
-                  <ul className="zitate">
-                    {t.zitate.map((z) => (
-                      <li key={z}>„{z}“</li>
-                    ))}
-                  </ul>
-                ) : null}
-                {t.text.map((p) => (
-                  <p key={p}>{p}</p>
-                ))}
-              </div>
-            </div>
+              <h3>{t.titel}</h3>
+              {t.zitate ? (
+                <ul className="zitate">
+                  {t.zitate.map((z) => (
+                    <li key={z}>„{z}“</li>
+                  ))}
+                </ul>
+              ) : null}
+              {t.text.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </article>
           ))}
         </div>
       </section>
