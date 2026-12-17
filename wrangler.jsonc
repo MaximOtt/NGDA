@@ -1,0 +1,24 @@
+// Konfiguration für Cloudflare Workers (Testbetrieb). Vercel nutzt diese Datei nicht.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ngda",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "ngda"
+    }
+  ],
+  // Diese Werte sind nicht geheim. Den RESEND_API_KEY trägt Maxim selbst
+  // im Cloudflare-Dashboard als "Secret" ein.
+  "vars": {
+    "NEXT_PUBLIC_HOSTING": "cloudflare"
+  },
+  "observability": { "enabled": true }
+}

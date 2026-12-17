@@ -29,7 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
-        <Analytics />
+        {/* Vercel-Statistik nur auf Vercel laden, nicht auf Cloudflare */}
+        {process.env.NEXT_PUBLIC_HOSTING !== "cloudflare" && <Analytics />}
       </body>
     </html>
   );
