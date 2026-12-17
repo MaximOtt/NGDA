@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib";
 import { Analytics } from "@vercel/analytics/next";
+import { AUF_CLOUDFLARE, CLOUDFLARE_ANALYTICS_TOKEN } from "@/statistik";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -29,8 +30,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
-        {/* Vercel-Statistik nur auf Vercel laden, nicht auf Cloudflare */}
-        {process.env.NEXT_PUBLIC_HOSTING !== "cloudflare" && <Analytics />}
+        {/* Besucherstatistik ohne Cookies: auf Vercel die von Vercel, auf Cloudflare die von Cloudflare */}
+        {!AUF_CLOUDFLARE && <Analytics />}
+        {AUF_CLOUDFLARE && CLOUDFLARE_ANALYTICS_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: CLOUDFLARE_ANALYTICS_TOKEN })}
+          />
+        )}
       </body>
     </html>
   );

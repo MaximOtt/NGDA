@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib";
+import { AUF_CLOUDFLARE } from "@/statistik";
 
 export const metadata: Metadata = { title: "Datenschutzerklärung", robots: { index: false } };
 
@@ -20,14 +21,25 @@ export default function Datenschutz() {
         </p>
 
         <h2>2. Hosting</h2>
-        <p>
-          Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA gehostet. Beim
-          Aufruf der Website verarbeitet Vercel technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit,
-          aufgerufene Seite, Browser-Informationen), um die Seite auszuliefern und vor Missbrauch zu schützen.
-          Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb der Website
-          (Art. 6 Abs. 1 lit. f DSGVO). Vercel ist unter dem EU-US Data Privacy Framework zertifiziert; zusätzlich
-          besteht ein Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
-        </p>
+        {AUF_CLOUDFLARE ? (
+          <p>
+            Diese Website wird bei Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA gehostet. Beim
+            Aufruf der Website verarbeitet Cloudflare technisch notwendige Daten (z. B. IP-Adresse, Datum und
+            Uhrzeit, aufgerufene Seite, Browser-Informationen), um die Seite auszuliefern und vor Angriffen und
+            Missbrauch zu schützen. Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren und stabilen
+            Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare ist unter dem EU-US Data Privacy Framework
+            zertifiziert; zusätzlich besteht ein Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
+          </p>
+        ) : (
+          <p>
+            Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA gehostet. Beim
+            Aufruf der Website verarbeitet Vercel technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit,
+            aufgerufene Seite, Browser-Informationen), um die Seite auszuliefern und vor Missbrauch zu schützen.
+            Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb der Website
+            (Art. 6 Abs. 1 lit. f DSGVO). Vercel ist unter dem EU-US Data Privacy Framework zertifiziert; zusätzlich
+            besteht ein Vertrag zur Auftragsverarbeitung mit Standardvertragsklauseln.
+          </p>
+        )}
 
         <h2>3. Keine Cookies, keine Werbung, anonyme Besucherstatistik</h2>
         <p>
@@ -41,15 +53,27 @@ export default function Datenschutz() {
           Datenschutzerklärung von Meta.
         </p>
 
-        <p>
-          Um zu verstehen, welche Seiten besucht werden, nutze ich Vercel Web Analytics. Dabei werden keine Cookies
-          gesetzt und keine Daten in deinem Browser gespeichert. Erfasst werden nur allgemeine Angaben wie die
-          aufgerufene Seite, die verweisende Website, Land, Browser, Betriebssystem und Gerätetyp. Um Besuche zu
-          zählen, bildet Vercel aus den Daten deines Seitenaufrufs einen anonymen Hashwert, der nach 24 Stunden
-          verworfen wird. Ein Rückschluss auf deine Person ist mir nicht möglich, und es entstehen keine
-          seitenübergreifenden Profile. Rechtsgrundlage ist mein berechtigtes Interesse an einer Statistik über die
-          Nutzung meiner Website (Art. 6 Abs. 1 lit. f DSGVO).
-        </p>
+        {AUF_CLOUDFLARE ? (
+          <p>
+            Um zu verstehen, welche Seiten besucht werden, nutze ich Cloudflare Web Analytics. Dafür lädt die Seite
+            ein kleines Skript von Cloudflare. Es setzt keine Cookies, speichert keine Daten in deinem Browser und
+            erstellt keinen digitalen Fingerabdruck. Erfasst werden nur allgemeine Angaben wie die aufgerufene
+            Seite, die verweisende Website, Land, Browser, Betriebssystem, Gerätetyp und Ladezeiten. Deine
+            IP-Adresse wird nicht genutzt, um dich wiederzuerkennen. Ein Rückschluss auf deine Person ist mir nicht möglich, und es
+            entstehen keine seitenübergreifenden Profile. Rechtsgrundlage ist mein berechtigtes Interesse an einer
+            Statistik über die Nutzung meiner Website (Art. 6 Abs. 1 lit. f DSGVO).
+          </p>
+        ) : (
+          <p>
+            Um zu verstehen, welche Seiten besucht werden, nutze ich Vercel Web Analytics. Dabei werden keine Cookies
+            gesetzt und keine Daten in deinem Browser gespeichert. Erfasst werden nur allgemeine Angaben wie die
+            aufgerufene Seite, die verweisende Website, Land, Browser, Betriebssystem und Gerätetyp. Um Besuche zu
+            zählen, bildet Vercel aus den Daten deines Seitenaufrufs einen anonymen Hashwert, der nach 24 Stunden
+            verworfen wird. Ein Rückschluss auf deine Person ist mir nicht möglich, und es entstehen keine
+            seitenübergreifenden Profile. Rechtsgrundlage ist mein berechtigtes Interesse an einer Statistik über die
+            Nutzung meiner Website (Art. 6 Abs. 1 lit. f DSGVO).
+          </p>
+        )}
 
         <h2>4. Kontaktformular und E-Mail</h2>
         <p>
