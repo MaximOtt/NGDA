@@ -14,7 +14,7 @@ export default function Datenschutz() {
 
         <h2>1. Verantwortlicher</h2>
         <p>
-          Maxim Ott, Söflinger Str. 131, 89077 Ulm, Deutschland
+          Maxim Ott, Parlerstraße 11, 89077 Ulm, Deutschland
           <br />
           E-Mail: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
         </p>
@@ -73,9 +73,9 @@ export default function Datenschutz() {
         <p>
           Wenn du ein Angebot online buchst, bezahlst du über den Zahlungsdienstleister Stripe Payments Europe, Ltd.,
           1 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 H210, Irland. Die Zahlungsseite wird von Stripe
-          betrieben. Dort gibst du deinen Namen, deine E-Mail-Adresse, deine Rechnungsadresse und deine Zahlungsdaten
-          ein. Stripe verarbeitet diese Daten, um die Zahlung abzuwickeln und dir eine Rechnung zu schicken. Ich sehe
-          deinen Namen, deine E-Mail-Adresse, deine Adresse und den bezahlten Betrag, aber nicht deine vollständigen
+          betrieben. Dort gibst du deinen Namen, deine E-Mail-Adresse, deine Telefonnummer, deine Rechnungsadresse und
+          deine Zahlungsdaten ein. Die Telefonnummer nutze ich, um mit dir die Termine abzustimmen. Stripe verarbeitet diese Daten, um die Zahlung abzuwickeln und dir eine Rechnung zu schicken. Ich sehe
+          deinen Namen, deine E-Mail-Adresse, deine Telefonnummer, deine Adresse und den bezahlten Betrag, aber nicht deine vollständigen
           Karten- oder Kontodaten.
         </p>
         <p>
@@ -84,6 +84,13 @@ export default function Datenschutz() {
           <a href="https://stripe.com/de/privacy" target="_blank" rel="noopener noreferrer">stripe.com/de/privacy</a>.
           Auf der Zahlungsseite von Stripe können Cookies von Stripe eingesetzt werden. Auf dieser Website selbst
           werden dadurch keine Cookies gesetzt.
+        </p>
+
+        <p>
+          Wenn du auf der Zahlungsseite PayPal wählst, wirst du zu PayPal (Europe) S.à r.l. et Cie, S.C.A.,
+          22-24 Boulevard Royal, L-2449 Luxemburg, weitergeleitet. PayPal verarbeitet dann deine Zahlungsdaten
+          in eigener Verantwortung. Mehr dazu:{" "}
+          <a href="https://www.paypal.com/de/legalhub/privacy-full" target="_blank" rel="noopener noreferrer">paypal.com/de/legalhub/privacy-full</a>.
         </p>
 
         <h2>6. Deine Rechte</h2>

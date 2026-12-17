@@ -40,6 +40,7 @@ export default function ServicesEn() {
             and no hidden costs. You pick whatever suits you right now. All sessions are available in English.
           </p>
           <p className="lead">And if you're not sure yet: the intro call is free. You can book and pay securely via Stripe right here, or we talk first and I send you the link afterwards.</p>
+          <p className="hinweis">All prices are final. As a small business (§ 19 UStG) I do not charge VAT.</p>
         </div>
       </section>
 

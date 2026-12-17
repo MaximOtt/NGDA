@@ -13,7 +13,7 @@ export default function Impressum() {
         <p>
           Maxim Ott
           <br />
-          Söflinger Str. 131
+          Parlerstraße 11
           <br />
           89077 Ulm
           <br />
