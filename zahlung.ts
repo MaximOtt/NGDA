@@ -1,9 +1,9 @@
-// Stripe-Zahlungslinks. Aktuell: Sandbox (Testmodus, kein echtes Geld).
-// Beim Live-Gang durch die Live-Links aus dem Stripe-Dashboard ersetzen.
+// Stripe-Zahlungslinks. LIVE (echtes Geld) – nur auf dem Branch prod.
+// Auf dev bleiben die Sandbox-Links (test_…).
 export const ZAHLUNGSLINKS = {
-  starter: "https://book.stripe.com/test_14AbIUeh8evV5qbeKndby00",
-  einzelsession: "https://book.stripe.com/test_cNi7sE5KCdrR6uf45Jdby01",
-  topRope: "https://book.stripe.com/test_28EfZadd4gE305R0Txdby02",
-  freeSolo: "https://book.stripe.com/test_3cIcMY2yq87x8Cn9q3dby03",
-  gruppe: "https://book.stripe.com/test_3cI4gs7SK1J93i3eKndby04",
+  starter: "https://buy.stripe.com/00w9AU3FA0h02BZciz4Rq04",
+  einzelsession: "https://buy.stripe.com/eVqdRa4JEaVE6Sf1DV4Rq01",
+  topRope: "https://buy.stripe.com/9B6cN6a3Y4xg3G33M34Rq03",
+  freeSolo: "https://buy.stripe.com/cNieVe5NI0h07Wj1DV4Rq02",
+  gruppe: "https://buy.stripe.com/4gM4gA8ZU7Jsa4r1DV4Rq00",
 };
