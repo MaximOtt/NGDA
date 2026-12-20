@@ -1,8 +1,12 @@
+import { adressen } from "@/sprache";
 import Link from "next/link";
 import type { Metadata } from "next";
 import WiderrufFormular from "@/components/WiderrufFormular";
 
-export const metadata: Metadata = { title: "Cancel contract", robots: { index: false } };
+export const metadata: Metadata = {
+  alternates: adressen("/en/cancel-contract"),
+  title: "Cancel contract", robots: { index: false },
+};
 
 export default function CancelContract() {
   return (

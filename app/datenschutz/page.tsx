@@ -1,8 +1,12 @@
+import { adressen } from "@/sprache";
 import type { Metadata } from "next";
 import { SITE } from "@/lib";
 import { AUF_CLOUDFLARE } from "@/statistik";
 
-export const metadata: Metadata = { title: "Datenschutzerklärung", robots: { index: false } };
+export const metadata: Metadata = {
+  alternates: adressen("/datenschutz"),
+  title: "Datenschutzerklärung", robots: { index: false },
+};
 
 // ENTWURF – bitte vor dem Livegang prüfen (z. B. mit einem Generator wie e-recht24 oder einem Anwalt).
 

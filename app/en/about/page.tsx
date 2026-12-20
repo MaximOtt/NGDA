@@ -1,8 +1,10 @@
+import { adressen } from "@/sprache";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: adressen("/en/about"),
   title: "About me",
   description:
     "Probably the nerdiest dating coach in Germany: physicist, behavioural economist and former nerd who had to learn flirting himself.",

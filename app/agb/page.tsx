@@ -1,6 +1,10 @@
+import { adressen } from "@/sprache";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "AGB", robots: { index: false } };
+export const metadata: Metadata = {
+  alternates: adressen("/agb"),
+  title: "AGB", robots: { index: false },
+};
 
 const abschnitte: { titel: string; absaetze: (string | string[])[] }[] = [
   {

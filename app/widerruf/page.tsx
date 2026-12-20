@@ -1,8 +1,12 @@
+import { adressen } from "@/sprache";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE } from "@/lib";
 
-export const metadata: Metadata = { title: "Widerrufsbelehrung" };
+export const metadata: Metadata = {
+  alternates: adressen("/widerruf"),
+  title: "Widerrufsbelehrung",
+};
 
 // Nach dem gesetzlichen Muster (Anlage 1 zu Art. 246a § 1 Abs. 2 S. 2 EGBGB), Fassung für Dienstleistungen,
 // inkl. Online-Widerrufsfunktion (§ 356a BGB, seit 19.06.2026). Vor dem Go-live fachlich prüfen lassen.
