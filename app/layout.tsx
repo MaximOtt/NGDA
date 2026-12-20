@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     template: "%s | Nice Guys Dating Academy",
   },
   description: SITE.description,
-  alternates: { languages: { de: "/", en: "/en" } },
   openGraph: {
     type: "website",
     locale: "de_DE",
     siteName: SITE.name,
-    images: ["/bilder/maxim.jpg"],
+    images: [{ url: "/og/vorschau.jpg", width: 1200, height: 630, alt: "Nice Guys Dating Academy: Flirten ist eine Fähigkeit. Und die kann man lernen." }],
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

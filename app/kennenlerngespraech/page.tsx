@@ -1,7 +1,9 @@
+import { adressen } from "@/sprache";
 import type { Metadata } from "next";
 import AnfrageFormular from "@/components/AnfrageFormular";
 
 export const metadata: Metadata = {
+  alternates: adressen("/kennenlerngespraech"),
   title: "Kennenlerngespräch vereinbaren",
   description:
     "Unverbindliches Kennenlerngespräch: Erzähl mir kurz, worum es geht. Ich melde mich mit Terminvorschlägen für ein kurzes Telefonat oder einen Videocall.",

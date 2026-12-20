@@ -1,7 +1,9 @@
+import { adressen } from "@/sprache";
 import type { Metadata } from "next";
 import AnfrageFormular from "@/components/AnfrageFormular";
 
 export const metadata: Metadata = {
+  alternates: adressen("/en/free-call"),
   title: "Book a free intro call",
   description:
     "Free, no-strings intro call in English: tell me briefly what it's about. I'll get back to you with a few times for a short phone or video call.",

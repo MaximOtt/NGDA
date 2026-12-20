@@ -1,7 +1,12 @@
+import Firmeninfo from "@/components/Firmeninfo";
 import Link from "next/link";
 import Image from "next/image";
 import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
+import type { Metadata } from "next";
+import { adressen } from "@/sprache";
+
+export const metadata: Metadata = { alternates: adressen("/") };
 
 const themen = [
   {
@@ -106,6 +111,7 @@ export const faqs = [
 export default function Home() {
   return (
     <>
+      <Firmeninfo />
       {/* HERO */}
       <section className="hero">
         <div className="container hero__grid">

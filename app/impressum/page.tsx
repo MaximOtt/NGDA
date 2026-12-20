@@ -1,7 +1,11 @@
+import { adressen } from "@/sprache";
 import type { Metadata } from "next";
 import { SITE } from "@/lib";
 
-export const metadata: Metadata = { title: "Impressum", robots: { index: false } };
+export const metadata: Metadata = {
+  alternates: adressen("/impressum"),
+  title: "Impressum", robots: { index: false },
+};
 
 export default function Impressum() {
   return (

@@ -1,8 +1,11 @@
+import Firmeninfo from "@/components/Firmeninfo";
+import { adressen } from "@/sprache";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ZAHLUNGSLINKS } from "@/zahlung";
 
 export const metadata: Metadata = {
+  alternates: adressen("/services"),
   title: "Preise und Angebote",
   description:
     "Starter Paket mit drei Coaching-Sessions für 200 € inklusive Geld-zurück-Garantie, Dating Paket mit Übungsdate, Gruppencoaching und Einzelsessions für 100 €. Ohne Abo, ohne Vertragsbindung.",
@@ -27,6 +30,7 @@ function Buchen({ href, text = "Jetzt buchen", hell = false }: { href: string; t
 export default function Services() {
   return (
     <>
+      <Firmeninfo />
       {/* EINSTIEG */}
       <section className="section" style={{ paddingBottom: "2rem" }}>
         <div className="container">

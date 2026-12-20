@@ -1,8 +1,13 @@
+import Firmeninfo from "@/components/Firmeninfo";
 import Link from "next/link";
 import Image from "next/image";
 import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
 import DatingHinweis from "@/components/DatingHinweis";
+import type { Metadata } from "next";
+import { adressen } from "@/sprache";
+
+export const metadata: Metadata = { alternates: adressen("/en") };
 
 const themen = [
   {
@@ -116,6 +121,7 @@ const faqs = [
 export default function HomeEn() {
   return (
     <>
+      <Firmeninfo en />
       <DatingHinweis />
       {/* HERO */}
       <section className="hero">
