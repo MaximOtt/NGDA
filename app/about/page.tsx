@@ -5,9 +5,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: adressen("/about"),
-  title: "Über mich",
+  title: "Maxim Ott, Dating-Coach aus Ulm",
   description:
-    "Der wahrscheinlich nerdigste Dating-Coach Deutschlands: Physiker, Verhaltensökonom und ehemaliger Nerd, der Flirten selbst lernen musste.",
+    "Physiker, Data Scientist und wahrscheinlich der nerdigste Dating-Coach Deutschlands. Ich musste Flirten selbst lernen. Jetzt bringe ich es anderen bei.",
 };
 
 export default function About() {

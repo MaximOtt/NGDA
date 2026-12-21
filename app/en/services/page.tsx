@@ -6,7 +6,7 @@ import { ZAHLUNGSLINKS } from "@/zahlung";
 
 export const metadata: Metadata = {
   alternates: adressen("/en/services"),
-  title: "Prices and packages",
+  title: "Dating coaching in English: prices and packages",
   description:
     "Starter Package with three coaching sessions for €200 including a money-back guarantee, Dating Package with a practice date, group coaching and single sessions for €100. In English. No subscription, no contract.",
 };

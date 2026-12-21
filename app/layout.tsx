@@ -10,7 +10,7 @@ import { AUF_CLOUDFLARE, CLOUDFLARE_ANALYTICS_TOKEN } from "@/statistik";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Nice Guys Dating Academy | Dating-Coaching in Ulm, München und online",
+    default: "Dating-Coaching in Ulm, München und online | Nice Guys Dating Academy",
     template: "%s | Nice Guys Dating Academy",
   },
   description: SITE.description,
