@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: adressen("/en/services"),
   title: "Dating coaching in English: prices and packages",
   description:
-    "Starter Package with three coaching sessions for €200 including a money-back guarantee, Dating Package with a practice date, group coaching and single sessions for €100. In English. No subscription, no contract.",
+    "Starter Package: 3 sessions for €200 with a money-back guarantee. Plus practice dates, group coaching, single sessions and more. No subscription, no contract.",
 };
 
 function Cta({ text = "Book a free intro call", hell = false }: { text?: string; hell?: boolean }) {

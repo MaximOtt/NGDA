@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE } from "@/lib";
 import { adressen } from "@/sprache";
 
-const SEITEN = ["/", "/services", "/about", "/kennenlerngespraech", "/widerruf", "/en", "/en/services", "/en/about", "/en/free-call"];
+const SEITEN = ["/", "/services", "/about", "/kennenlerngespraech", "/en", "/en/services", "/en/about", "/en/free-call"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return SEITEN.map((p) => {

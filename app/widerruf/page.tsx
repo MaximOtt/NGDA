@@ -5,7 +5,7 @@ import { SITE } from "@/lib";
 
 export const metadata: Metadata = {
   alternates: adressen("/widerruf"),
-  title: "Widerrufsbelehrung",
+  title: "Widerrufsbelehrung", robots: { index: false },
 };
 
 // Nach dem gesetzlichen Muster (Anlage 1 zu Art. 246a § 1 Abs. 2 S. 2 EGBGB), Fassung für Dienstleistungen,
