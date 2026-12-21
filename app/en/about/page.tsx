@@ -5,9 +5,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: adressen("/en/about"),
-  title: "About me",
+  title: "Maxim Ott, English-speaking dating coach in Ulm",
   description:
-    "Probably the nerdiest dating coach in Germany: physicist, behavioural economist and former nerd who had to learn flirting himself.",
+    "Probably the nerdiest dating coach in Germany: physicist, data scientist and former nerd who had to learn flirting himself.",
 };
 
 export default function AboutEn() {

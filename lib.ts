@@ -3,5 +3,5 @@ export const SITE = {
   url: "https://www.niceguysdatingacademy.de",
   email: "kontakt@ngda.info",
   description:
-    "Dating-Coaching für ehrliche, reflektierte Männer. Flirten ist eine Fähigkeit, und die kann man lernen. Ohne Macho-Gehabe, auf deine Art. Online oder in Ulm und München.",
+    "Flirten ist eine Fähigkeit. Und die kann man lernen. Dating-Coaching für nette, ehrliche Männer, ohne Tricks und ohne Macho-Gehabe. In Ulm, München oder online.",
 };

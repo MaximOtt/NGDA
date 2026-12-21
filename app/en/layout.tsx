@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    default: "Nice Guys Dating Academy | Dating coaching in English, in Ulm, Munich and online",
+    default: "Dating coaching in English in Ulm, Munich and online | Nice Guys Dating Academy",
     template: "%s | Nice Guys Dating Academy",
   },
   description:

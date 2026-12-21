@@ -6,9 +6,9 @@ import { ZAHLUNGSLINKS } from "@/zahlung";
 
 export const metadata: Metadata = {
   alternates: adressen("/services"),
-  title: "Preise und Angebote",
+  title: "Dating-Coaching in Ulm und München: Preise und Pakete",
   description:
-    "Starter Paket mit drei Coaching-Sessions für 200 € inklusive Geld-zurück-Garantie, Dating Paket mit Übungsdate, Gruppencoaching und Einzelsessions für 100 €. Ohne Abo, ohne Vertragsbindung.",
+    "Starter Paket: 3 Sessions für 200 € mit Geld-zurück-Garantie. Dazu Übungsdate, Gruppencoaching, Einzelsessions und Weiteres. Ohne Abo, ohne Vertrag.",
 };
 
 function Cta({ text = "Kennenlerngespräch vereinbaren", hell = false }: { text?: string; hell?: boolean }) {

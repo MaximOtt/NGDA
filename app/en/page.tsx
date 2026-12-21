@@ -7,7 +7,10 @@ import DatingHinweis from "@/components/DatingHinweis";
 import type { Metadata } from "next";
 import { adressen } from "@/sprache";
 
-export const metadata: Metadata = { alternates: adressen("/en") };
+export const metadata: Metadata = {
+  alternates: adressen("/en"),
+  title: { absolute: "Dating coaching in English in Ulm, Munich and online | Nice Guys Dating Academy" },
+};
 
 const themen = [
   {

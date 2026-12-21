@@ -4,9 +4,9 @@ import AnfrageFormular from "@/components/AnfrageFormular";
 
 export const metadata: Metadata = {
   alternates: adressen("/kennenlerngespraech"),
-  title: "Kennenlerngespräch vereinbaren",
+  title: "Kostenloses Kennenlerngespräch mit deinem Dating-Coach",
   description:
-    "Unverbindliches Kennenlerngespräch: Erzähl mir kurz, worum es geht. Ich melde mich mit Terminvorschlägen für ein kurzes Telefonat oder einen Videocall.",
+    "Erzähl mir kurz, worum es geht. Ich melde mich mit Terminen für ein kurzes Telefonat oder einen Videocall. Kostenlos und unverbindlich.",
 };
 
 export default function Kennenlerngespraech() {
