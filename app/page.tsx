@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
+import SchwebeCta from "@/components/SchwebeCta";
 import type { Metadata } from "next";
 import { adressen } from "@/sprache";
 
@@ -129,7 +130,7 @@ export default function Home() {
             </p>
             <div className="btn-reihe">
               <Link href="/kennenlerngespraech" className="btn btn--primaer">
-                Kennenlerngespräch vereinbaren
+                Kostenloses Kennenlerngespräch
               </Link>
               <Link href="/about" className="btn btn--sekundaer nur-desktop">
                 Über mich
@@ -349,6 +350,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SchwebeCta />
     </>
   );
 }
