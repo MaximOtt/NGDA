@@ -16,6 +16,8 @@ export default function DatingHinweis({ ziel = "dating-in-germany" }: { ziel?: s
     if (schonGezeigt) return;
     schonGezeigt = true;
     const t = setTimeout(() => setSichtbar(true), 1500);
+    // Verschwindet nach 7 Sekunden von selbst, damit der schwebende Button frei wird
+    const ende = setTimeout(schliessen, 1500 + 7000);
     // Wer den Abschnitt schon selbst erreicht, braucht den Hinweis nicht mehr
     const abschnitt = document.getElementById(ziel);
     const io = abschnitt
@@ -24,6 +26,7 @@ export default function DatingHinweis({ ziel = "dating-in-germany" }: { ziel?: s
     if (abschnitt && io) io.observe(abschnitt);
     return () => {
       clearTimeout(t);
+      clearTimeout(ende);
       io?.disconnect();
     };
   }, [ziel]);
