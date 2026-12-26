@@ -53,8 +53,8 @@ export default function Header() {
           <nav className={`nav ${offen ? "offen" : ""}`} onClick={() => setOffen(false)} key={pfad}>
             {en ? (
               <>
-                <Link href="/en/services">Prices and packages</Link>
-                <Link href="/en/about">About me</Link>
+                <Link href="/en/services">Packages</Link>
+                <Link href="/en/about">Who I am</Link>
                 <span className="sprache--desktop">{umschalter}</span>
                 <Link href="/en/free-call" className="btn btn--primaer">
                   Free intro call
@@ -62,8 +62,8 @@ export default function Header() {
               </>
             ) : (
               <>
-                <Link href="/services">Preise und Angebote</Link>
-                <Link href="/about">Über mich</Link>
+                <Link href="/services">Angebote</Link>
+                <Link href="/about">Wer ich bin</Link>
                 <span className="sprache--desktop">{umschalter}</span>
                 <Link href="/kennenlerngespraech" className="btn btn--primaer">
                   Kennenlerngespräch

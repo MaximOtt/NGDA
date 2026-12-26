@@ -156,7 +156,7 @@ export default function HomeEn() {
               priority
             />
             <Link href="/en/about" className="btn btn--primaer hero__ueber nur-mobil">
-              About me
+              Who I am
             </Link>
             <div className="hero__badge nur-desktop">
               <strong>Money-back guarantee</strong>

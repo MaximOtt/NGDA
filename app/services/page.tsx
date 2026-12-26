@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Starter Paket: 3 Sessions für 200 € mit Geld-zurück-Garantie. Dazu Übungsdate, Gruppencoaching, Einzelsessions und Weiteres. Ohne Abo, ohne Vertrag.",
 };
 
-function Cta({ text = "Kostenloses Kennenlerngespräch", hell = false }: { text?: string; hell?: boolean }) {
+function Cta({ text = "Kennenlerngespräch vereinbaren", hell = false }: { text?: string; hell?: boolean }) {
   return (
     <Link href="/kennenlerngespraech" className={`btn ${hell ? "btn--primaer" : "btn--sekundaer"}`}>
       {text}
@@ -249,7 +249,7 @@ export default function Services() {
           </p>
           <div className="btn-reihe">
             <Link href="/kennenlerngespraech" className="btn btn--primaer">
-              Kostenloses Kennenlerngespräch
+              Kennenlerngespräch vereinbaren
             </Link>
           </div>
         </div>

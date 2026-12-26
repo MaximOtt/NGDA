@@ -133,7 +133,7 @@ export default function Home() {
                 Kostenloses Kennenlerngespräch
               </Link>
               <Link href="/about" className="btn btn--sekundaer nur-desktop">
-                Über mich
+                Wer ich bin
               </Link>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function Home() {
               priority
             />
             <Link href="/about" className="btn btn--primaer hero__ueber nur-mobil">
-              Über mich
+              Wer ich bin
             </Link>
             <div className="hero__badge nur-desktop">
               <strong>Geld-zurück-Garantie</strong>
