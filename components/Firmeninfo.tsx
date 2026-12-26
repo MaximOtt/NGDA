@@ -19,6 +19,15 @@ export default function Firmeninfo({ en = false }: { en?: boolean }) {
     "@context": "https://schema.org",
     "@graph": [
       {
+        // Schlägt Google den Namen über dem Suchtreffer vor (statt der Domain)
+        "@type": "WebSite",
+        "@id": `${SITE.url}/#website`,
+        name: SITE.name,
+        alternateName: "NGDA",
+        url: `${SITE.url}/`,
+        publisher: { "@id": `${SITE.url}/#firma` },
+      },
+      {
         "@type": "ProfessionalService",
         "@id": `${SITE.url}/#firma`,
         name: SITE.name,

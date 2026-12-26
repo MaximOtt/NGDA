@@ -17,8 +17,8 @@ export default function AboutEn() {
         <div className="container ueber">
           <div className="ueber__oben">
             <div className="ueber__links">
-              <span className="tag">About me</span>
-              <h1>Who am I?</h1>
+              <span className="tag">Dating coach in Ulm</span>
+              <h1>Who I am</h1>
               <hr className="strich" />
               <p className="lead">
                 Probably the <span className="akzent">nerdiest</span> dating coach in Germany.

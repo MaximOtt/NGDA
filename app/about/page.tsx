@@ -17,8 +17,8 @@ export default function About() {
         <div className="container ueber">
           <div className="ueber__oben">
             <div className="ueber__links">
-              <span className="tag">Über mich</span>
-              <h1>Wer ich bin?</h1>
+              <span className="tag">Dating-Coach aus Ulm</span>
+              <h1>Wer ich bin</h1>
               <hr className="strich" />
               <p className="lead">
                 Der wahrscheinlich <span className="akzent">nerdigste</span> Dating-Coach Deutschlands.
@@ -98,7 +98,7 @@ export default function About() {
               Kostenloses Kennenlerngespräch
             </Link>
             <Link href="/services" className="btn btn--sekundaer">
-              Preise und Angebote ansehen
+              Angebote ansehen
             </Link>
           </div>
         </div>
