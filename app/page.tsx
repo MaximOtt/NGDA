@@ -71,6 +71,12 @@ const themen = [
 
 export const faqs = [
   {
+    frage: "Wer steckt hinter der Nice Guys Dating Academy?",
+    antwort: [
+      "Ich, Maxim Ott. Physiker, Data Scientist und wahrscheinlich der nerdigste Dating-Coach Deutschlands. Ich coache nette, ehrliche Männer in Ulm, München und online, auf Deutsch und auf Englisch. Das Kennenlerngespräch ist kostenlos.",
+    ],
+  },
+  {
     frage: "Wie läuft das Coaching ab?",
     antwort: [
       "Wir starten mit einem unverbindlichen Kennenlerngespräch, in dem wir deine aktuelle Situation und deine Ziele besprechen. Wenn wir beschließen, dass wir gut zusammenarbeiten können, erstellen wir gemeinsam einen individuellen Plan, der Einzelcoachings, praktische Übungen und fortlaufende Unterstützung beinhaltet.",
