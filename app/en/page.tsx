@@ -84,6 +84,12 @@ const kultur = [
 
 const faqs = [
   {
+    frage: "Who is behind the Nice Guys Dating Academy?",
+    antwort: [
+      "Me, Maxim Ott. Physicist, data scientist and probably the nerdiest dating coach in Germany. I coach nice, honest men in Ulm, Munich and online, in English and in German. The intro call is free.",
+    ],
+  },
+  {
     frage: "Do you coach in English?",
     antwort: [
       "Yes. All sessions can be in English, online or in person in Ulm or Munich. If you want to practise a bit of German along the way, we can do that too.",
