@@ -24,11 +24,7 @@ export default function AngebotsLeiste({ en = false }: { en?: boolean }) {
           >
             {a.band ? <span className="mini-karte__band">{a.band}</span> : null}
             <h3>{a.name}</h3>
-            <div className="mini-karte__preis">
-              {a.preis}
-              {a.preisZusatz ? <small> {a.preisZusatz}</small> : null}
-            </div>
-            <p>{a.kurz}</p>
+            <p>{a.nutzen}</p>
             {a.buddy ? <span className="mini-karte__buddy">{en ? "Bring a buddy" : "Buddy möglich"}</span> : null}
             <span className="mini-karte__mehr">{en ? "Learn more →" : "Mehr erfahren →"}</span>
           </Link>

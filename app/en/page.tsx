@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Trenner from "@/components/Trenner";
 import AngebotsLeiste from "@/components/AngebotsLeiste";
+import SchwebeCta from "@/components/SchwebeCta";
 import DatingHinweis from "@/components/DatingHinweis";
 import type { Metadata } from "next";
 import { adressen } from "@/sprache";
@@ -382,6 +383,7 @@ export default function HomeEn() {
           </div>
         </div>
       </section>
+      <SchwebeCta en />
     </>
   );
 }

@@ -229,8 +229,6 @@ p { margin: 0 0 1em; }
 .mini-karte:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(0,0,0,.45); }
 .mini-karte h3 { margin: 0; font-size: 1.15rem; }
 .mini-karte p { margin: 0.2rem 0 0.4rem; font-size: 0.92rem; color: var(--schiefer); line-height: 1.5; }
-.mini-karte__preis { font-size: 1.7rem; font-weight: 800; color: var(--orange); line-height: 1.1; }
-.mini-karte__preis small { font-size: 0.85rem; font-weight: 600; color: var(--schiefer); }
 .mini-karte__buddy { align-self: flex-start; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(215,133,101,.15); color: var(--orange-dunkel); }
 .mini-karte__mehr { margin-top: auto; padding-top: 0.5rem; font-weight: 700; font-size: 0.9rem; }
 .mini-karte--hervor { box-shadow: 0 0 0 3px var(--orange); }
@@ -332,7 +330,6 @@ html, body { overflow-x: clip; }
 .dp-alt .preis-karte h3, .dp-alt .preis-karte h4 { color: var(--text); }
 .dp-alt .preis-karte .hinweis { color: var(--text); }
 .dp-alt .option__preis { font-size: 2rem; }
-.mini-karte__preis { white-space: nowrap; }
 .footer__insta { display: inline-flex; align-items: center; gap: .4rem; }
 
 /* Über mich: Fließtext */
@@ -450,7 +447,7 @@ html, body { overflow-x: clip; }
   
   html body .btn, html body button.btn { font-size: 1rem; }
   html body .preis { font-size: 2.25rem; }
-  html body .option__preis, html body .mini-karte__preis { font-size: 1.75rem; }
+  html body .option__preis { font-size: 1.75rem; }
   html body .preis-karte h2, html body .ueber__karte h2, html body .recht h2 { font-size: 1.3125rem; line-height: 1.25; }
   html body .option .btn { font-size: 1rem; }
   html body h1 .akzent, html body h2 .akzent, html body p .akzent, html body .kultur-fragen li { font-size: inherit; }
@@ -485,3 +482,23 @@ html, body { overflow-x: clip; }
 .dating-hinweis__haupt:hover .dating-hinweis__frage { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .dating-hinweis { animation: none; } }
 #dating-in-germany { scroll-margin-top: 90px; }
+
+/* Schwebender Button (nur Handy) */
+.schwebe-cta { display: none; }
+@media (max-width: 860px) {
+  .schwebe-cta {
+    display: flex; justify-content: center; position: fixed; left: 0; right: 0; z-index: 40;
+    bottom: max(1rem, env(safe-area-inset-bottom)); padding: 0 1rem; pointer-events: none;
+    transform: translateY(140%); opacity: 0; visibility: hidden;
+    transition: transform .3s ease, opacity .3s ease, visibility 0s .3s;
+  }
+  .schwebe-cta .btn { box-shadow: 0 14px 30px -10px rgba(37,53,57,.55); white-space: nowrap; }
+  .schwebe-cta--an { transform: none; opacity: 1; visibility: visible; transition: transform .3s ease, opacity .3s ease; }
+  .schwebe-cta--an .btn { pointer-events: auto; }
+  /* EN: solange der Hinweis „Trouble dating in Germany?“ offen ist, wartet der Button */
+  body:has(.dating-hinweis) .schwebe-cta { transform: translateY(140%); opacity: 0; visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) { .schwebe-cta, .schwebe-cta--an { transition: none; } }
+
+/* Schmale Handys: „Kostenloses Kennenlerngespräch“ bleibt einzeilig */
+@media (max-width: 400px) { .btn { padding-inline: 1.1em; } }

@@ -95,7 +95,7 @@ export default function About() {
           </p>
           <div className="btn-reihe">
             <Link href="/kennenlerngespraech" className="btn btn--primaer">
-              Kennenlerngespräch vereinbaren
+              Kostenloses Kennenlerngespräch
             </Link>
             <Link href="/services" className="btn btn--sekundaer">
               Preise und Angebote ansehen
